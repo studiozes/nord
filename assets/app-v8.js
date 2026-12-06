@@ -55,6 +55,9 @@
   // De echte reis is de standaardweergave; komende dagen blijft een optionele teststand.
   let mode=safeGet('mode','trip')==='preview'?'preview':'trip';
   let selected=null;
+  let gps=null,gpsStatus='Geplande locatie',gpsPending=false;
+  function localPoint(d){return d&&d.date===dateAtHome()&&mode==='trip'&&gps&&Date.now()-gps.at<30*60000?{...d,lat:gps.lat,lon:gps.lon,destinationChanged:false,gps:true}:d;}
+  function requestGPS(){if(gpsPending||mode!=='trip'||!ROUTE.some(d=>d.date===dateAtHome()))return;if(!navigator.geolocation){gpsStatus='GPS niet beschikbaar';return;}gpsPending=true;navigator.geolocation.getCurrentPosition(p=>{gpsPending=false;gps={lat:p.coords.latitude,lon:p.coords.longitude,at:Date.now(),accuracy:p.coords.accuracy};gpsStatus='GPS · nauwkeurigheid '+Math.round(gps.accuracy)+' m';scheduleReadings();fetchAurora(true).catch(()=>{});},()=>{gpsPending=false;gps=null;gpsStatus='GPS niet beschikbaar · geplande locatie';scheduleReadings();fetchAurora(true).catch(()=>{});},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});}
   let busy=false, lastError=false;
 
   // Originele reis blijft onaangetast. Wijzigingen worden lokaal per datum bewaard.
@@ -1116,6 +1119,7 @@
     return {score,activity:Math.round(activity),sw};
   }
   function auroraContent(d){
+    d=localPoint(d);
     const today=d.date===dateAtHome(),w=d.destinationChanged?null:weather(d),
       oval=today&&!d.destinationChanged?localOval(d):null,kp=today?kpNow():null,
       cloud=auroraState.cloud.get(locationId(d));
@@ -1143,7 +1147,7 @@
       {icon:'compass',label:'Kp nu',value:kp===null?'—':kp.toLocaleString('nl-NL',{maximumFractionDigits:1}),
         url:'https://www.spaceweather.gov/products/planetary-k-index',title:'Actuele planetaire Kp-index · NOAA'}
     ];
-    return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · geplande locatie</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans; alleen kortetermijnmodel en actuele bewolking. Maanhoogte en duisternis nog niet verwerkt.</small></div></div></div>
+    return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · ${d.gps?'GPS-locatie':'geplande locatie'}</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans; alleen kortetermijnmodel en actuele bewolking. Maanhoogte en duisternis nog niet verwerkt. ${d.gps?esc(gpsStatus):''}</small></div></div></div>
       <div class="aurora-tiles">${tiles.map(t=>sourceTile(t.icon,t.value,t.label,t.url,'aurora-tile',t.title)).join('')}</div>
       ${today&&nextCloud.length?'<p>Bewolking komende uren: '+nextCloud.map(x=>esc(x.time)+' '+Math.round(x.value)+'%').join(' · ')+'</p>':''}
       <details class="cockpit-more"><summary>Zonnewind · afgelopen 6 uur</summary>
@@ -1166,7 +1170,7 @@
   }
   async function fetchAurora(force=false){
     if(auroraState.pending)return auroraState.pending;
-    const d=days().find(day=>day.id===selected);
+    const d=localPoint(days().find(day=>day.id===selected));
     if(!d||d.destinationChanged||d.date!==dateAtHome())return;
     const now=Date.now(),id=locationId(d),jobs=[];
     if(force || now-auroraState.ovalAt>10*60000){
@@ -1219,7 +1223,7 @@
     scheduleReadings();
     auroraState.pending=Promise.all(jobs).then(scheduleReadings).finally(()=>{
       auroraState.pending=null;
-      const current=days().find(day=>day.id===selected);
+      const current=localPoint(days().find(day=>day.id===selected));
       if(current&&!current.destinationChanged&&current.date===dateAtHome()&&!auroraState.cloud.has(locationId(current))){
         Promise.resolve().then(()=>fetchAurora(false).catch(()=>{}));
       }
@@ -1477,7 +1481,7 @@
   function getForecast(d){
     const key=forecastKey(d);
     if(forecastPending.has(key))return forecastPending.get(key);
-    const today=days().some(day=>forecastKey(day)===key&&day.date===dateAtHome()&&!day.destinationChanged);
+    const today=d.date===dateAtHome()&&!d.destinationChanged;
     const q=new URLSearchParams({latitude:String(d.lat),longitude:String(d.lon),daily:WEATHER_DAILY_FIELDS,hourly:WEATHER_HOURLY_FIELDS,timezone:LOCAL_TZ(d),forecast_days:'16'});
     if(today)q.set('current',CURRENT_FIELDS);
     const job=getJSON('https://api.open-meteo.com/v1/forecast?'+q,11000)
@@ -1577,7 +1581,7 @@
   const theme=safeGet('theme','auto');if(theme==='light'||theme==='dark')document.documentElement.dataset.theme=theme;
   $('refresh').innerHTML=ico('refresh');syncBrowserTheme();
   systemDark.addEventListener('change',()=>{if(!document.documentElement.dataset.theme)syncBrowserTheme()});
-  $('refresh').addEventListener('click',()=>{if(navigator.onLine===false){updateStatus();return;}refresh(true);fetchAurora(true).catch(()=>{});const d=days().find(x=>x.id===selected);if(d){fetchRoadAlerts(d,true).catch(()=>{});loadRouteWeather(d,true).catch(()=>{});loadFuel(fuelCountry(d),true).catch(()=>{});loadRegionalFuel(d,true).catch(()=>{});fetchFx(true).catch(()=>{});}});
+  $('refresh').addEventListener('click',()=>{if(navigator.onLine===false){updateStatus();return;}requestGPS();refresh(true);fetchAurora(true).catch(()=>{});const d=days().find(x=>x.id===selected);if(d){fetchRoadAlerts(d,true).catch(()=>{});loadRouteWeather(d,true).catch(()=>{});loadFuel(fuelCountry(d),true).catch(()=>{});loadRegionalFuel(d,true).catch(()=>{});fetchFx(true).catch(()=>{});}});
   $('theme').addEventListener('click',changeTheme);
 
   // Eén handler voor de zichtbare mobiele of desktopeditor.
@@ -1618,5 +1622,6 @@
     }
   });
   render();
-  if(navigator.onLine!==false)refresh();
+  if(navigator.onLine!==false){refresh();requestGPS();}
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){const today=days().find(d=>d.date===dateAtHome());if(mode==='trip'&&today&&selected!==today.id){selected=today.id;render();}requestGPS();if(navigator.onLine!==false)fetchAurora().catch(()=>{});}});
 })();
