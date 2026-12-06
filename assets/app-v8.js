@@ -426,6 +426,13 @@
       &&oldTiles.every((tile,i)=>tile.querySelector('.label')?.textContent===newTiles[i].querySelector('.label')?.textContent)
       &&oldLinks.every((link,i)=>link.getAttribute('href')===newLinks[i].getAttribute('href'));
     if(compatible){
+      // Preserve disclosures and links, but refresh all non-tile aurora readings too.
+      if(target.classList.contains('aurora-dynamic')){
+        const opened=[...target.querySelectorAll('details')].map(el=>el.open);
+        target.replaceChildren(template.content);
+        target.querySelectorAll('details').forEach((el,i)=>{if(i<opened.length)el.open=opened[i];});
+        return;
+      }
       oldTiles.forEach((tile,i)=>{
         const incoming=newTiles[i],currentValue=tile.querySelector('.value');
         const value=incoming.querySelector('.value')?.textContent;
@@ -441,7 +448,7 @@
       const before=[...target.querySelectorAll('.source-meta')];
       const after=[...template.content.querySelectorAll('.source-meta')];
       if(before.length===after.length)before.forEach((el,i)=>{
-        if(el.textContent!==after[i].textContent)el.textContent=after[i].textContent;
+        if(el.innerHTML!==after[i].innerHTML)el.innerHTML=after[i].innerHTML;
       });
       return;
     }
@@ -978,6 +985,8 @@
     current.querySelectorAll('a.nord-stat').forEach((el,i)=>{
       const incoming=next.querySelectorAll('a.nord-stat')[i];
       if(!incoming)return;
+      const label=el.querySelector('.nord-stat-label'),nextLabel=incoming.querySelector('.nord-stat-label');
+      if(label&&nextLabel&&label.textContent!==nextLabel.textContent)label.textContent=nextLabel.textContent;
       for(const attr of ['aria-label','title','href']){
         const val=incoming.getAttribute(attr);
         if(val!==null&&el.getAttribute(attr)!==val)el.setAttribute(attr,val);
