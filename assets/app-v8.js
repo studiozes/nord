@@ -618,7 +618,7 @@
   });
   const weatherCurrentUrl=d=>'https://api.open-meteo.com/v1/forecast?'+new URLSearchParams({
     latitude:String(d.lat),longitude:String(d.lon),
-    current:'cloud_cover,precipitation,relative_humidity_2m,wind_direction_10m,visibility',
+    current:CURRENT_FIELDS,
     timezone:LOCAL_TZ(d)
   });
   const solarSourceUrl=d=>'https://api.sunrise-sunset.org/v2?'+new URLSearchParams({
@@ -1148,7 +1148,7 @@
       ?'Nordlyskart Trip Planner voor de geplande bestemming. De langetermijnbeoordeling is niet automatisch uitleesbaar.'
       :'Geen plaatsgebonden Nordlyskart-planner gekoppeld. Open de algemene noorderlichtbron.';
     const assessment=auroraAssessment(d,oval,currentCloud),sw=today?windSummary():null;
-    const sky=today?skyAt(d):null;
+    const sky=today&&!d.destinationChanged?skyAt(d):null;
     const nextCloud=today&&cloud?.checkedAt&&Date.now()-cloud.checkedAt<25*60000?(cloud.next||[]).filter(x=>x.at>=Date.now()):[];
     const clearing=nextCloud.some(x=>x.value<=35);
     const advice=!assessment?'Geen actuele lokale score beschikbaar.':sky.sun>-6?'Nog te licht; kijk later opnieuw.':currentCloud<=30?'Heldere hemel: kijk ook bij rustige activiteit.':assessment.score>=7?'Kansrijk: camera gereedzetten.':clearing?'Mogelijke opklaring komende uren.':assessment.score<5&&currentCloud>=70&&nextCloud.length>=2&&nextCloud.every(x=>x.value>=70)?'Veel bewolking komende uren: rust is verstandig.':'Bekijk de lokale hemel en mogelijke opklaringen.';
@@ -1157,7 +1157,7 @@
       {icon:'cloudy',label:'Bewolking nacht',value:n(w?.nightCloud)===null?'—':Math.round(w.nightCloud)+'%',
         url:weatherDailyUrl(d),title:'Modelgemiddelde van 18:00 tot 06:00 lokale tijd op de geselecteerde nacht · Open-Meteo'},
       {icon:'moon',label:'Maanlicht',value:sky?(sky.moon<=0?'Onder horizon':Math.round(sky.fraction*100)+'%'):n(w?.moonlight)===null?'—':Math.round(w.moonlight)+'%',
-        url:weatherDailyUrl(d),title:'Benaderd verlicht deel van de maan uit de Open-Meteo-maanfase; zegt niet of de maan boven de horizon staat'},
+        url:weatherDailyUrl(d),title:'Indicatieve maanverlichting en actuele horizonstatus; toekomstige dagen tonen alleen maanverlichting'},
       {icon:'moonstar',label:'Aurora nu',value:oval===null?'—':Math.round(oval)+'%',
         url:'https://www.spaceweather.gov/products/aurora-30-minute-forecast',
         title:'NOAA OVATION model voor circa 30 minuten vanaf nu; geen garantie op zichtbaarheid'},
@@ -1184,7 +1184,7 @@
     updateDynamicPanel(target,auroraContent(d));
     const root=target?.closest('.detail-inner');
     const panel=root?.querySelector('.cockpit-panel--aurora'),route=root?.querySelector('.cockpit-panel--route-weather');
-    if(panel&&route&&d.date===dateAtHome()){const p=localPoint(d);if(skyAt(p).sun<=-6&&localHour(p)>=12)route.before(panel);else panel.before(route),root.querySelector('.nord-overview')?.after(route);}
+    if(panel&&route&&d.date===dateAtHome()){const p=localPoint(d);if(skyAt(p).sun<=-6&&(localHour(p)>=12||localHour(p)<6)){if(route.nextElementSibling===panel)route.before(panel);}else if(panel.nextElementSibling===route)panel.before(route),root.querySelector('.nord-overview')?.after(route);}
     const nowTarget=desktopLayout.matches
       ? $('sideDetail').querySelector('.road-now-dynamic')
       : $('timeline').querySelector('.day-card.is-open .road-now-dynamic');
@@ -1501,9 +1501,9 @@
   const forecastKey=d=>[d.lat,d.lon,LOCAL_TZ(d)].join('|');
   const CURRENT_FIELDS='cloud_cover,precipitation,relative_humidity_2m,wind_direction_10m,visibility,temperature_2m,apparent_temperature,wind_speed_10m';
   function getForecast(d){
-    const key=forecastKey(d);
-    if(forecastPending.has(key))return forecastPending.get(key);
     const today=d.date===dateAtHome()&&!d.destinationChanged;
+    const key=forecastKey(d)+'|'+today;
+    if(forecastPending.has(key))return forecastPending.get(key);
     const q=new URLSearchParams({latitude:String(d.lat),longitude:String(d.lon),daily:WEATHER_DAILY_FIELDS,hourly:WEATHER_HOURLY_FIELDS,timezone:LOCAL_TZ(d),forecast_days:'16'});
     if(today)q.set('current',CURRENT_FIELDS);
     const job=getJSON('https://api.open-meteo.com/v1/forecast?'+q,11000)
@@ -1582,7 +1582,7 @@
       if(pendingRefresh){const again=pendingForce;pendingRefresh=false;pendingForce=false;refresh(again);}
     }
   }
-  function changeMode(m){mode=m;safePut('mode',mode);selected=null;render();refresh()}
+  function changeMode(m){mode=m;safePut('mode',mode);selected=null;render();refresh();requestGPS()}
   // Laat de Safari-adresbalk en de themaknop dezelfde systeem- of gebruikersmodus volgen.
   const systemDark=matchMedia('(prefers-color-scheme: dark)');
   const actualTheme=()=>document.documentElement.dataset.theme||(systemDark.matches?'dark':'light');
