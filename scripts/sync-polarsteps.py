@@ -1,4 +1,4 @@
-import json, pathlib, datetime as dt, urllib.request, re, sys
+import json, pathlib, datetime as dt, urllib.request, sys
 from zoneinfo import ZoneInfo
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 PLAN=ROOT/'assets/plan-v7.js'
@@ -41,10 +41,7 @@ def main():
         with urllib.request.urlopen(req,timeout=30) as resp: data=json.load(resp)
         meta={'source':'api','syncedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'modifiedAt':data.get('future_timeline_last_modified')}
     rows=convert(data)
-    content='// Generated from Polarsteps. Do not edit manually.\
-window.NORD_PLAN = '+json.dumps(rows,ensure_ascii=False,indent=2)+';\
-window.NORD_RETURN = "";\
-window.NORD_SYNC = '+json.dumps(meta)+';\n'
+    content='// Generated from Polarsteps. Do not edit manually.\nwindow.NORD_PLAN = '+json.dumps(rows,ensure_ascii=False,indent=2)+';\nwindow.NORD_RETURN = "";\nwindow.NORD_SYNC = '+json.dumps(meta)+';\n'
     tmp=PLAN.with_suffix('.tmp'); tmp.write_text(content,encoding='utf-8'); tmp.replace(PLAN)
     print(f'Validated {len(rows)} travel days.')
 if __name__=='__main__': main()
