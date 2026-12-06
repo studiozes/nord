@@ -1,5 +1,5 @@
 /* Nord v8: versioned local app-shell; external live sources are never cached. */
-const SHELL_CACHE='nord-shell-2026-12-conditions-v12';
+const SHELL_CACHE='nord-shell-2026-12-sync-v13';
 const absolute=path=>new URL(path,self.registration.scope).toString();
 const SHELL_URL=absolute('./index.html');
 const ASSETS=['./assets/nord-v7.css','./assets/plan-v7.js','./assets/core-v7.js','./assets/app-v8.js','./assets/icon-v7.png'].map(absolute);
@@ -21,6 +21,9 @@ self.addEventListener('fetch',event=>{
   if(event.request.method!=='GET')return;
   const target=new URL(event.request.url),scope=new URL(self.registration.scope);
   if(target.origin!==scope.origin)return;
+  if(target.href===absolute('./assets/plan-v7.js')){
+    event.respondWith((async()=>{const cache=await caches.open(SHELL_CACHE);try{const response=await fetch(event.request,{cache:'no-store'});if(response.ok){await cache.put(event.request,response.clone());return response;}}catch{}return await cache.match(event.request)||Response.error();})());return;
+  }
   if(ASSETS.includes(target.href)){
     event.respondWith((async()=>{
       const cache=await caches.open(SHELL_CACHE);
