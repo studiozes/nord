@@ -1,0 +1,31 @@
+name: Polarsteps route
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync-polarsteps.py'
+      - '.github/workflows/polarsteps.yml'
+permissions:
+  contents: write
+concurrency:
+  group: polarsteps-route
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/sync-polarsteps.py
+      - run: node --check assets/plan-v7.js
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/plan-v7.js
+          git diff --cached --quiet || git commit -m "Sync Polarsteps itinerary"
+          git push origin main

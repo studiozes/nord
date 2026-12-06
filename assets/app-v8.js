@@ -1614,8 +1614,9 @@
   systemDark.addEventListener('change',()=>{if(!document.documentElement.dataset.theme)syncBrowserTheme()});
   $('refresh').addEventListener('click',()=>{if(navigator.onLine===false){updateStatus();return;}requestGPS();refresh(true);fetchAurora(true).catch(()=>{});const d=days().find(x=>x.id===selected);if(d){fetchRoadAlerts(d,true).catch(()=>{});loadRouteWeather(d,true).catch(()=>{});loadFuel(fuelCountry(d),true).catch(()=>{});loadRegionalFuel(d,true).catch(()=>{});fetchFx(true).catch(()=>{});}});
   $('theme').addEventListener('click',changeTheme);
-  // Polarsteps is a viewing link intentionally shared by the trip owner.
-  // Route synchronisation requires a verified planned-step data source.
+  const sync=window.NORD_SYNC;
+  const syncLabel=$('polarsteps-sync');
+  if(syncLabel&&sync){syncLabel.textContent=sync.syncedAt?'Laatste synchronisatie: '+new Intl.DateTimeFormat('nl-NL',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Amsterdam'}).format(new Date(sync.syncedAt)):'Route geïmporteerd · automatische synchronisatie nog niet bevestigd';}
   try{localStorage.removeItem(STORE_PREFIX+'polarstepsLink');}catch{}
   // Eén handler voor de zichtbare mobiele of desktopeditor.
   document.addEventListener('submit',event=>{
