@@ -1,239 +1,233 @@
-// Pas hier de reisroute aan. Dit is een voorlopige planning, niet gesynchroniseerd met Polarsteps.
-// Laat onbekende afstanden of tijden op null staan; zet geen verzonnen waarden in de cockpit.
+// Generated from Polarsteps. Do not edit manually.
 window.NORD_PLAN = [
   {
     "date": "2027-01-21",
-    "from": "Schijndel",
     "fromCountry": "nl",
     "place": "Kiel",
     "country": "de",
-    "lat": 54.3233,
-    "lon": 10.1394,
-    "ferry": "stena",
+    "lat": 54.3227085,
+    "lon": 10.135555,
     "steps": [
       "Schijndel",
       "Kiel",
       "Nachtboot Kiel – Göteborg"
     ],
-    "note": "Overnachting aan boord van Stena Line.",
-    "roadEstimateKm": 572
+    "roadEstimateKm": null,
+    "from": "Schijndel",
+    "ferry": "stena"
   },
   {
     "date": "2027-01-22",
-    "from": "Göteborg",
     "fromCountry": "se",
-    "place": "Tynset",
+    "place": "Alvdal",
     "country": "no",
-    "lat": 62.2736,
-    "lon": 10.7757,
+    "lat": 62.1312556322348,
+    "lon": 10.568360020518753,
     "steps": [
       "Göteborg",
       "Svinesund",
-      "Østerdalen",
-      "Tynset"
+      "Alvdal"
     ],
-    "roadEstimateKm": 628
+    "roadEstimateKm": null,
+    "from": "Göteborg"
   },
   {
     "date": "2027-01-23",
-    "from": "Tynset",
     "fromCountry": "no",
     "place": "Mo i Rana",
     "country": "no",
-    "lat": 66.313,
-    "lon": 14.1428,
+    "lat": 66.3110969,
+    "lon": 14.1386991,
     "steps": [
+      "Alvdal",
       "Tynset",
-      "Kvikne",
-      "Hell",
       "Laksforsen",
-      "Mosjøen",
-      "Mo i Rana",
-      "Krokstrand (overnachtingsalternatief)"
+      "Sjøgata district",
+      "Mo i Rana"
     ],
-    "roadEstimateKm": 663
+    "roadEstimateKm": null,
+    "from": "Alvdal"
   },
   {
     "date": "2027-01-24",
-    "from": "Mo i Rana",
     "fromCountry": "no",
     "place": "Reine",
     "country": "no",
-    "lat": 67.9327,
-    "lon": 13.0891,
-    "ferry": "bodo-moskenes",
+    "lat": 67.9324675,
+    "lon": 13.0887684,
     "steps": [
       "Mo i Rana",
-      "Saltfjellet",
-      "Poolcirkel",
-      "Saltstraumen (optioneel)",
+      "Krokstranda",
+      "Saltstraumen - Stuorstrávve - Stuorrastrávve",
       "Bodø",
-      "Veerboot Bodø – Moskenes",
-      "Reine / Sørvågen"
+      "Å",
+      "Reine"
     ],
-    "note": "Overnachten in Reine of Sørvågen, afhankelijk van de route en beschikbaarheid.",
-    "roadEstimateKm": 236
+    "roadEstimateKm": null,
+    "from": "Mo i Rana",
+    "ferry": "bodo-moskenes"
   },
   {
     "date": "2027-01-25",
-    "from": "Reine",
     "fromCountry": "no",
     "place": "Svolvær",
     "country": "no",
-    "lat": 68.2343,
-    "lon": 14.5689,
+    "lat": 68.2321709,
+    "lon": 14.5646019,
     "steps": [
-      "Reine / Sørvågen",
-      "Lofoten",
+      "Reine",
+      "Fredvang",
+      "Ramberg",
+      "Leknes",
+      "Henningsvær",
       "Svolvær"
     ],
-    "roadEstimateKm": 121
+    "roadEstimateKm": null,
+    "from": "Reine"
   },
   {
     "date": "2027-01-26",
-    "from": "Svolvær",
-    "fromCountry": "no",
-    "place": "Mefjordvær",
-    "country": "no",
-    "lat": 69.5185,
-    "lon": 17.4382,
-    "steps": [
-      "Svolvær",
-      "Narvik",
-      "Finnsnes",
-      "Bergsbotn",
-      "Mefjordvær"
-    ],
-    "roadEstimateKm": 440
-  },
-  {
-    "date": "2027-01-27",
-    "from": "Mefjordvær",
     "fromCountry": "no",
     "place": "Tromsø",
     "country": "no",
-    "lat": 69.6492,
-    "lon": 18.9553,
+    "lat": 69.6516345,
+    "lon": 18.9558585,
     "steps": [
+      "Svolvær",
       "Mefjordvær",
+      "Bergsbotn",
+      "Husøy",
       "Senja",
       "Tromsø"
     ],
-    "roadEstimateKm": 236,
-    "roadEstimateNote": "Via Finnsnes over land."
+    "roadEstimateKm": null,
+    "from": "Svolvær"
+  },
+  {
+    "date": "2027-01-27",
+    "fromCountry": "no",
+    "place": "Alta",
+    "country": "no",
+    "lat": 69.9666046,
+    "lon": 23.2733282,
+    "steps": [
+      "Tromsø",
+      "Svensby - Bávttit",
+      "Lyngseidet",
+      "Dálusvággi - Olderdalen - Talosvankka",
+      "Alta"
+    ],
+    "roadEstimateKm": null,
+    "from": "Tromsø"
   },
   {
     "date": "2027-01-28",
-    "from": "Tromsø",
     "fromCountry": "no",
     "place": "Alta",
     "country": "no",
-    "lat": 69.9689,
-    "lon": 23.2716,
+    "lat": 69.9666046,
+    "lon": 23.2733282,
     "steps": [
-      "Tromsø",
-      "Lyngen (optioneel)",
-      "Olderdalen",
-      "Kvænangsfjellet",
-      "Alta"
+      "Alta",
+      "Porsanger",
+      "Honningsvåg",
+      "Magerøya"
     ],
-    "note": "In Alta beoordelen we weer en wegen voordat we richting Noordkaap vertrekken.",
-    "roadEstimateKm": 390,
-    "roadEstimateNote": "Via E8/E6 over land. Een route via de Lyngen-veerboten wijkt af."
+    "roadEstimateKm": null,
+    "from": "Alta"
   },
   {
     "date": "2027-01-29",
-    "from": "Alta",
     "fromCountry": "no",
-    "place": "Honningsvåg",
+    "place": "Noordkaap",
     "country": "no",
-    "lat": 70.9822,
-    "lon": 25.9705,
+    "lat": 71.1699506,
+    "lon": 25.7858893,
     "steps": [
       "Alta",
-      "Sennalandet",
-      "Porsangerfjord",
-      "Nordkapptunnelen",
-      "Honningsvåg",
-      "Noordkaap (optioneel)"
+      "Noordkaap"
     ],
-    "note": "Honningsvåg is de gewenste uitvalsbasis; Noordkaap alleen wanneer het weer en de wegstatus het toelaten.",
-    "roadEstimateKm": 207
+    "roadEstimateKm": null,
+    "from": "Alta"
   },
   {
     "date": "2027-01-30",
-    "from": "Honningsvåg",
     "fromCountry": "no",
     "place": "Alta",
     "country": "no",
-    "lat": 69.9689,
-    "lon": 23.2716,
+    "lat": 69.86514294626414,
+    "lon": 23.318242408962988,
     "steps": [
-      "Honningsvåg / Magerøya",
-      "Noordkaap (tweede poging, optioneel)",
+      "Noordkaap",
       "Alta"
     ],
-    "note": "Reservedag voor een tweede Noordkaappoging. De invulling hangt af van de omstandigheden.",
-    "roadEstimateKm": 207
+    "roadEstimateKm": null,
+    "from": "Noordkaap"
   },
   {
     "date": "2027-01-31",
-    "from": "Alta",
     "fromCountry": "no",
     "place": "Luleå",
     "country": "se",
-    "lat": 65.5848,
-    "lon": 22.1567,
+    "lat": 65.5831187,
+    "lon": 22.1459535,
     "steps": [
       "Alta",
+      "Máze naturreservat",
+      "Kautokeino",
+      "Karesuando",
+      "Gammelstadsviken",
       "Luleå"
     ],
-    "roadEstimateKm": 609
+    "roadEstimateKm": null,
+    "from": "Alta"
   },
   {
     "date": "2027-02-01",
-    "from": "Luleå",
     "fromCountry": "se",
     "place": "Gävle",
     "country": "se",
-    "lat": 60.6749,
-    "lon": 17.1413,
+    "lat": 60.6750132,
+    "lon": 17.1467019,
     "steps": [
       "Luleå",
+      "Sandöverken",
       "Gävle"
     ],
-    "roadEstimateKm": 734
+    "roadEstimateKm": null,
+    "from": "Luleå"
   },
   {
     "date": "2027-02-02",
-    "from": "Gävle",
     "fromCountry": "se",
     "place": "Göteborg",
     "country": "se",
-    "lat": 57.7089,
-    "lon": 11.9746,
-    "ferry": "stena",
+    "lat": 57.7072326,
+    "lon": 11.9670171,
     "steps": [
       "Gävle",
+      "Örebro",
       "Göteborg",
       "Nachtboot Göteborg – Kiel"
     ],
-    "note": "Overnachting aan boord van Stena Line.",
-    "roadEstimateKm": 533
+    "roadEstimateKm": null,
+    "from": "Gävle",
+    "ferry": "stena"
   },
   {
     "date": "2027-02-03",
-    "from": "Kiel",
     "fromCountry": "de",
     "place": "Schijndel",
     "country": "nl",
-    "lat": 51.6191,
-    "lon": 5.4311,
+    "lat": 51.6176954,
+    "lon": 5.4362541,
     "steps": [
       "Kiel",
       "Schijndel"
     ],
-    "roadEstimateKm": 570
+    "roadEstimateKm": null,
+    "from": "Kiel"
   }
 ];
-window.NORD_RETURN = '';
+window.NORD_RETURN = "";
+window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-06T12:37:24.565390+00:00", "modifiedAt": "2026-12-06T11:47:22.648319+00:00"};
