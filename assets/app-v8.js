@@ -1159,7 +1159,7 @@
     const sky=today&&!d.destinationChanged?skyAt(d):null;
     const nextCloud=today&&cloud?.checkedAt&&Date.now()-cloud.checkedAt<25*60000?(cloud.next||[]).filter(x=>x.at>=Date.now()):[];
     const clearing=nextCloud.some(x=>x.value<=35);
-    const advice=!assessment?'Geen actuele lokale score beschikbaar.':sky.sun>-6?'Nog te licht; kijk later opnieuw.':currentCloud<=30?'Heldere hemel: kijk ook bij rustige activiteit.':assessment.score>=7?'Kansrijk: camera gereedzetten.':clearing?'Mogelijke opklaring komende uren.':assessment.score<5&&currentCloud>=70&&nextCloud.length>=2&&nextCloud.every(x=>x.value>=70)?'Veel bewolking komende uren: rust is verstandig.':'Bekijk de lokale hemel en mogelijke opklaringen.';
+    const advice=!assessment?'Geen actuele lokale gegevens':sky.sun>-6?'Nog onvoldoende donker':clearing&&currentCloud>35?'Mogelijke opklaringen binnen 3 uur':assessment.score>=7?'Gunstige waarnemingscondities':currentCloud>=70?'Beperkte zichtbaarheid door bewolking':sky.light>=.6?'Verminderd contrast door maanlicht':currentCloud<=30?'Weinig bewolking':'Wisselende waarnemingscondities';
     const tiles=[
       {icon:'moonstar',label:'Vooruitzicht',value:'—',url:plannerUrl,title:plannerTitle},
       {icon:'cloudy',label:'Bewolking nacht',value:n(w?.nightCloud)===null?'—':Math.round(w.nightCloud)+'%',
