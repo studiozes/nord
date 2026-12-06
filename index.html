@@ -39,6 +39,15 @@
     </div>
     <footer style="padding:24px 0 16px;text-align:center;font-size:12px;opacity:.7">
       <span>Nord 2027 · Polarsteps: </span><span id="polarsteps-sync" role="status">Nog niet gesynchroniseerd · vaste reisplanning</span>
+      <details style="margin-top:8px"><summary>Polarsteps instellen</summary>
+      <form id="polarsteps-form" style="margin:8px auto;max-width:480px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center">
+        <input id="polarsteps-url" type="url" autocomplete="off" placeholder="Geheime Polarsteps-link" aria-label="Geheime Polarsteps-link" required style="max-width:100%;flex:1;min-width:180px">
+        <button type="submit">Bewaar op dit apparaat</button>
+        <button type="button" id="polarsteps-clear">Verwijder</button>
+      </form>
+      <a id="polarsteps-open" target="_blank" rel="noopener noreferrer" hidden>Open Polarsteps</a>
+      <p>De link blijft in deze browser. Automatisch uitlezen van geplande stappen is nog niet beschikbaar.</p>
+      </details>
     </footer>
   </main>
 <script defer src="./assets/plan-v7.js"></script>

@@ -149,6 +149,7 @@
     return ['N','NO','O','ZO','Z','ZW','W','NW'][Math.round(x/45)%8];
   };
   function roadNowContent(d){
+    d=localPoint(d);
     const point=auroraState.cloud.get(locationId(d));
     const fresh=Boolean(!d.destinationChanged&&d.date===dateAtHome()&&point?.at&&point?.checkedAt
       &&Date.now()-point.checkedAt<25*60000&&Date.now()-point.at<90*60000);
@@ -162,8 +163,11 @@
     const sourceTraffic=urls(d).road;
     const sourceYr='https://www.yr.no/en';
     return `<section class="details-section road-now-section">
-      <h3>Actueel weer <a class="source-meta" href="${esc(weatherCurrentUrl(d))}" target="_blank" rel="noopener noreferrer" title="Open de actuele modelwaarden bij Open-Meteo">${fresh?'Model · '+updatedTime(point.at):'Model · —'}</a></h3>
+      <h3>Actueel weer ${d.gps?'· GPS':''} <a class="source-meta" href="${esc(weatherCurrentUrl(d))}" target="_blank" rel="noopener noreferrer" title="Open de actuele modelwaarden bij Open-Meteo">${fresh?'Model · '+updatedTime(point.at):'Model · —'}</a></h3>
       <div class="road-now-tiles">
+        ${sourceTile('thermometer',fmtDeg(fresh?point.temp:null),'Temperatuur nu',weatherCurrentUrl(d),'road-now-tile')}
+        ${sourceTile('feels',fmtDeg(fresh?point.feel:null),'Gevoel nu',weatherCurrentUrl(d),'road-now-tile')}
+        ${sourceTile('wind',fmt(fresh?point.speed:null,' km/u'),'Wind nu',weatherCurrentUrl(d),'road-now-tile')}
         ${sourceTile('rain',rainText,'Neerslag nu',weatherCurrentUrl(d),'road-now-tile','Modelwaarde voor neerslag · Open-Meteo')}
         ${sourceTile('humidity',humidityText,'Luchtvochtigheid',weatherCurrentUrl(d),'road-now-tile','Actuele relatieve luchtvochtigheid · Open-Meteo')}
         ${sourceTile('compass',bearing,'Wind uit',weatherCurrentUrl(d),'road-now-tile','Actuele windrichting op 10 meter · Open-Meteo')}
@@ -614,7 +618,7 @@
   });
   const weatherCurrentUrl=d=>'https://api.open-meteo.com/v1/forecast?'+new URLSearchParams({
     latitude:String(d.lat),longitude:String(d.lon),
-    current:'cloud_cover,precipitation,relative_humidity_2m,wind_direction_10m,visibility',
+    current:CURRENT_FIELDS,
     timezone:LOCAL_TZ(d)
   });
   const solarSourceUrl=d=>'https://api.sunrise-sunset.org/v2?'+new URLSearchParams({
@@ -1110,13 +1114,27 @@
     return '<svg viewBox="0 0 240 48" width="100%" role="img" aria-label="Trend afgelopen zes uur"><path d="M0 '+y(0)+' H240" stroke="currentColor" opacity=".25" fill="none"/><path d="'+path+'" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>';
   }
   function localHour(d){return Number(new Intl.DateTimeFormat('en-GB',{timeZone:LOCAL_TZ(d),hour:'2-digit',hourCycle:'h23'}).format(new Date()));}
+  // Low precision astronomical model, sufficient for indicative observing conditions.
+  function skyAt(d,date=new Date()){
+    const rad=Math.PI/180, sin=x=>Math.sin(x*rad),cos=x=>Math.cos(x*rad),atan=(y,x)=>Math.atan2(y,x)/rad,asin=x=>Math.asin(Math.max(-1,Math.min(1,x)))/rad;
+    const days=date.getTime()/86400000-10957.5, M=357.529+0.98560028*days,L=280.459+0.98564736*days+1.915*sin(M)+0.020*sin(2*M),eps=23.439-0.00000036*days;
+    const sid=280.46061837+360.98564736629*days+d.lon;
+    const altitude=(ra,dec)=>asin(sin(d.lat)*sin(dec)+cos(d.lat)*cos(dec)*cos(sid-ra));
+    const sun=altitude(atan(cos(eps)*sin(L),cos(L)),asin(sin(eps)*sin(L)));
+    const ml=218.316+13.176396*days,ma=134.963+13.064993*days,mf=93.272+13.229350*days,D=297.850+12.190749*days;
+    const lon=ml+6.289*sin(ma)+1.274*sin(2*D-ma)+0.658*sin(2*D)+0.214*sin(2*ma)-0.186*sin(M),lat=5.128*sin(mf)+0.280*sin(ma+mf)+0.277*sin(ma-mf)+0.173*sin(2*D-mf);
+    const moon=altitude(atan(sin(lon)*cos(eps)-Math.tan(lat*rad)*sin(eps),cos(lon)),asin(sin(lat)*cos(eps)+cos(lat)*sin(eps)*sin(lon)));
+    const fraction=(1-cos(lon-L)*cos(lat))/2;
+    return {sun,moon,fraction,light:fraction*Math.max(0,Math.min(1,moon/30))};
+  }
   function auroraAssessment(d,oval,cloud){
     if(d.date!==dateAtHome()||d.destinationChanged||oval===null||cloud===null||n(cloud)===null)return null;
     const sw=windSummary();
     // OVATION is already driven by space weather; solar-wind trend is displayed separately to avoid double counting.
     const activity=1+9*Math.sqrt(oval/100);
-    const score=Math.max(1,Math.min(10,Math.round(activity*(1-.85*cloud/100))));
-    return {score,activity:Math.round(activity),sw};
+    const sky=skyAt(d),dark=Math.max(0,Math.min(1,(-sky.sun-4)/8));
+    const score=Math.max(1,Math.min(10,Math.round(activity*(1-.85*cloud/100)*(1-.2*sky.light)*dark)));
+    return {score,activity:Math.round(activity),sw,sky};
   }
   function auroraContent(d){
     d=localPoint(d);
@@ -1130,15 +1148,16 @@
       ?'Nordlyskart Trip Planner voor de geplande bestemming. De langetermijnbeoordeling is niet automatisch uitleesbaar.'
       :'Geen plaatsgebonden Nordlyskart-planner gekoppeld. Open de algemene noorderlichtbron.';
     const assessment=auroraAssessment(d,oval,currentCloud),sw=today?windSummary():null;
-    const nextCloud=cloud?.next||[];
+    const sky=today&&!d.destinationChanged?skyAt(d):null;
+    const nextCloud=today&&cloud?.checkedAt&&Date.now()-cloud.checkedAt<25*60000?(cloud.next||[]).filter(x=>x.at>=Date.now()):[];
     const clearing=nextCloud.some(x=>x.value<=35);
-    const advice=!assessment?'Geen actuele lokale score beschikbaar.':currentCloud<=30?'Heldere hemel: kijk ook bij rustige activiteit.':assessment.score>=7?'Kansrijk: camera gereedzetten.':clearing?'Mogelijke opklaring komende uren.':assessment.score<5&&currentCloud>=70&&nextCloud.length>=2&&nextCloud.every(x=>x.value>=70)?'Veel bewolking komende uren: rust is verstandig.':'Bekijk de lokale hemel en mogelijke opklaringen.';
+    const advice=!assessment?'Geen actuele lokale score beschikbaar.':sky.sun>-6?'Nog te licht; kijk later opnieuw.':currentCloud<=30?'Heldere hemel: kijk ook bij rustige activiteit.':assessment.score>=7?'Kansrijk: camera gereedzetten.':clearing?'Mogelijke opklaring komende uren.':assessment.score<5&&currentCloud>=70&&nextCloud.length>=2&&nextCloud.every(x=>x.value>=70)?'Veel bewolking komende uren: rust is verstandig.':'Bekijk de lokale hemel en mogelijke opklaringen.';
     const tiles=[
       {icon:'moonstar',label:'Vooruitzicht',value:'—',url:plannerUrl,title:plannerTitle},
       {icon:'cloudy',label:'Bewolking nacht',value:n(w?.nightCloud)===null?'—':Math.round(w.nightCloud)+'%',
         url:weatherDailyUrl(d),title:'Modelgemiddelde van 18:00 tot 06:00 lokale tijd op de geselecteerde nacht · Open-Meteo'},
-      {icon:'moon',label:'Maanlicht',value:n(w?.moonlight)===null?'—':Math.round(w.moonlight)+'%',
-        url:weatherDailyUrl(d),title:'Benaderd verlicht deel van de maan uit de Open-Meteo-maanfase; zegt niet of de maan boven de horizon staat'},
+      {icon:'moon',label:'Maanlicht',value:sky?(sky.moon<=0?'Onder horizon':Math.round(sky.fraction*100)+'%'):n(w?.moonlight)===null?'—':Math.round(w.moonlight)+'%',
+        url:weatherDailyUrl(d),title:'Indicatieve maanverlichting en actuele horizonstatus; toekomstige dagen tonen alleen maanverlichting'},
       {icon:'moonstar',label:'Aurora nu',value:oval===null?'—':Math.round(oval)+'%',
         url:'https://www.spaceweather.gov/products/aurora-30-minute-forecast',
         title:'NOAA OVATION model voor circa 30 minuten vanaf nu; geen garantie op zichtbaarheid'},
@@ -1147,7 +1166,7 @@
       {icon:'compass',label:'Kp nu',value:kp===null?'—':kp.toLocaleString('nl-NL',{maximumFractionDigits:1}),
         url:'https://www.spaceweather.gov/products/planetary-k-index',title:'Actuele planetaire Kp-index · NOAA'}
     ];
-    return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · ${d.gps?'GPS-locatie':'geplande locatie'}</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans; alleen kortetermijnmodel en actuele bewolking. Maanhoogte en duisternis nog niet verwerkt. ${d.gps?esc(gpsStatus):''}</small></div></div></div>
+    return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · ${d.gps?'GPS-locatie':'geplande locatie'}</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans. Bewolking, aurora, duisternis en maanlicht tellen mee. ${sky?'Zon '+Math.round(sky.sun)+'°, maan '+Math.round(sky.moon)+'° (benadering).':''} ${d.gps?esc(gpsStatus):''}</small></div></div></div>
       <div class="aurora-tiles">${tiles.map(t=>sourceTile(t.icon,t.value,t.label,t.url,'aurora-tile',t.title)).join('')}</div>
       ${today&&nextCloud.length?'<p>Bewolking komende uren: '+nextCloud.map(x=>esc(x.time)+' '+Math.round(x.value)+'%').join(' · ')+'</p>':''}
       <details class="cockpit-more"><summary>Zonnewind · afgelopen 6 uur</summary>
@@ -1163,6 +1182,9 @@
       ? $('sideDetail').querySelector('.aurora-dynamic')
       : $('timeline').querySelector('.day-card.is-open .aurora-dynamic');
     updateDynamicPanel(target,auroraContent(d));
+    const root=target?.closest('.detail-inner');
+    const panel=root?.querySelector('.cockpit-panel--aurora'),route=root?.querySelector('.cockpit-panel--route-weather');
+    if(panel&&route&&d.date===dateAtHome()){const p=localPoint(d);if(skyAt(p).sun<=-6&&(localHour(p)>=12||localHour(p)<6)){if(route.nextElementSibling===panel)route.before(panel);}else if(panel.nextElementSibling===route)panel.before(route),root.querySelector('.nord-overview')?.after(route);}
     const nowTarget=desktopLayout.matches
       ? $('sideDetail').querySelector('.road-now-dynamic')
       : $('timeline').querySelector('.day-card.is-open .road-now-dynamic');
@@ -1212,7 +1234,7 @@
         const cloud=num('cloud_cover'),humidity=num('relative_humidity_2m'),precip=num('precipitation'),
           direction=num('wind_direction_10m'),visibility=num('visibility');
         const next=(result?.hourly?.time||[]).map((t,i)=>({time:String(t).slice(11,16),at:Date.parse(t+'Z')-offset*1000,value:n(result.hourly.cloud_cover?.[i])})).filter(x=>x.at>=checkedAt&&x.at<=checkedAt+3*3600000&&x.value!==null&&x.value>=0&&x.value<=100);
-        auroraState.cloud.set(id,{at:sampled,checkedAt,next,
+        auroraState.cloud.set(id,{at:sampled,checkedAt,next,temp:num('temperature_2m'),feel:num('apparent_temperature'),speed:num('wind_speed_10m'),
           value:cloud!==null&&cloud>=0&&cloud<=100?cloud:null,
           precip:precip!==null&&precip>=0?precip:null,
           humidity:humidity!==null&&humidity>=0&&humidity<=100?humidity:null,
@@ -1477,11 +1499,11 @@
   // De actuele velden worden alleen voor een locatie van vandaag meegevraagd.
   const forecastPending=new Map(),sunPending=new Map();
   const forecastKey=d=>[d.lat,d.lon,LOCAL_TZ(d)].join('|');
-  const CURRENT_FIELDS='cloud_cover,precipitation,relative_humidity_2m,wind_direction_10m,visibility';
+  const CURRENT_FIELDS='cloud_cover,precipitation,relative_humidity_2m,wind_direction_10m,visibility,temperature_2m,apparent_temperature,wind_speed_10m';
   function getForecast(d){
-    const key=forecastKey(d);
-    if(forecastPending.has(key))return forecastPending.get(key);
     const today=d.date===dateAtHome()&&!d.destinationChanged;
+    const key=forecastKey(d)+'|'+today;
+    if(forecastPending.has(key))return forecastPending.get(key);
     const q=new URLSearchParams({latitude:String(d.lat),longitude:String(d.lon),daily:WEATHER_DAILY_FIELDS,hourly:WEATHER_HOURLY_FIELDS,timezone:LOCAL_TZ(d),forecast_days:'16'});
     if(today)q.set('current',CURRENT_FIELDS);
     const job=getJSON('https://api.open-meteo.com/v1/forecast?'+q,11000)
@@ -1560,7 +1582,7 @@
       if(pendingRefresh){const again=pendingForce;pendingRefresh=false;pendingForce=false;refresh(again);}
     }
   }
-  function changeMode(m){mode=m;safePut('mode',mode);selected=null;render();refresh()}
+  function changeMode(m){mode=m;safePut('mode',mode);selected=null;render();refresh();requestGPS()}
   // Laat de Safari-adresbalk en de themaknop dezelfde systeem- of gebruikersmodus volgen.
   const systemDark=matchMedia('(prefers-color-scheme: dark)');
   const actualTheme=()=>document.documentElement.dataset.theme||(systemDark.matches?'dark':'light');
@@ -1583,6 +1605,17 @@
   systemDark.addEventListener('change',()=>{if(!document.documentElement.dataset.theme)syncBrowserTheme()});
   $('refresh').addEventListener('click',()=>{if(navigator.onLine===false){updateStatus();return;}requestGPS();refresh(true);fetchAurora(true).catch(()=>{});const d=days().find(x=>x.id===selected);if(d){fetchRoadAlerts(d,true).catch(()=>{});loadRouteWeather(d,true).catch(()=>{});loadFuel(fuelCountry(d),true).catch(()=>{});loadRegionalFuel(d,true).catch(()=>{});fetchFx(true).catch(()=>{});}});
   $('theme').addEventListener('click',changeTheme);
+  // The viewing link is never committed or sent to a third-party proxy.
+  const psForm=$('polarsteps-form'),psInput=$('polarsteps-url'),psStatus=$('polarsteps-sync'),psOpen=$('polarsteps-open');
+  function showPolarsteps(){
+    const saved=safeGet('polarstepsLink','');
+    if(psInput)psInput.value=saved;
+    if(psOpen){psOpen.hidden=!saved;if(saved)psOpen.href=saved;}
+    if(psStatus)psStatus.textContent=saved?'Link lokaal ingesteld · nog niet gesynchroniseerd':'Nog niet gesynchroniseerd · vaste reisplanning';
+  }
+  psForm?.addEventListener('submit',e=>{e.preventDefault();try{const u=new URL(psInput.value.trim());if(u.protocol!=='https:'||u.hostname!=='www.polarsteps.com'||!u.searchParams.get('s'))throw Error();safePut('polarstepsLink',u.href);showPolarsteps();}catch{psStatus.textContent='Gebruik de geheime HTTPS-deellink van Polarsteps.';}});
+  $('polarsteps-clear')?.addEventListener('click',()=>{safePut('polarstepsLink','');showPolarsteps();});
+  showPolarsteps();
 
   // Eén handler voor de zichtbare mobiele of desktopeditor.
   document.addEventListener('submit',event=>{
