@@ -57,6 +57,12 @@
   let selected=null;
   let gps=null,gpsStatus='Geplande locatie',gpsPending=false;
   function localPoint(d){return d&&d.date===dateAtHome()&&mode==='trip'&&gps&&Date.now()-gps.at<30*60000?{...d,lat:gps.lat,lon:gps.lon,destinationChanged:false,gps:true}:d;}
+  function locationLabel(d){
+    const coords=d.lat.toFixed(4)+'°, '+d.lon.toFixed(4)+'°';
+    const label=d.gps?'GPS · '+coords+' · ±'+Math.round(gps.accuracy)+' m':'Gepland · '+d.place+' · '+coords;
+    const url='https://www.openstreetmap.org/?mlat='+encodeURIComponent(d.lat)+'&mlon='+encodeURIComponent(d.lon)+'#map=12/'+d.lat+'/'+d.lon;
+    return '<p class="source-meta"><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>'+(d.gps?' · '+esc(new Intl.DateTimeFormat('nl-NL',{hour:'2-digit',minute:'2-digit'}).format(new Date(gps.at))):'')+'</p>';
+  }
   function requestGPS(){if(gpsPending||mode!=='trip'||!ROUTE.some(d=>d.date===dateAtHome()))return;if(!navigator.geolocation){gpsStatus='GPS niet beschikbaar';return;}gpsPending=true;navigator.geolocation.getCurrentPosition(p=>{gpsPending=false;gps={lat:p.coords.latitude,lon:p.coords.longitude,at:Date.now(),accuracy:p.coords.accuracy};gpsStatus='GPS · nauwkeurigheid '+Math.round(gps.accuracy)+' m';scheduleReadings();fetchAurora(true).catch(()=>{});},()=>{gpsPending=false;gps=null;gpsStatus='GPS niet beschikbaar · geplande locatie';scheduleReadings();fetchAurora(true).catch(()=>{});},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});}
   let busy=false, lastError=false;
 
@@ -164,6 +170,7 @@
     const sourceYr='https://www.yr.no/en';
     return `<section class="details-section road-now-section">
       <h3>Actueel weer ${d.gps?'· GPS':''} <a class="source-meta" href="${esc(weatherCurrentUrl(d))}" target="_blank" rel="noopener noreferrer" title="Open de actuele modelwaarden bij Open-Meteo">${fresh?'Model · '+updatedTime(point.at):'Model · —'}</a></h3>
+      ${locationLabel(d)}
       <div class="road-now-tiles">
         ${sourceTile('thermometer',fmtDeg(fresh?point.temp:null),'Temperatuur nu',weatherCurrentUrl(d),'road-now-tile')}
         ${sourceTile('feels',fmtDeg(fresh?point.feel:null),'Gevoel nu',weatherCurrentUrl(d),'road-now-tile')}
@@ -914,7 +921,8 @@
   function overviewContent(d){
     const w=d.destinationChanged?null:weather(d),u=urls(d);
     const today=d.date===dateAtHome();
-    const oval=today&&!d.destinationChanged?localOval(d):null;
+    const point=localPoint(d);
+    const oval=today&&!point.destinationChanged?localOval(point):null;
     const kp=today?kpNow():null;
     const night=n(w?.nightCloud),moonlight=n(w?.moonlight);
     const roadPts=roadPoints(d),road=roadPts.length&&today?roadKnown(d):null;
@@ -929,7 +937,7 @@
       heroStat('snow','Sneeuwval',n(w?.snow)===null?'—':Number(w.snow).toLocaleString('nl-NL',{maximumFractionDigits:1})+' cm',weatherDailyUrl(d),'Sneeuwval over de hele dag · Open-Meteo'),
       heroStat('night','Wolken nacht',night===null?'—':Math.round(night)+'%',weatherDailyUrl(d),'Modelgemiddelde bewolking van 18:00 tot 06:00 lokale tijd · Open-Meteo'),
       heroStat('moon','Maanlicht',moonlight===null?'—':Math.round(moonlight)+'%',weatherDailyUrl(d),'Berekende maanverlichting; geen rekening met maanhoogte · Open-Meteo'),
-      heroStat('oval','Aurora nu',oval===null?'—':Math.round(oval)+'%',auroraUrl,'NOAA OVATION kortetermijnmodel boven deze plaats, geen kans op zichtbaarheid. Alleen voor vandaag.'),
+      heroStat('oval',point.gps?'Aurora GPS':'Aurora gepland',oval===null?'—':Math.round(oval)+'%',auroraUrl,'NOAA OVATION kortetermijnmodel op de aangegeven GPS- of geplande locatie, geen kans op zichtbaarheid. Alleen voor vandaag.'),
       heroStat('kp','Kp nu',kp===null?'—':kp.toLocaleString('nl-NL',{maximumFractionDigits:1}),'https://www.spaceweather.gov/products/planetary-k-index','Actuele planetaire Kp-index. Niet de voorspelling voor de geselecteerde toekomstige datum.'),
       heroStat('daylight','Daglicht',d.destinationChanged?'—':readableSun(d,'length'),solarSourceUrl(d),'Daglicht op de geplande bestemming · Sunrise-Sunset.org'),
       heroStat('roads','Wegmeldingen',road&&n(road.closed)!==null&&n(road.other)!==null?String(road.closed+road.other):'—',roadSource,'Actieve en mogelijk geplande Vegvesen-meldingen rond enkele routepunten, geen volledige routecheck. Alleen actuele meldingen, geen voorspelling.')
@@ -1167,6 +1175,7 @@
         url:'https://www.spaceweather.gov/products/planetary-k-index',title:'Actuele planetaire Kp-index · NOAA'}
     ];
     return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · ${d.gps?'GPS-locatie':'geplande locatie'}</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans. Bewolking, aurora, duisternis en maanlicht tellen mee. ${sky?'Zon '+Math.round(sky.sun)+'°, maan '+Math.round(sky.moon)+'° (benadering).':''} ${d.gps?esc(gpsStatus):''}</small></div></div></div>
+      ${locationLabel(d)}
       <div class="aurora-tiles">${tiles.map(t=>sourceTile(t.icon,t.value,t.label,t.url,'aurora-tile',t.title)).join('')}</div>
       ${today&&nextCloud.length?'<p>Bewolking komende uren: '+nextCloud.map(x=>esc(x.time)+' '+Math.round(x.value)+'%').join(' · ')+'</p>':''}
       <details class="cockpit-more"><summary>Zonnewind · afgelopen 6 uur</summary>
@@ -1605,18 +1614,9 @@
   systemDark.addEventListener('change',()=>{if(!document.documentElement.dataset.theme)syncBrowserTheme()});
   $('refresh').addEventListener('click',()=>{if(navigator.onLine===false){updateStatus();return;}requestGPS();refresh(true);fetchAurora(true).catch(()=>{});const d=days().find(x=>x.id===selected);if(d){fetchRoadAlerts(d,true).catch(()=>{});loadRouteWeather(d,true).catch(()=>{});loadFuel(fuelCountry(d),true).catch(()=>{});loadRegionalFuel(d,true).catch(()=>{});fetchFx(true).catch(()=>{});}});
   $('theme').addEventListener('click',changeTheme);
-  // The viewing link is never committed or sent to a third-party proxy.
-  const psForm=$('polarsteps-form'),psInput=$('polarsteps-url'),psStatus=$('polarsteps-sync'),psOpen=$('polarsteps-open');
-  function showPolarsteps(){
-    const saved=safeGet('polarstepsLink','');
-    if(psInput)psInput.value=saved;
-    if(psOpen){psOpen.hidden=!saved;if(saved)psOpen.href=saved;}
-    if(psStatus)psStatus.textContent=saved?'Link lokaal ingesteld · nog niet gesynchroniseerd':'Nog niet gesynchroniseerd · vaste reisplanning';
-  }
-  psForm?.addEventListener('submit',e=>{e.preventDefault();try{const u=new URL(psInput.value.trim());if(u.protocol!=='https:'||u.hostname!=='www.polarsteps.com'||!u.searchParams.get('s'))throw Error();safePut('polarstepsLink',u.href);showPolarsteps();}catch{psStatus.textContent='Gebruik de geheime HTTPS-deellink van Polarsteps.';}});
-  $('polarsteps-clear')?.addEventListener('click',()=>{safePut('polarstepsLink','');showPolarsteps();});
-  showPolarsteps();
-
+  // Polarsteps is a viewing link intentionally shared by the trip owner.
+  // Route synchronisation requires a verified planned-step data source.
+  try{localStorage.removeItem(STORE_PREFIX+'polarstepsLink');}catch{}
   // Eén handler voor de zichtbare mobiele of desktopeditor.
   document.addEventListener('submit',event=>{
     const form=event.target.closest('form[data-stay-date]');
