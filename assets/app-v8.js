@@ -426,6 +426,13 @@
       &&oldTiles.every((tile,i)=>tile.querySelector('.label')?.textContent===newTiles[i].querySelector('.label')?.textContent)
       &&oldLinks.every((link,i)=>link.getAttribute('href')===newLinks[i].getAttribute('href'));
     if(compatible){
+      // Preserve disclosures and links, but refresh all non-tile aurora readings too.
+      if(target.classList.contains('aurora-dynamic')){
+        const opened=[...target.querySelectorAll('details')].map(el=>el.open);
+        target.replaceChildren(template.content);
+        target.querySelectorAll('details').forEach((el,i)=>{if(i<opened.length)el.open=opened[i];});
+        return;
+      }
       oldTiles.forEach((tile,i)=>{
         const incoming=newTiles[i],currentValue=tile.querySelector('.value');
         const value=incoming.querySelector('.value')?.textContent;
@@ -441,7 +448,7 @@
       const before=[...target.querySelectorAll('.source-meta')];
       const after=[...template.content.querySelectorAll('.source-meta')];
       if(before.length===after.length)before.forEach((el,i)=>{
-        if(el.textContent!==after[i].textContent)el.textContent=after[i].textContent;
+        if(el.innerHTML!==after[i].innerHTML)el.innerHTML=after[i].innerHTML;
       });
       return;
     }
@@ -932,6 +939,9 @@
       auroraSource?auroraSource+'/trip-planner':'https://nordlyskart.no/en/northern-lights';
     const summaryDate=labelDate(d.date,{weekday:'long',day:'numeric',month:'long'});
     const mainPlace=d.overnightPlace||d.place;
+    const current=auroraState.cloud.get(locationId(point));
+    const live=Boolean(point.gps&&current?.at&&Date.now()-current.at<65*60000);
+    const localTemp=live?current.temp:null;
     const stats=[
       heroStat('gust','Windstoten',fmt(w?.gust,' km/u'),weatherDailyUrl(d),'Dagmaximum windstoten in de modelverwachting · Open-Meteo'),
       heroStat('snow','Sneeuwval',n(w?.snow)===null?'—':Number(w.snow).toLocaleString('nl-NL',{maximumFractionDigits:1})+' cm',weatherDailyUrl(d),'Sneeuwval over de hele dag · Open-Meteo'),
@@ -944,7 +954,7 @@
     ].join('');
     return '<section class="nord-overview" aria-label="Weer, noorderlicht en wegmeldingen in één oogopslag">'
       +'<div class="nord-overview-head"><div class="nord-place">'
-      +'<span class="nord-eyebrow">'+esc(summaryDate)+'</span>'
+      +'<span class="nord-eyebrow">'+esc(summaryDate)+(d.stage==='trip'?' · Dag '+(ROUTE.findIndex(x=>x.date===d.date)+1)+' van '+ROUTE.length:'')+'</span>'
       +'<h2>'+esc(mainPlace)+'</h2>'
       +'<span class="nord-overview-route">'+esc(d.from+' → '+mainPlace)+'</span>'
       +(d.destinationChanged?'<span class="nord-overview-plan">Weerwaarden: geplande bestemming '+esc(d.place)+'</span>':'')
@@ -953,7 +963,8 @@
       +'<span class="nord-weather-icon">'+(forecastIconName(w)?ico(forecastIconName(w)):'')+'</span>'
       +'<strong class="'+(n(w?.temp)===null?'is-empty':'')+'" data-overview-value="temp">'+esc(fmtDeg(w?.temp))+'</strong>'
       +'<span class="nord-temp-caption">'+esc(w?.icon?forecastCondition(w):'—')+'</span></a></div>'
-      +'<div class="nord-overview-grid">'+stats+'</div>'
+      +'<div class="nord-live-context">'+(point.gps?locationLabel(point)+'<span class="nord-live-temp">'+esc(fmtDeg(localTemp))+' <small>Actueel · GPS</small></span>':'<span class="nord-eyebrow">Geplande bestemming</span>')+'</div>'
+       +'<div class="nord-overview-grid">'+stats+'</div>'
       +'<div class="nord-overview-foot"><span class="nord-weather-meta">'+esc(weatherMeta(d))+'</span></div></section>';
   }
   function refreshOverview(d){
@@ -974,11 +985,15 @@
     current.querySelectorAll('a.nord-stat').forEach((el,i)=>{
       const incoming=next.querySelectorAll('a.nord-stat')[i];
       if(!incoming)return;
+      const label=el.querySelector('.nord-stat-label'),nextLabel=incoming.querySelector('.nord-stat-label');
+      if(label&&nextLabel&&label.textContent!==nextLabel.textContent)label.textContent=nextLabel.textContent;
       for(const attr of ['aria-label','title','href']){
         const val=incoming.getAttribute(attr);
         if(val!==null&&el.getAttribute(attr)!==val)el.setAttribute(attr,val);
       }
     });
+    const oldLive=current.querySelector('.nord-live-context'),newLive=next.querySelector('.nord-live-context');
+    if(oldLive&&newLive&&oldLive.innerHTML!==newLive.innerHTML)oldLive.innerHTML=newLive.innerHTML;
     const oldMeta=current.querySelector('.nord-weather-meta'),newMeta=next.querySelector('.nord-weather-meta');
     if(oldMeta&&newMeta&&oldMeta.textContent!==newMeta.textContent)oldMeta.textContent=newMeta.textContent;
     const oldCondition=current.querySelector('.nord-temp-caption'),newCondition=next.querySelector('.nord-temp-caption');
@@ -1174,10 +1189,10 @@
       {icon:'compass',label:'Kp nu',value:kp===null?'—':kp.toLocaleString('nl-NL',{maximumFractionDigits:1}),
         url:'https://www.spaceweather.gov/products/planetary-k-index',title:'Actuele planetaire Kp-index · NOAA'}
     ];
-    return `<div class="nord-overview" style="margin-bottom:12px"><div class="nord-overview-head"><div class="nord-place"><span class="nord-eyebrow">Indicatieve waarnemingsscore · ${d.gps?'GPS-locatie':'geplande locatie'}</span><h2>${assessment?assessment.score+'/10':'—'}</h2><span class="nord-overview-route">${esc(advice)}</span><small>Geen procentuele kans. Bewolking, aurora, duisternis en maanlicht tellen mee. ${sky?'Zon '+Math.round(sky.sun)+'°, maan '+Math.round(sky.moon)+'° (benadering).':''} ${d.gps?esc(gpsStatus):''}</small></div></div></div>
+    return `<div class="aurora-hero${assessment&&assessment.score>=7?' aurora-hero--favorable':''}"><div class="aurora-ring" aria-label="Indicatieve score ${assessment?assessment.score+' van 10':'niet beschikbaar'}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="aurora-track" cx="50" cy="50" r="43"/><circle class="aurora-progress" cx="50" cy="50" r="43" pathLength="100" stroke-dasharray="${assessment?assessment.score*10:0} 100" transform="rotate(-90 50 50)"/></svg><span class="aurora-ring-value">${assessment?assessment.score:'—'}<small>/ 10</small></span></div><div class="aurora-hero-copy"><span class="nord-eyebrow">Waarnemingsscore</span><strong>${esc(advice)}</strong><small>Indicatief · geen kanspercentage</small>${sky?'<small>Zon '+Math.round(sky.sun)+'° · Maan '+Math.round(sky.moon)+'°</small>':''}</div></div>
       ${locationLabel(d)}
       <div class="aurora-tiles">${tiles.map(t=>sourceTile(t.icon,t.value,t.label,t.url,'aurora-tile',t.title)).join('')}</div>
-      ${today&&nextCloud.length?'<p>Bewolking komende uren: '+nextCloud.map(x=>esc(x.time)+' '+Math.round(x.value)+'%').join(' · ')+'</p>':''}
+      ${today&&nextCloud.length?'<div class="aurora-hours"><span class="nord-eyebrow">Bewolking komende uren</span><div class="aurora-hour-grid">'+nextCloud.map(x=>'<div><span>'+esc(x.time)+'</span><strong>'+Math.round(x.value)+'%</strong></div>').join('')+'</div></div>':''}
       <details class="cockpit-more"><summary>Zonnewind · afgelopen 6 uur</summary>
       ${sw?'<div class="aurora-tiles">'+[['Bz',sw.bz,' nT',sw.mag,0],['Bt',sw.bt,' nT',sw.mag,1],['Snelheid',sw.speed,' km/s',sw.wind,0],['Dichtheid',sw.density,' p/cm³',sw.wind,1]].map(([label,v,unit,rows,index])=>'<div class="aurora-tile"><small>'+label+'</small><strong>'+v.toLocaleString('nl-NL',{maximumFractionDigits:1})+unit+'</strong>'+spark(rows,index)+'</div>').join('')+'</div>':'<p>— Geen recente gegevens voor deze dag.</p>'}
       <div class="links">${link('NOAA zonnewind','https://www.spaceweather.gov/products/real-time-solar-wind')} ${link('Magnetometers','https://flux.phys.uit.no/geomag/')} ${link('Auroracamera’s','https://www.sgo.fi/Data/RealTime/allsky.php')}</div></details>
@@ -1362,15 +1377,15 @@
     if(!arr.some(d=>d.id===selected))selected=(mode==='trip'?arr.find(d=>d.date===dateAtHome()):null)?.id||arr[0].id;
     $('mode-preview').setAttribute('aria-pressed',String(mode==='preview'));
     $('mode-trip').setAttribute('aria-pressed',String(mode==='trip'));
-    $('range').textContent=mode==='preview'?'Actueel weer op onze routeplaatsen':'21 januari – 3 februari 2027';
+    $('range').textContent=mode==='preview'?'Actueel weer op onze routeplaatsen':(labelDate(arr[0].date,{day:'numeric',month:'long'})+' – '+labelDate(arr[arr.length-1].date,{day:'numeric',month:'long',year:'numeric'}));
     updateStatus();
     const cards=arr.map(d=>{
       const w=d.destinationChanged?null:weather(d),open=d.id===selected;
       const to=d.overnightPlace||d.place;
       const sub=(mode==='preview'?'Testetappe · ':'')+(d.from===to?'Lokale ritten':d.from+' → '+to)+(d.destinationChanged?' · gepland '+d.place:'');
-      return `<article class="day-card${open?' is-open':''}" data-id="${esc(d.id)}">
+      return `<article class="day-card${open?' is-open':''}${d.date===dateAtHome()&&mode==='trip'?' is-today':''}" data-id="${esc(d.id)}">
         <button type="button" class="day-button" data-select="${esc(d.id)}" aria-expanded="${open}" aria-controls="${desktop?'sideDetail':'detail-'+esc(d.id)}">
-        <div class="day-main"><span class="day-date"><span class="num">${esc(labelDate(d.date,{day:'numeric'}))}</span><span class="month">${esc(labelDate(d.date,{weekday:'short',month:'short'}))}</span></span>
+        <div class="day-main"><span class="day-date"><span class="num">${esc(labelDate(d.date,{day:'numeric'}))}</span><span class="month">${esc(labelDate(d.date,{weekday:'short',month:'short'}))}</span>${d.date===dateAtHome()&&mode==='trip'?'<span class="today-label">Vandaag</span>':''}</span>
         <span class="day-summary"><span class="day-title">${esc(d.overnightPlace||d.place)}${d.optional?' · optie':''}</span><span class="day-route" style="display:block">${esc(sub)}</span></span>
         <span class="day-weather"><span class="day-weather-visual">${w?.icon?ico(w.icon):''}</span><span class="reading">${fmtDeg(w?.temp)}</span><span class="feel">${feelsLike(w?.feel)}</span></span>
         ${ico('arrow','chevron')}
