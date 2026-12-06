@@ -593,3 +593,54 @@ summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-
   .glance strong{font-size:.8125rem}
   .glance-reading small{font-size:.6875rem}
 }
+
+
+/* Nord Premium: restrained surfaces, stable typography and accessible controls. */
+:root{--bg:#edf1f5;--panel:#fff;--text:#17212c;--muted:#586575;--hair:#dbe2ea;--accent:#285e83;--shade:#f0f4f8;--selected:#e2ebf3;--aurora:#236b54;--aurora-soft:#eaf4ef;--nord-radius:22px;--nord-panel-gap:14px;--nord-surface-padding:22px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e131a;--panel:#1a222d;--text:#edf2f7;--muted:#a9b6c5;--hair:#303d4b;--accent:#a7c8e8;--shade:#222e3b;--selected:#2c3b4b;--aurora:#a1dbbe;--aurora-soft:#1d332e}}
+:root[data-theme=dark]{--bg:#0e131a;--panel:#1a222d;--text:#edf2f7;--muted:#a9b6c5;--hair:#303d4b;--accent:#a7c8e8;--shade:#222e3b;--selected:#2c3b4b;--aurora:#a1dbbe;--aurora-soft:#1d332e}
+.app-shell{max-width:1220px}
+.heading{margin:20px 0 22px;align-items:flex-end}
+.heading h1{font-size:clamp(2rem,4vw,2.7rem);font-weight:680;letter-spacing:-.055em;line-height:1}
+.brand-year{font-size:.85rem;letter-spacing:.015em;font-weight:500;margin-left:4px}
+.heading-meta{gap:5px}.heading p,.update{font-size:.75rem}
+.toolbar{margin-bottom:8px}.modes{border:1px solid var(--hair);border-radius:14px;padding:3px}.modes button{border-radius:10px;font-weight:600}.icon-button{border:1px solid var(--hair)}
+.timeline{gap:8px}.day-card{border:1px solid var(--hair);border-radius:16px;box-shadow:none}.day-card.is-open{border-color:var(--accent);background:var(--panel)}.day-card.is-today .day-date .num{color:var(--accent)}.today-label{color:var(--accent);font-size:.625rem;font-weight:650;margin-top:3px}
+.day-title{font-weight:650}.day-route{line-height:1.4}.day-glance{padding-top:9px;border-top:1px solid var(--hair)}
+.nord-overview,.cockpit-panel,.cockpit-expand{border:1px solid var(--hair);border-radius:var(--nord-radius);box-shadow:none}
+.nord-overview{padding:24px 22px 15px}.nord-place h2{font-weight:670;letter-spacing:-.045em}.nord-temperature strong{font-weight:480}
+.nord-live-context{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;padding:10px 12px;border-radius:12px;background:var(--shade)}
+.nord-live-context .source-meta{margin:0;min-height:28px;display:block}.nord-live-temp{font-size:1.2rem;font-weight:600;font-variant-numeric:tabular-nums}.nord-live-temp small{font-size:.7rem;font-weight:450;color:var(--muted)}
+.nord-overview-grid{margin-top:14px}.nord-stat{min-height:76px;padding:10px 8px;gap:5px}.nord-stat-number{font-size:1.25rem}.nord-stat-label{font-size:.75rem}
+.details-section h3{font-size:1.0625rem;font-weight:650;letter-spacing:-.025em}.details-section{gap:12px}
+.weather-tiles,.aurora-tiles,.detail-rows,.road-now-tiles,.road-alert-tiles,.stage-tiles{gap:6px}
+.source-tile,.stage-tile--static{background:var(--shade);border-radius:12px;min-height:80px;padding:12px 6px}
+.source-tile .value{font-size:1.125rem;font-weight:600;letter-spacing:-.025em}.stage-tile .value{font-size:.875rem}
+.source-tile .label{font-size:.75rem;line-height:1.35}.source-tile:hover{background:var(--selected)}
+.cockpit-panel--weather .source-tile svg,.cockpit-panel--light .source-tile svg,.cockpit-panel--aurora .source-tile svg,.cockpit-duo--roads .source-tile svg{display:block;color:var(--muted);width:18px;height:18px;max-width:18px;max-height:18px;flex:0 0 18px}
+.aurora-dynamic{display:grid;gap:12px;min-width:0}
+.aurora-hero{display:flex;align-items:center;gap:18px;padding:18px;border-radius:17px;background:var(--shade);min-width:0}
+.aurora-hero--favorable{background:var(--aurora-soft)}
+.aurora-ring{width:98px;height:98px;position:relative;flex:0 0 98px;color:var(--muted)}
+.aurora-hero--favorable .aurora-ring{color:var(--aurora)}
+.aurora-ring svg{width:100%;height:100%;display:block;fill:none;stroke-width:6}
+.aurora-track{stroke:var(--hair)}.aurora-progress{stroke:currentColor;stroke-linecap:round}
+.aurora-ring-value{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2.2rem;line-height:1.05;font-weight:550;letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--text)}
+.aurora-ring-value small{font-size:.7rem;letter-spacing:0;color:var(--muted);margin-top:4px}
+.aurora-hero-copy{display:grid;gap:5px;min-width:0;flex:1}
+.aurora-hero-copy strong{font-size:1.1rem;line-height:1.25;letter-spacing:-.025em;overflow-wrap:anywhere}
+.aurora-hero-copy small{color:var(--muted);font-size:.75rem;line-height:1.4}
+.aurora-dynamic>.source-meta,.road-now-section>.source-meta{margin:0;min-height:0;display:block;overflow-wrap:anywhere}
+.aurora-hours{display:grid;gap:8px;padding:12px 14px;background:var(--shade);border-radius:12px}
+.aurora-hour-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:8px}
+.aurora-hour-grid>div{display:grid;gap:3px;text-align:center;font-variant-numeric:tabular-nums}
+.aurora-hour-grid span{font-size:.75rem;color:var(--muted)}.aurora-hour-grid strong{font-size:1.1rem}
+.cockpit-more{border-top:1px solid var(--hair);padding-top:4px}.cockpit-more summary{font-weight:550;color:var(--text)}
+.cockpit-more .aurora-tile>svg{width:100%;height:48px;max-width:none;max-height:none;flex:none;margin-top:5px}
+.links a,.stay-provider,.route-cta,.fuel-strip{border-radius:12px}
+footer{line-height:1.6}footer a{display:inline-flex;min-height:44px;align-items:center}
+@media(min-width:820px){.layout{grid-template-columns:minmax(260px,310px) minmax(0,1fr);gap:22px}}
+@media(max-width:819px){.app-shell{padding-inline:max(12px,env(safe-area-inset-left));padding-top:12px}.heading{margin:17px 0}.day-details{padding:0 8px 12px}.nord-overview,.cockpit-panel,.cockpit-panel--route-weather{padding:16px}.aurora-hero{padding:13px;gap:12px}.aurora-ring{width:84px;height:84px;flex-basis:84px}.aurora-ring-value{font-size:1.9rem}.nord-overview-grid{margin-top:12px}}
+@media(max-width:374px){.heading h1{font-size:1.75rem}.heading-meta{max-width:50%}.aurora-hero{gap:9px;padding:10px}.aurora-ring{width:72px;height:72px;flex-basis:72px}.aurora-hero-copy strong{font-size:.95rem}.source-tile .value{font-size:1rem}}
+@media(pointer:coarse){.nord-live-context .source-meta,.aurora-dynamic>.source-meta a,.road-now-section>.source-meta a{display:inline-flex;align-items:center;min-height:44px}}
+@media(prefers-reduced-motion:reduce){.aurora-progress{transition:none}}
