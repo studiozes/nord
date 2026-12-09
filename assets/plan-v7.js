@@ -230,4 +230,4 @@ window.NORD_PLAN = [
   }
 ];
 window.NORD_RETURN = "";
-window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-08T16:49:47.112079+00:00", "modifiedAt": "2026-12-06T11:47:22.648319+00:00"};
+window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-09T19:02:42.710274+00:00", "modifiedAt": "2026-12-08T18:54:56.089895+00:00"};
