@@ -1,10 +1,16 @@
 # Scandinavië-reiskaart
 
-Offline puntenkaart met 180 locaties in drie groepen: 27 overnachtingen, 64 stops en 89 reservevoorzieningen. Tankadviezen staan uitsluitend bij reservevoorzieningen. Uitwijkaccommodaties staan bij overnachtingen.
+Offline puntenkaart met 182 locaties in drie groepen: 27 overnachtingen, 66 stops en 89 reservevoorzieningen. Tankadviezen staan uitsluitend bij reservevoorzieningen. Uitwijkaccommodaties staan bij overnachtingen.
 
 - [Importeer de actuele kaart in Topo GPS](https://www.topo-gps.com/import?url=https%3A%2F%2Fraw.githubusercontent.com%2Fstudiozes%2Fnord%2Fmain%2Freiskaart%2Fscandinavie-reiskaart.kmz)
 - [KMZ downloaden](https://raw.githubusercontent.com/studiozes/nord/main/reiskaart/scandinavie-reiskaart.kmz)
 - [KML-bronbestand downloaden](https://raw.githubusercontent.com/studiozes/nord/main/reiskaart/scandinavie-reiskaart.kml)
+
+## Routelijn
+
+Naast de drie puntgroepen bevat de kaart een aparte map Route (indicatief), met dunne lijnen over het wegennet en een lichtere kleur voor veerverbindingen. De planvolgorde is afgeleid uit NORD (assets/plan-v7.js); de geometrie is berekend via Mapbox en licht vereenvoudigd. Voor de veerverbinding Kiel–Göteborg is de [OpenStreetMap-veerroute 409892450](https://www.openstreetmap.org/way/409892450) gebruikt (© OpenStreetMap contributors, ODbL; [copyright](https://www.openstreetmap.org/copyright)). Zie ook [Mapbox-kaartattributie](https://www.mapbox.com/about/maps/).
+
+Optionele stops leiden niet automatisch tot omwegen. Het traject over Senja via Botnhamn–Brensholmen is een indicatieve, het hele jaar aangeboden veerverbinding ([Visit Senja](https://www.visitsenja.no/en/ferge-og-hurtigbat-i-senjaregionen)); de actuele dienstregeling moet worden gecontroleerd. De terugrit via dezelfde wegen bij Kiel en Noordkaap en de nachtveerboot zijn eenmaal weergegeven. De openbare route begint en eindigt bij knooppunt Ewijk (A50), zonder privévertrekpunt. De route is ter oriëntatie en geen navigatie-, vaar- of winterveiligheidsadvies. Bij een planwijziging moeten de gewijzigde tracés opnieuw berekend worden.
 
 ## Kaartlabels
 
