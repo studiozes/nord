@@ -607,7 +607,7 @@ Bron: https://mapcarta.com/no/N33399462</description>
         <name>Slapen: Lofoten Basecamp</name>
         <description>Hutten | Alternatief | Prioriteit B
 Adres: Offersøyveien 1, Leknes
-Cottages als uitwijkoptie op de Lofoten. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.
+Cottages in de centraal gelegen zoekregio Offersøya / Leknes voor een verblijf op de Lofoten; geen bevestigde boeking. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.
 Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
 Bron: https://www.gites.fr/gites_lofoten-basecamp_leknes_h1729923_es.htm
 Bron: https://ladopp.no/ladestasjoner/lofoten-basecamp/</description>
@@ -632,7 +632,7 @@ Bron: https://ladopp.no/ladestasjoner/lofoten-basecamp/</description>
             <value>https://www.gites.fr/gites_lofoten-basecamp_leknes_h1729923_es.htm</value>
           </Data>
           <Data name="toelichting">
-            <value>Cottages als uitwijkoptie op de Lofoten. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.</value>
+            <value>Cottages in de centraal gelegen zoekregio Offersøya / Leknes; geen bevestigde boeking. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Hutten</value>
@@ -1224,100 +1224,6 @@ Bron: https://www.booking.nordkapp.no/en/accommodation/575963/scandic-bryggen-ho
           <coordinates>25.9757996,70.9790642,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-169">
-        <name>Slapen: Thon Hotel Kautokeino</name>
-        <description>Hotel | Alternatief | Prioriteit B
-Adres: Biedjovággeluodda 2, Kautokeino
-Uitwijk als terugrit door Finnmark/Lapland te lang wordt. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www2.bookfinnmark.com/nl/accommodatie/754203/thon-hotel-kautokeino/kaart</description>
-        <styleUrl>#slapen</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Overnachting</value>
-          </Data>
-          <Data name="regio">
-            <value>05 Lyngen en Finnmark</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Alternatief</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Accommodatie</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www2.bookfinnmark.com/nl/accommodatie/754203/thon-hotel-kautokeino/kaart</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Uitwijk als terugrit door Finnmark/Lapland te lang wordt. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Hotel</value>
-          </Data>
-          <Data name="adres">
-            <value>Biedjovággeluodda 2, Kautokeino</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Slapen</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>23.0429926,69.0169195,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-170">
-        <name>Slapen: Grand Hotel Lapland Gällivare</name>
-        <description>Hotel | Alternatief | Prioriteit B
-Adres: Lasarettsgatan 1, Gällivare
-Reserve op de terugweg door Zweeds Lapland. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.avropa.se/globalassets/bilagor/1.-aktuella-rao/hotelltjanster-2024/ramavtal/23.3-15031-2024-023.pdf?v=8de7aa11131f880#page=57</description>
-        <styleUrl>#slapen</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Overnachting</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Alternatief</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Accommodatie</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.avropa.se/globalassets/bilagor/1.-aktuella-rao/hotelltjanster-2024/ramavtal/23.3-15031-2024-023.pdf?v=8de7aa11131f880#page=57</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Reserve op de terugweg door Zweeds Lapland. Beschikbaarheid controleren. Controleer beschikbaarheid, winteropening, twee aparte slaapplaatsen, douche en eventuele keuken; budget circa EUR 100 tenzij anders gekozen.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Hotel</value>
-          </Data>
-          <Data name="adres">
-            <value>Lasarettsgatan 1, Gällivare</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Slapen</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>20.6533890,67.1339380,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-171">
         <name>Slapen: First Camp Arcus-Luleå</name>
         <description>Hutten | Alternatief | Prioriteit B
@@ -1331,7 +1237,7 @@ Bron: https://www.pincamp.com/campings/first-camp-lulea</description>
             <value>Overnachting</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -1378,7 +1284,7 @@ Bron: https://www2.visitgavle.se/en/accommodation/894033/scandic-g%C3%A4vle-v%C3
             <value>Overnachting</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -1410,6 +1316,159 @@ Bron: https://www2.visitgavle.se/en/accommodation/894033/scandic-g%C3%A4vle-v%C3
         </ExtendedData>
         <Point>
           <coordinates>17.0873770,60.6712230,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-201">
+        <name>Slapen: Vuotson Maja B&amp;B</name>
+        <description>B&amp;B / hutten | Kandidaat | Prioriteit A
+Adres: Ivalontie 8775, Vuotso, Finland
+Voorkeursgebied rond Vuotso; vraag passende kamer of Ranta Äärelä-hut met sauna, keuken en eigen sanitair. Hut kan op een andere locatie liggen; verifieer adres, bedden, prijs en winterbeschikbaarheid.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://vuotsonmaja.fi/English/index.html
+Coördinaatbron: https://mapcarta.com/W846682324 (terrein)</description>
+        <styleUrl>#slapen</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Overnachting</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Kandidaat</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Accommodatie</value>
+          </Data>
+          <Data name="bron">
+            <value>https://vuotsonmaja.fi/English/index.html</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Voorkeursgebied rond Vuotso; vraag passende kamer of Ranta Äärelä-hut met sauna, keuken en eigen sanitair. Hut kan op een andere locatie liggen; verifieer adres, bedden, prijs en winterbeschikbaarheid.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>B&amp;B / hutten</value>
+          </Data>
+          <Data name="adres">
+            <value>Ivalontie 8775, Vuotso, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W846682324 (terrein)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Slapen</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.1296400,68.1067700,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-202">
+        <name>Slapen: Ivalo River Camping</name>
+        <description>Hutten | Alternatief | Prioriteit B
+Adres: Kerttuojantie 1, Ivalo, Finland
+Twin Cottage met twee losse bedden en eenvoudige maaltijdvoorzieningen; gedeeld sanitair. Controleer winterbeschikbaarheid, prijs en bedlinnen.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://ivalorivercamping.com/stay/twin-cottage/
+Coördinaatbron: https://www.ivalorivercamping.com/ (GPS exploitant)</description>
+        <styleUrl>#slapen</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Overnachting</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Alternatief</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Accommodatie</value>
+          </Data>
+          <Data name="bron">
+            <value>https://ivalorivercamping.com/stay/twin-cottage/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Twin Cottage met twee losse bedden en eenvoudige maaltijdvoorzieningen; gedeeld sanitair. Controleer winterbeschikbaarheid, prijs en bedlinnen.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Hutten</value>
+          </Data>
+          <Data name="adres">
+            <value>Kerttuojantie 1, Ivalo, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://www.ivalorivercamping.com/ (GPS exploitant)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Slapen</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.5425900,68.6247410,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-203">
+        <name>Slapen: Kaamasen Kievari</name>
+        <description>Appartement | Alternatief | Prioriteit B
+Adres: Kaamasentie 2855, Kaamanen, Finland
+Appartementen met keuken en eigen douche; brandstof en winkel bij de herberg tijdens openingstijden. Controleer beschikbaarheid en twee bedden.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://kaamasenkievari.fi/en/accommodation/
+Coördinaatbron: Mapbox-adresgeocodering; https://kaamasenkievari.fi/en/contact/</description>
+        <styleUrl>#slapen</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Overnachting</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Alternatief</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Accommodatie</value>
+          </Data>
+          <Data name="bron">
+            <value>https://kaamasenkievari.fi/en/accommodation/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Appartementen met keuken en eigen douche; brandstof en winkel bij de herberg tijdens openingstijden. Controleer beschikbaarheid en twee bedden.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Appartement</value>
+          </Data>
+          <Data name="adres">
+            <value>Kaamasentie 2855, Kaamanen, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering; https://kaamasenkievari.fi/en/contact/</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Slapen</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.1958294,69.1029884,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -3894,97 +3953,6 @@ Bron: https://latitude.to/articles-by-country/no/norway/264788/world-heritage-ro
           <coordinates>23.1853000,69.9418000,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-187">
-        <name>Cultuur: Juhls Silvergallery</name>
-        <description>Culturele stop | Optioneel | Prioriteit B
-Adres: Galaniituluodda, Kautokeino
-Bijzondere zilversmederij en Sámi-cultuur, winteruren 2026/27 gepubliceerd. Telefoon +47 78 48 43 30.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.juhls.no/en/contact-us/
-Bron: https://mapcarta.com/no/N815449923</description>
-        <styleUrl>#cultuur</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Stop</value>
-          </Data>
-          <Data name="regio">
-            <value>05 Lyngen en Finnmark</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Optioneel</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Bezienswaardigheid</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.juhls.no/en/contact-us/</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Bijzondere zilversmederij en Sámi-cultuur, winteruren 2026/27 gepubliceerd. Telefoon +47 78 48 43 30.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Culturele stop</value>
-          </Data>
-          <Data name="adres">
-            <value>Galaniituluodda, Kautokeino</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://mapcarta.com/no/N815449923</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Cultuur</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>23.0313300,68.9941100,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-072">
-        <name>Foto: Máze</name>
-        <description>Routepunten | Prioriteit B | Optioneel
-Regio langs E45; niet als specifieke natuurreservaatparking gebruiken.
-Puntsoort: Dorpslocatie
-Bron: https://stadnamn.kartverket.no/fakta/685379</description>
-        <styleUrl>#foto</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Stop</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Optioneel</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Dorpslocatie</value>
-          </Data>
-          <Data name="bron">
-            <value>https://stadnamn.kartverket.no/fakta/685379</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Regio langs E45; niet als specifieke natuurreservaatparking gebruiken.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Routepunten</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Foto</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>23.66698,69.44385,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-075">
         <name>Foto: Gammelstad kerkstad</name>
         <description>Fotostops | Prioriteit B | Optioneel
@@ -3997,7 +3965,7 @@ Bron: https://whc.unesco.org/en/list/762/maps/</description>
             <value>Stop</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -4037,7 +4005,7 @@ Bron: https://husbilsplats.se/rest-area/hoga-kusten-bron/</description>
             <value>Stop</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -4063,53 +4031,6 @@ Bron: https://husbilsplats.se/rest-area/hoga-kusten-bron/</description>
         </ExtendedData>
         <Point>
           <coordinates>17.951738,62.804548,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-184">
-        <name>Foto: Zweedse poolcirkel E10 Lansjärv</name>
-        <description>Fotostop | Optioneel | Prioriteit B
-Adres: E10, bij Lansjärv
-Tweede poolcirkelpassage op de terugweg; alleen veilig stoppen als de stopplaats sneeuwvrij en toegankelijk is.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://park4night.com/en/place/20463</description>
-        <styleUrl>#foto</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Stop</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Optioneel</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Bezienswaardigheid</value>
-          </Data>
-          <Data name="bron">
-            <value>https://park4night.com/en/place/20463</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Tweede poolcirkelpassage op de terugweg; alleen veilig stoppen als de stopplaats sneeuwvrij en toegankelijk is.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Fotostop</value>
-          </Data>
-          <Data name="adres">
-            <value>E10, bij Lansjärv</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Foto</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>22.3332000,66.5511000,0</coordinates>
         </Point>
       </Placemark>
       <Placemark id="poi-199">
@@ -4202,6 +4123,108 @@ Coördinaatbron: https://mapcarta.com/N746873264</description>
         </ExtendedData>
         <Point>
           <coordinates>18.03186,69.60785</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-204">
+        <name>Cultuur: Santa Claus Village / Poolcirkel</name>
+        <description>Bezienswaardigheid | Geplande stop | Prioriteit A
+Adres: Tähtikuja 1, Rovaniemi, Finland
+Dorp op de poolcirkel ten noorden van Rovaniemi; controleer openingstijden van afzonderlijke attracties.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://santaclausvillage.info/info-and-tips/getting-here-and-moving-around/
+Coördinaatbron: https://santaclausvillage.info/contact-us/ (GPS exploitant)</description>
+        <styleUrl>#cultuur</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Geplande stop</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Bezienswaardigheid</value>
+          </Data>
+          <Data name="bron">
+            <value>https://santaclausvillage.info/info-and-tips/getting-here-and-moving-around/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Dorp op de poolcirkel ten noorden van Rovaniemi; controleer openingstijden van afzonderlijke attracties.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Bezienswaardigheid</value>
+          </Data>
+          <Data name="adres">
+            <value>Tähtikuja 1, Rovaniemi, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://santaclausvillage.info/contact-us/ (GPS exploitant)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Cultuur</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.8476222,66.5436417,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-205">
+        <name>Cultuur: Siida Sámi Museum Inari</name>
+        <description>Museum | Optioneel | Prioriteit B
+Adres: Inarintie 46, Inari, Finland
+Sámi-museum en natuurcentrum bij het Inarimeer. Optionele stop afhankelijk van beschikbare tijd.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://siida.fi/en/about-us/contact-information/
+Coördinaatbron: Mapbox-adresgeocodering</description>
+        <styleUrl>#cultuur</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Bezienswaardigheid</value>
+          </Data>
+          <Data name="bron">
+            <value>https://siida.fi/en/about-us/contact-information/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Sámi-museum en natuurcentrum bij het Inarimeer. Optionele stop afhankelijk van beschikbare tijd.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Museum</value>
+          </Data>
+          <Data name="adres">
+            <value>Inarintie 46, Inari, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Cultuur</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.0136570,68.9107346,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -4607,63 +4630,6 @@ Bron: https://mapcarta.com/N454377025</description>
           <coordinates>25.0694300,70.4751500,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-109">
-        <name>Tankadvies: Circle K Kautokeino</name>
-        <description>Tankstation | Tankadvies | Prioriteit A
-Adres: Fievroluodda 3, Kautokeino
-TANKADVIES: vol vóór de grens en de lange noord-Zweedse binnendoorrit. Neste Kaaresuvanto is extra reserve. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.circlek.no/station/circle-k-kautokeino
-Bron: https://postmapia.com/en/norway/finnmark/kautokeino/circle-k-kautokeino</description>
-        <styleUrl>#tankadvies</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>05 Lyngen en Finnmark</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>A</value>
-          </Data>
-          <Data name="status">
-            <value>Tankadvies</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.circlek.no/station/circle-k-kautokeino</value>
-          </Data>
-          <Data name="toelichting">
-            <value>TANKADVIES: vol vóór de grens en de lange noord-Zweedse binnendoorrit. Neste Kaaresuvanto is extra reserve. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="adres">
-            <value>Fievroluodda 3, Kautokeino</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://postmapia.com/en/norway/finnmark/kautokeino/circle-k-kautokeino</value>
-          </Data>
-          <Data name="tankadvies">
-            <value>Ja</value>
-          </Data>
-          <Data name="veiligheidsbron">
-            <value>https://www.vegvesen.no/en/traffic-information/trafikksikkerhet/how-to-drive-in-a-convoy/</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tankadvies</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>23.0470500,69.0212300,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-105">
         <name>Tankadvies: Circle K Storslett</name>
         <description>Tankstation | Tankadvies | Prioriteit A
@@ -4719,120 +4685,6 @@ Bron: https://www.truckfly.com/en/poi-details/circle-k-storslett/6223/</descript
         </ExtendedData>
         <Point>
           <coordinates>21.0271030,69.7718170,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-110">
-        <name>Tankadvies + supermarkt: Neste Kaaresuvanto</name>
-        <description>Tankstation + supermarkt | Tankadvies | Prioriteit A
-Adres: Käsivarrentie 3767, Kaaresuvanto, Finland
-TANKADVIES: net over de Finse grens; benzine 95 E10 en 98 E5, winkel/restaurant. Kleine afwijking afhankelijk van route; let op Finse tijdzone. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://asemat.neste.fi/neste-enontekio-karesuvanto-kasivarrentie
-Bron: https://park4night.com/nl/place/436775</description>
-        <styleUrl>#tankadvies</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>A</value>
-          </Data>
-          <Data name="status">
-            <value>Tankadvies</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="bron">
-            <value>https://asemat.neste.fi/neste-enontekio-karesuvanto-kasivarrentie</value>
-          </Data>
-          <Data name="toelichting">
-            <value>TANKADVIES: net over de Finse grens; benzine 95 E10 en 98 E5, winkel/restaurant. Kleine afwijking afhankelijk van route; let op Finse tijdzone. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation + supermarkt</value>
-          </Data>
-          <Data name="adres">
-            <value>Käsivarrentie 3767, Kaaresuvanto, Finland</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://park4night.com/nl/place/436775</value>
-          </Data>
-          <Data name="tankadvies">
-            <value>Ja</value>
-          </Data>
-          <Data name="veiligheidsbron">
-            <value>https://www.vegvesen.no/en/traffic-information/trafikksikkerhet/how-to-drive-in-a-convoy/</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tankadvies + supermarkt</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>22.4815000,68.4500000,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-113">
-        <name>Tankadvies: Circle K Gällivare</name>
-        <description>Tankstation | Tankadvies | Prioriteit A
-Adres: Parkgatan 1, Gällivare
-TANKADVIES: doe dit voor de lange E10-etappe via Överkalix richting kust. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.circlek.se/station/circle-k-gallivare
-Bron: https://oppettider.net/spots/circle-k-gallivare-parkgatan-ea13d5b07e</description>
-        <styleUrl>#tankadvies</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>A</value>
-          </Data>
-          <Data name="status">
-            <value>Tankadvies</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.circlek.se/station/circle-k-gallivare</value>
-          </Data>
-          <Data name="toelichting">
-            <value>TANKADVIES: doe dit voor de lange E10-etappe via Överkalix richting kust. Dit is een aanbevolen tankmoment, geen bewering dat er nergens onderweg andere pompen zijn. Begin een mogelijke konvooipassage met volle tank.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="adres">
-            <value>Parkgatan 1, Gällivare</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://oppettider.net/spots/circle-k-gallivare-parkgatan-ea13d5b07e</value>
-          </Data>
-          <Data name="tankadvies">
-            <value>Ja</value>
-          </Data>
-          <Data name="veiligheidsbron">
-            <value>https://www.vegvesen.no/en/traffic-information/trafikksikkerhet/how-to-drive-in-a-convoy/</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tankadvies</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>20.6592400,67.1379000,0</coordinates>
         </Point>
       </Placemark>
       <Placemark id="poi-080">
@@ -6052,7 +5904,7 @@ Bron: https://oppettider.net/spots/circle-k-borlaenge-bygatan-baf389e46c</descri
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6100,7 +5952,7 @@ Bron: https://se.near-place.com/gas_station-nearby-circle-k-gavle-bro-gavle-brov
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6150,7 +6002,7 @@ Bron: https://oppettider.net/spots/circle-k-lulea-stationsgatan-62fa5d00f8</desc
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6198,7 +6050,7 @@ Bron: https://openchargemap.io/poi/details/512244</description>
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6248,7 +6100,7 @@ Bron: https://oppettider.net/spots/circle-k-skelleftea-soder-skelleftea-mackvage
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6296,7 +6148,7 @@ Bron: https://oppettider.net/spots/circle-k-sundsvall-e4-syd-sundsvall-kemivagen
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6346,7 +6198,7 @@ Bron: https://oppettider.net/spots/circle-k-umea-teg-umea-tegsvaegen-8a7359c5ac<
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6394,7 +6246,7 @@ Bron: https://laddstationer.nu/laddplatser/laddplats-circle-k-eurostop-orebro/</
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6445,7 +6297,7 @@ Bron: https://oppettider.net/spots/circle-k-ornskoldsvik-vikingagatan-879b2cf586
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6482,53 +6334,6 @@ Bron: https://oppettider.net/spots/circle-k-ornskoldsvik-vikingagatan-879b2cf586
           <coordinates>18.7198300,63.2967200,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-111">
-        <name>Tanken: Karesuando Bensin</name>
-        <description>Tankstation | Reserve | Prioriteit B
-Adres: Laestadiusvägen 50, Karesuando, Zweden
-Reservezijde Zweden bij grens; controleer werkende pomp, betaalwijze en benzine.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://park4night.com/en/place/329345</description>
-        <styleUrl>#tanken</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://park4night.com/en/place/329345</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Reservezijde Zweden bij grens; controleer werkende pomp, betaalwijze en benzine.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="adres">
-            <value>Laestadiusvägen 50, Karesuando, Zweden</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tanken</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>22.4584000,68.4385000,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-115">
         <name>Tanken: OKQ8 Töre</name>
         <description>Tankstation | Reserve | Prioriteit B
@@ -6542,7 +6347,7 @@ Bron: https://oppettider.net/spots/ok-q8-bemannad-tore-klippgrand-09f42695d8</de
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -6574,108 +6379,6 @@ Bron: https://oppettider.net/spots/ok-q8-bemannad-tore-klippgrand-09f42695d8</de
         </ExtendedData>
         <Point>
           <coordinates>22.6569328,65.9110718,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-112">
-        <name>Tanken: OKQ8 Vittangi</name>
-        <description>Tankstation | Reserve | Prioriteit B
-Adres: Gästisvägen 5, Vittangi
-Tussenreserve op de E45 tussen grens en Gällivare.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://mapcarta.com/N1670312844
-Bron: https://opengovny.com/place/ChIJnRxiuYQl0UURTWhylJvdllA</description>
-        <styleUrl>#tanken</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://mapcarta.com/N1670312844</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Tussenreserve op de E45 tussen grens en Gällivare.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="adres">
-            <value>Gästisvägen 5, Vittangi</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://opengovny.com/place/ChIJnRxiuYQl0UURTWhylJvdllA</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tanken</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>21.6310273,67.6750055,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-114">
-        <name>Tanken: OKQ8 Överkalix</name>
-        <description>Tankstation | Reserve | Prioriteit B
-Adres: Storgatan 34, Överkalix
-Reserve langs de E10 na het oversteken van de Zweedse poolcirkel.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.okq8.se/hitta-station/overkalix/overkalix-storgatan
-Bron: https://oppettider.net/spots/ok-q8-bemannad-overkalix-storgatan-cbfe1d633b</description>
-        <styleUrl>#tanken</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.okq8.se/hitta-station/overkalix/overkalix-storgatan</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Reserve langs de E10 na het oversteken van de Zweedse poolcirkel.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Tankstation</value>
-          </Data>
-          <Data name="adres">
-            <value>Storgatan 34, Överkalix</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://oppettider.net/spots/ok-q8-bemannad-overkalix-storgatan-cbfe1d633b</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Tanken</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>22.8462500,66.3247223,0</coordinates>
         </Point>
       </Placemark>
       <Placemark id="poi-124">
@@ -7364,57 +7067,6 @@ Bron: https://postmapia.com/en/norway/finnmark/honningsvag/extra-honningsvag</de
           <coordinates>25.9777000,70.9805900,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-137">
-        <name>Supermarkt: Extra Kautokeino</name>
-        <description>Supermarkt | Reserve | Prioriteit B
-Adres: Báktevárri 1, Kautokeino
-Boodschappen vóór de terugrit door Lapland. Telefoon +47 97 57 74 63.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.coop.no/butikker/extra/extra-kautokeino-2569
-Bron: https://mapcarta.com/N4343043462</description>
-        <styleUrl>#supermarkt</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>05 Lyngen en Finnmark</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.coop.no/butikker/extra/extra-kautokeino-2569</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Boodschappen vóór de terugrit door Lapland. Telefoon +47 97 57 74 63.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Supermarkt</value>
-          </Data>
-          <Data name="adres">
-            <value>Báktevárri 1, Kautokeino</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://mapcarta.com/N4343043462</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Supermarkt</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>23.0467100,69.0202200,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-135">
         <name>Supermarkt: REMA 1000 Alta</name>
         <description>Supermarkt | Reserve | Prioriteit B
@@ -7513,108 +7165,6 @@ Bron: https://mapcarta.com/N805981581</description>
           <coordinates>21.0079600,69.7682500,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-195">
-        <name>Supermarkt: Coop Vittangi</name>
-        <description>Supermarkt | Reserve | Prioriteit B
-Adres: Centralvägen 26, Vittangi, Zweden
-Boodschappen tijdens de lange terugrit via Zweeds Lapland; telefoon +46 10 747 40 70. Opening controleren.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid en winteropenstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://mapcarta.com/N3625771636
-Bron: https://www.coop.se/</description>
-        <styleUrl>#supermarkt</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://mapcarta.com/N3625771636</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Boodschappen tijdens de lange terugrit via Zweeds Lapland; telefoon +46 10 747 40 70. Opening controleren.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Supermarkt</value>
-          </Data>
-          <Data name="adres">
-            <value>Centralvägen 26, Vittangi, Zweden</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://www.coop.se/</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Supermarkt</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>21.6451100,67.6773100,0</coordinates>
-        </Point>
-      </Placemark>
-      <Placemark id="poi-138">
-        <name>Supermarkt: ICA Kvantum Gällivare</name>
-        <description>Supermarkt | Reserve | Prioriteit B
-Adres: Sommarvägen 2, Gällivare
-Bevoorrading voor de terugweg.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.ica.se/butiker/kvantum/gallivare/ica-kvantum-gallivare-1004551/
-Bron: https://oppettider.net/spots/ica-kvantum-gallivare-sommarvagen-1a72ad7581</description>
-        <styleUrl>#supermarkt</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.ica.se/butiker/kvantum/gallivare/ica-kvantum-gallivare-1004551/</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Bevoorrading voor de terugweg.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Supermarkt</value>
-          </Data>
-          <Data name="adres">
-            <value>Sommarvägen 2, Gällivare</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://oppettider.net/spots/ica-kvantum-gallivare-sommarvagen-1a72ad7581</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Supermarkt</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>20.6536800,67.1574600,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-141">
         <name>Supermarkt: ICA Maxi Gävle Hemlingby</name>
         <description>Supermarkt | Reserve | Prioriteit B
@@ -7629,7 +7179,7 @@ Bron: https://oppettider.net/spots/apotek-hjartat-ica-maxi-gavle-hemlingby-kopce
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -7680,7 +7230,7 @@ Bron: https://sverigesforetagsguide.se/lulea/livsmedelsbutiker-och-stormarknader
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -7730,7 +7280,7 @@ Bron: https://mapcarta.com/W231335606</description>
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -8019,57 +7569,6 @@ Bron: https://park4night.com/en/place/567885</description>
           <coordinates>25.9676000,70.9992000,0</coordinates>
         </Point>
       </Placemark>
-      <Placemark id="poi-198">
-        <name>Garage: Bilbolaget Gällivare (Volvo)</name>
-        <description>Garage | Reserve | Prioriteit B
-Adres: Bilvägen 2, 982 38 Gällivare, Zweden
-Volvo-dealer met service- en schadeherstelwerkplaats. Bel eerst: +46 970 69 93 00.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid en winteropenstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://www.bilbolaget.com/kontakt/bilbolaget-nord/gallivare/
-Bron: https://mapcarta.com/N11904568385</description>
-        <styleUrl>#garage</styleUrl>
-        <ExtendedData>
-          <Data name="categorie">
-            <value>Reservevoorziening</value>
-          </Data>
-          <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
-          </Data>
-          <Data name="prioriteit">
-            <value>B</value>
-          </Data>
-          <Data name="status">
-            <value>Reserve</value>
-          </Data>
-          <Data name="puntsoort">
-            <value>Voorziening</value>
-          </Data>
-          <Data name="bron">
-            <value>https://www.bilbolaget.com/kontakt/bilbolaget-nord/gallivare/</value>
-          </Data>
-          <Data name="toelichting">
-            <value>Volvo-dealer met service- en schadeherstelwerkplaats. Bel eerst: +46 970 69 93 00.</value>
-          </Data>
-          <Data name="detailcategorie">
-            <value>Garage</value>
-          </Data>
-          <Data name="adres">
-            <value>Bilvägen 2, 982 38 Gällivare, Zweden</value>
-          </Data>
-          <Data name="broncontrole">
-            <value>2026-12-20</value>
-          </Data>
-          <Data name="bron2">
-            <value>https://mapcarta.com/N11904568385</value>
-          </Data>
-          <Data name="kaartlabel">
-            <value>Garage</value>
-          </Data>
-        </ExtendedData>
-        <Point>
-          <coordinates>20.6610100,67.1497100,0</coordinates>
-        </Point>
-      </Placemark>
       <Placemark id="poi-151">
         <name>Garage: Bilbolaget Luleå</name>
         <description>Garage | Reserve | Prioriteit B
@@ -8084,7 +7583,7 @@ Bron: https://enpedal.se/laddstationer/3346-lulea-bilbolaget-nord-ab-lulea</desc
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -8323,7 +7822,7 @@ Bron: https://oppettider.net/spots/biltema-lulea-betongvagen-98860d2535</descrip
             <value>Reservevoorziening</value>
           </Data>
           <Data name="regio">
-            <value>06 Terugreis via Zweden</value>
+            <value>06 Terugreis via Finland en Zweden</value>
           </Data>
           <Data name="prioriteit">
             <value>B</value>
@@ -8679,6 +8178,210 @@ Weginformatie; geen stop- of parkeerlocatie. Controleer actuele wegcondities bij
         </ExtendedData>
         <Point>
           <coordinates>24.09215,70.26854,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-206">
+        <name>Tankadvies: Circle K Karasjok</name>
+        <description>Tankstation | Tankadvies | Prioriteit A
+Adres: Suomageaidnu 1, Karasjok, Noorwegen
+Mogelijkheid om te tanken voor het Finse binnenland; controleer brandstof, opening en actuele voorraad.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.circlek.no/station/circle-k-karasjok
+Coördinaatbron: Mapbox-adresgeocodering</description>
+        <styleUrl>#tankadvies</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Tankadvies</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.circlek.no/station/circle-k-karasjok</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Mogelijkheid om te tanken voor het Finse binnenland; controleer brandstof, opening en actuele voorraad.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="adres">
+            <value>Suomageaidnu 1, Karasjok, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Tankadvies</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.5101379,69.4716451,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-207">
+        <name>Tankadvies: St1 Ivalo</name>
+        <description>Tankstation | Tankadvies | Prioriteit A
+Adres: Ivalontie 21, Ivalo, Finland
+Benzine 95 E10 en 98 E5 volgens exploitant; controleer betaalwijze, beschikbaarheid en actuele voorraad.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://st1.fi/asemat/ivalo
+Coördinaatbron: Mapbox-adresgeocodering</description>
+        <styleUrl>#tankadvies</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Tankadvies</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="bron">
+            <value>https://st1.fi/asemat/ivalo</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Benzine 95 E10 en 98 E5 volgens exploitant; controleer betaalwijze, beschikbaarheid en actuele voorraad.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="adres">
+            <value>Ivalontie 21, Ivalo, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Tankadvies</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.5422367,68.6543295,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-208">
+        <name>Tankadvies + supermarkt: ABC S-market Sodankylä</name>
+        <description>Tankstation | Tankadvies | Prioriteit A
+Adres: Jäämerentie 8, Sodankylä, Finland
+Tankstation en supermarkt op dezelfde locatie. Exploitant vermeldt 95 E10 en 98 E5; controleer opening van de supermarkt en brandstofbeschikbaarheid.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.abcasemat.fi/asemat/abc-s-market-sodankyla-0823174/tankkaus
+Coördinaatbron: Mapbox-adresgeocodering; https://www.abcasemat.fi/asemat/abc-s-market-sodankyla-0823174/market</description>
+        <styleUrl>#tankadvies</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Tankadvies</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.abcasemat.fi/asemat/abc-s-market-sodankyla-0823174/tankkaus</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Tankstation en supermarkt op dezelfde locatie. Exploitant vermeldt 95 E10 en 98 E5; controleer opening van de supermarkt en brandstofbeschikbaarheid.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Tankstation</value>
+          </Data>
+          <Data name="adres">
+            <value>Jäämerentie 8, Sodankylä, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering; https://www.abcasemat.fi/asemat/abc-s-market-sodankyla-0823174/market</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Tankadvies + supermarkt</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>26.5919581,67.4159928,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-209">
+        <name>Garage: Wetteri Rovaniemi (Volvo)</name>
+        <description>Garage | Reserve | Prioriteit B
+Adres: Ulakatu 12, 96300 Rovaniemi, Finland
+Volvo-service en onderdelen; werkplaats volgens exploitant op werkdagen geopend. Bel vooraf +358 20 7788 365.
+Bronnen geraadpleegd: 25-12-2026. Beschikbaarheid/openstelling niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.wetteri.fi/yhteystiedot/rovaniemi
+Coördinaatbron: Mapbox-adresgeocodering (indicatief)</description>
+        <styleUrl>#garage</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Autogarage</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.wetteri.fi/yhteystiedot/rovaniemi</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Volvo-service en onderdelen; werkplaats volgens exploitant op werkdagen geopend. Bel vooraf +358 20 7788 365.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Garage</value>
+          </Data>
+          <Data name="adres">
+            <value>Ulakatu 12, 96300 Rovaniemi, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>Mapbox-adresgeocodering (indicatief)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Garage</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.6661216,66.4863190,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -16687,11 +16390,11 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         </LineString>
       </Placemark>
       <Placemark id="route-07">
-        <name>Rijden: Moskenes – Å – Reine – Svolvær</name>
+        <name>Rijden: Moskenes – Å – Reine – Offersøya/Leknes – Svolvær</name>
         <description>Indicatief tracé · ca. 162 km (enkele reis).
-Via: Moskenes ferjekai, Å, Reine, Fredvang, Ramberg, Leknes, Henningsvær, Svolvær
+Via: Moskenes ferjekai, Å, Reine, Fredvang, Ramberg, omgeving Offersøya / Leknes, Henningsvær, Svolvær
 Bron: Routeberekening Mapbox (autoroute); https://www.mapbox.com/about/maps/
-Geen live routeadvies; controleer wegstatus en veerdienst.</description>
+De doorgaande E10 wordt eenmaal getoond; heen-en-terugritten rond de centrale uitvalsbasis zijn niet apart ingetekend. Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         <styleUrl>#route-weg</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -22301,11 +22004,11 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         </LineString>
       </Placemark>
       <Placemark id="route-15">
-        <name>Rijden: Alta – Honningsvåg – Noordkaap (heen en terug)</name>
+        <name>Rijden: Alta – Honningsvåg – Noordkaap</name>
         <description>Indicatief tracé · ca. 241 km (enkele reis).
 Via: Alta, Honningsvåg, Noordkaap parkeerterrein
 Bron: Routeberekening Mapbox (autoroute); https://www.mapbox.com/about/maps/
-Geen live routeadvies; controleer wegstatus en veerdienst.</description>
+Heenreis; het terugtraject vanaf Noordkaap naar Honningsvåg en de E69 is deels dezelfde weg. Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         <styleUrl>#route-weg</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -23544,9 +23247,9 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         </LineString>
       </Placemark>
       <Placemark id="route-16">
-        <name>Rijden: Alta – Karesuando – Gällivare – Luleå</name>
-        <description>Indicatief tracé · ca. 726 km (enkele reis).
-Via: Alta, Kautokeino, Karesuando, Vittangi, Gällivare, Gammelstad, Luleå
+        <name>Rijden: Honningsvåg – Karasjok – Ivalo – Vuotso – Rovaniemi – Luleå</name>
+        <description>Indicatief tracé · ca. 941 km (enkele reis).
+Via: Honningsvåg, Lakselv, Karasjok, Kaamanen, Inari, Ivalo, Saariselkä, Vuotso, Sodankylä, Santa Claus Village, Rovaniemi, Tornio, Haparanda, Gammelstad, Luleå.
 Bron: Routeberekening Mapbox (autoroute); https://www.mapbox.com/about/maps/
 Geen live routeadvies; controleer wegstatus en veerdienst.</description>
         <styleUrl>#route-weg</styleUrl>
@@ -23561,2210 +23264,2911 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
             <value>Routeberekening Mapbox (autoroute); https://www.mapbox.com/about/maps/</value>
           </Data>
           <Data name="lengte_km_enkele_reis">
-            <value>726</value>
+            <value>941</value>
           </Data>
           <Data name="routebron">
-            <value>NORD-planning als basis; handmatige keuze van kernroutepunten</value>
+            <value>Geactualiseerde routevolgorde via Finland; routeberekening Mapbox via de kernstops</value>
           </Data>
           <Data name="status">
             <value>Indicatief</value>
           </Data>
           <Data name="geometrie">
-            <value>Geometrie vereenvoudigd voor kaartweergave (geen navigatietrack).</value>
+            <value>Geometrie vereenvoudigd voor kaartweergave (ca. 7 m tolerantie; geen navigatietrack).</value>
           </Data>
         </ExtendedData>
         <LineString>
           <tessellate>1</tessellate>
           <altitudeMode>clampToGround</altitudeMode>
           <coordinates>
-23.27410,69.96617
-23.27320,69.96599
-23.27473,69.96508
-23.27257,69.96465
-23.26847,69.96403
-23.26719,69.96406
-23.26557,69.96393
-23.26402,69.96407
-23.26280,69.96439
-23.26159,69.96489
-23.26113,69.96526
-23.26072,69.96528
-23.25924,69.96467
-23.25717,69.96414
-23.25476,69.96374
-23.25149,69.96346
-23.23880,69.96076
-23.23659,69.96045
-23.22972,69.95973
-23.22659,69.95924
-23.22405,69.95863
-23.21987,69.95701
-23.22596,69.95509
-23.23209,69.95393
-23.23365,69.95338
-23.23488,69.95271
-23.23561,69.95199
-23.23737,69.94944
-23.24076,69.94717
-23.24172,69.94596
-23.24184,69.94452
-23.24033,69.94196
-23.24045,69.94125
-23.24091,69.94061
-23.24406,69.93862
-23.24677,69.93606
-23.24778,69.93534
-23.24899,69.93477
-23.25255,69.93348
-23.25645,69.93165
-23.25981,69.92804
-23.26051,69.92754
-23.26395,69.92577
-23.26414,69.92523
-23.26220,69.92376
-23.26027,69.92276
-23.25840,69.92103
-23.25694,69.91572
-23.24721,69.89725
-23.24664,69.89662
-23.24559,69.89625
-23.24137,69.89539
-23.23930,69.89522
-23.23513,69.89509
-23.23393,69.89496
-23.23102,69.89399
-23.22247,69.89240
-23.21607,69.89063
-23.21099,69.88960
-23.20831,69.88854
-23.20163,69.88497
-23.20106,69.88447
-23.20005,69.88295
-23.19958,69.88264
-23.19834,69.88234
-23.19416,69.88211
-23.19252,69.88187
-23.18846,69.88043
-23.18665,69.87927
-23.16228,69.85784
-23.16077,69.85609
-23.16039,69.85501
-23.16040,69.85390
-23.16359,69.83996
-23.16436,69.83892
-23.16529,69.83810
-23.16662,69.83721
-23.16878,69.83616
-23.17126,69.83526
-23.18787,69.82992
-23.18996,69.82897
-23.21990,69.80811
-23.22270,69.80674
-23.23628,69.80064
-23.24144,69.79757
-23.24313,69.79631
-23.24448,69.79440
-23.24402,69.79431
-23.24409,69.79331
-23.24269,69.79168
-23.24286,69.79077
-23.24371,69.79019
-23.24958,69.78906
-23.25064,69.78876
-23.25125,69.78835
-23.25115,69.78756
-23.25145,69.78711
-23.25244,69.78663
-23.25379,69.78635
-23.25550,69.78623
-23.26018,69.78672
-23.26230,69.78676
-23.26621,69.78625
-23.26857,69.78604
-23.27086,69.78545
-23.27241,69.78518
-23.27942,69.78469
-23.28033,69.78445
-23.28162,69.78381
-23.28336,69.78236
-23.28432,69.78179
-23.28672,69.78063
-23.28799,69.78017
-23.29104,69.77952
-23.29519,69.77905
-23.30136,69.77857
-23.30270,69.77832
-23.30681,69.77668
-23.30965,69.77471
-23.31840,69.77305
-23.31928,69.77284
-23.32007,69.77250
-23.32046,69.77221
-23.32059,69.77176
-23.31869,69.76894
-23.31859,69.76762
-23.31904,69.76730
-23.32083,69.76660
-23.32250,69.76627
-23.32468,69.76607
-23.32540,69.76588
-23.32729,69.76382
-23.32813,69.76353
-23.33070,69.76302
-23.33245,69.76223
-23.33414,69.76170
-23.33439,69.76127
-23.33435,69.76011
-23.33535,69.75907
-23.33624,69.75852
-23.33784,69.75808
-23.33914,69.75791
-23.34316,69.75760
-23.34805,69.75774
-23.35418,69.75706
-23.35624,69.75670
-23.35750,69.75624
-23.35947,69.75500
-23.36139,69.75417
-23.37366,69.75171
-23.37486,69.75137
-23.37550,69.75104
-23.37692,69.74989
-23.37989,69.74857
-23.38031,69.74824
-23.38047,69.74780
-23.38029,69.74643
-23.38121,69.74554
-23.38174,69.74452
-23.38231,69.74420
-23.38497,69.74331
-23.38599,69.74281
-23.38600,69.74249
-23.38520,69.74172
-23.38518,69.74119
-23.38684,69.73996
-23.38765,69.73910
-23.38903,69.73817
-23.38909,69.73652
-23.38969,69.73613
-23.39275,69.73496
-23.39390,69.73422
-23.39739,69.73246
-23.39882,69.73145
-23.40227,69.72979
-23.40281,69.72927
-23.40285,69.72890
-23.40184,69.72782
-23.40191,69.72730
-23.40239,69.72694
-23.40608,69.72528
-23.40635,69.72500
-23.40630,69.72447
-23.40492,69.72360
-23.40461,69.72318
-23.40478,69.72058
-23.40438,69.72006
-23.40184,69.71850
-23.40082,69.71624
-23.40112,69.71572
-23.40316,69.71439
-23.40407,69.71335
-23.40454,69.71059
-23.40560,69.70929
-23.40590,69.70787
-23.40530,69.70528
-23.40541,69.70453
-23.40629,69.70368
-23.40983,69.70157
-23.41216,69.70051
-23.41505,69.69950
-23.41585,69.69911
-23.41695,69.69788
-23.42084,69.69501
-23.42243,69.69319
-23.42466,69.69161
-23.42527,69.69099
-23.42603,69.68819
-23.42762,69.68599
-23.42809,69.68412
-23.43024,69.67919
-23.43029,69.67863
-23.42971,69.67715
-23.42974,69.67659
-23.43229,69.67412
-23.43260,69.67355
-23.43073,69.66699
-23.43576,69.65719
-23.43580,69.65633
-23.43526,69.65368
-23.43548,69.65292
-23.43656,69.65190
-23.44068,69.65022
-23.44150,69.64969
-23.44202,69.64912
-23.44538,69.63823
-23.44624,69.63777
-23.44855,69.63690
-23.45324,69.63547
-23.45431,69.63496
-23.45561,69.63362
-23.45788,69.63242
-23.46022,69.62922
-23.46234,69.62785
-23.46404,69.62633
-23.46423,69.62577
-23.46334,69.62425
-23.46326,69.62361
-23.46410,69.61988
-23.46470,69.61907
-23.47303,69.61290
-23.47496,69.61182
-23.47642,69.61133
-23.47816,69.61093
-23.48972,69.60913
-23.49081,69.60889
-23.49184,69.60850
-23.49286,69.60777
-23.49391,69.60616
-23.49404,69.60543
-23.49367,69.60405
-23.49388,69.60355
-23.49446,69.60303
-23.49551,69.60257
-23.50016,69.60107
-23.50644,69.59712
-23.50768,69.59654
-23.50982,69.59607
-23.51457,69.59578
-23.51588,69.59561
-23.51744,69.59522
-23.51915,69.59457
-23.52010,69.59400
-23.52275,69.59164
-23.52443,69.59038
-23.52722,69.58754
-23.52856,69.58681
-23.56060,69.57843
-23.56352,69.57735
-23.57795,69.57138
-23.57970,69.57078
-23.58263,69.57014
-23.59236,69.56883
-23.59441,69.56834
-23.59622,69.56770
-23.59765,69.56692
-23.59868,69.56595
-23.60225,69.55878
-23.60354,69.55719
-23.61118,69.55181
-23.61714,69.54906
-23.61831,69.54832
-23.61913,69.54754
-23.61971,69.54644
-23.61969,69.54544
-23.61514,69.53860
-23.61464,69.53716
-23.61467,69.53589
-23.61708,69.53083
-23.61794,69.52995
-23.62086,69.52761
-23.62158,69.52671
-23.62216,69.52542
-23.62749,69.50762
-23.62747,69.50356
-23.62868,69.49856
-23.62927,69.49028
-23.62958,69.48882
-23.63081,69.48703
-23.64293,69.47671
-23.64480,69.47471
-23.64572,69.47294
-23.64881,69.46443
-23.64953,69.46327
-23.65031,69.46239
-23.65189,69.46112
-23.65758,69.45781
-23.65880,69.45694
-23.65999,69.45551
-23.66015,69.45393
-23.65979,69.45315
-23.65652,69.44866
-23.65517,69.44437
-23.65444,69.44333
-23.65333,69.44226
-23.65138,69.44104
-23.64682,69.43880
-23.64507,69.43743
-23.64390,69.43689
-23.64267,69.43654
-23.64129,69.43628
-23.63616,69.43582
-23.63379,69.43546
-23.63097,69.43471
-23.62901,69.43381
-23.62804,69.43307
-23.62434,69.42913
-23.62088,69.42722
-23.62005,69.42655
-23.61475,69.41806
-23.61400,69.41628
-23.61381,69.41371
-23.61435,69.41272
-23.61609,69.41171
-23.61662,69.41109
-23.61707,69.40563
-23.61877,69.40288
-23.61811,69.40057
-23.61810,69.39830
-23.61674,69.39553
-23.61628,69.39376
-23.61228,69.39050
-23.61144,69.38952
-23.61117,69.38865
-23.61141,69.38631
-23.61092,69.38502
-23.61011,69.38410
-23.60617,69.38072
-23.60509,69.37931
-23.60287,69.37316
-23.60306,69.37247
-23.60417,69.37098
-23.60414,69.36996
-23.60007,69.36575
-23.59895,69.36201
-23.59663,69.35799
-23.59621,69.35689
-23.59624,69.35546
-23.59931,69.34648
-23.59988,69.34506
-23.60105,69.34309
-23.60092,69.34208
-23.59787,69.33809
-23.59272,69.33426
-23.59076,69.33144
-23.58453,69.32805
-23.58341,69.32709
-23.58062,69.32100
-23.57999,69.32013
-23.57842,69.31857
-23.57805,69.31780
-23.57850,69.31684
-23.58172,69.31442
-23.58205,69.31365
-23.58185,69.31298
-23.58103,69.31219
-23.57772,69.31035
-23.57606,69.30913
-23.57311,69.30493
-23.57027,69.30290
-23.56783,69.30053
-23.56588,69.29912
-23.56537,69.29843
-23.56525,69.29786
-23.56561,69.29464
-23.56623,69.29346
-23.56735,69.29231
-23.56861,69.29142
-23.57012,69.29062
-23.57669,69.28802
-23.57950,69.28674
-23.58911,69.28130
-23.58976,69.28069
-23.59010,69.27998
-23.59002,69.27795
-23.59022,69.27726
-23.59284,69.27245
-23.59395,69.27106
-23.59578,69.26973
-23.60308,69.26572
-23.60945,69.26073
-23.61093,69.26000
-23.61377,69.25894
-23.61508,69.25821
-23.61856,69.25473
-23.61899,69.25402
-23.61903,69.25347
-23.61873,69.25282
-23.61790,69.25208
-23.61220,69.24927
-23.61078,69.24808
-23.60955,69.24569
-23.60927,69.24464
-23.60932,69.24342
-23.61037,69.24013
-23.61022,69.23881
-23.60975,69.23770
-23.59434,69.21808
-23.59223,69.21479
-23.58591,69.20900
-23.58556,69.20780
-23.58611,69.20583
-23.58546,69.20472
-23.58395,69.20384
-23.58075,69.20273
-23.57158,69.20062
-23.56935,69.19990
-23.56826,69.19927
-23.56726,69.19828
-23.56639,69.19770
-23.55934,69.19460
-23.55833,69.19384
-23.55625,69.19152
-23.55475,69.19063
-23.55236,69.18953
-23.55067,69.18889
-23.54903,69.18847
-23.54700,69.18813
-23.54247,69.18760
-23.54050,69.18728
-23.53140,69.18523
-23.52671,69.18441
-23.52136,69.18377
-23.50076,69.18176
-23.48877,69.17961
-23.47407,69.17753
-23.47000,69.17660
-23.44991,69.17095
-23.44288,69.16962
-23.44140,69.16913
-23.44023,69.16857
-23.43529,69.16513
-23.42712,69.16040
-23.42471,69.15923
-23.41791,69.15635
-23.41164,69.15291
-23.40577,69.15043
-23.39803,69.14846
-23.39457,69.14793
-23.38646,69.14732
-23.37561,69.14589
-23.37205,69.14558
-23.35969,69.14477
-23.35662,69.14436
-23.35363,69.14358
-23.33940,69.13875
-23.32842,69.13453
-23.32665,69.13401
-23.32481,69.13364
-23.31526,69.13266
-23.31187,69.13239
-23.29935,69.13214
-23.29253,69.13188
-23.27108,69.13045
-23.26848,69.13021
-23.26636,69.12988
-23.26311,69.12898
-23.26197,69.12845
-23.26103,69.12778
-23.25606,69.12231
-23.25533,69.12171
-23.25015,69.11827
-23.24902,69.11780
-23.24387,69.11619
-23.24162,69.11517
-23.23237,69.10874
-23.23141,69.10768
-23.23020,69.10560
-23.22828,69.10426
-23.22654,69.10352
-23.22130,69.10167
-23.21891,69.10105
-23.21434,69.10011
-23.21249,69.09955
-23.19728,69.09364
-23.19528,69.09252
-23.19455,69.09178
-23.19422,69.09112
-23.19248,69.08278
-23.19263,69.08142
-23.19454,69.07627
-23.19412,69.07516
-23.19283,69.07422
-23.17972,69.06913
-23.17717,69.06834
-23.17335,69.06758
-23.16054,69.06589
-23.15831,69.06550
-23.15558,69.06483
-23.14890,69.06283
-23.13672,69.05983
-23.11905,69.05363
-23.11738,69.05281
-23.11465,69.05098
-23.11320,69.05037
-23.11187,69.04997
-23.11009,69.04958
-23.10770,69.04927
-23.10176,69.04910
-23.09949,69.04892
-23.09172,69.04776
-23.08898,69.04707
-23.08715,69.04632
-23.08607,69.04564
-23.08325,69.04272
-23.08203,69.04175
-23.07622,69.03857
-23.07541,69.03786
-23.07415,69.03613
-23.07256,69.03504
-23.06584,69.03186
-23.05617,69.02935
-23.05494,69.02892
-23.05376,69.02834
-23.05267,69.02745
-23.04551,69.02036
-23.04516,69.01959
-23.04534,69.01752
-23.04517,69.01687
-23.04227,69.01440
-23.04141,69.01321
-23.04038,69.00953
-23.04034,69.00868
-23.04077,69.00774
-23.04311,69.00461
-23.04313,69.00398
-23.04230,69.00332
-23.03680,69.00041
-23.03578,68.99925
-23.03563,68.99815
-23.03630,68.99694
-23.04013,68.99340
-23.04224,68.99210
-23.04672,68.98996
-23.04980,68.98740
-23.05240,68.98564
-23.05433,68.98399
-23.05602,68.98332
-23.06279,68.98172
-23.06592,68.98071
-23.06808,68.97975
-23.07618,68.97548
-23.07736,68.97458
-23.07832,68.97354
-23.08012,68.96987
-23.08124,68.96847
-23.08316,68.96696
-23.08747,68.96440
-23.09079,68.96137
-23.09201,68.95952
-23.09219,68.95757
-23.09164,68.95639
-23.08966,68.95415
-23.08850,68.95236
-23.08815,68.95117
-23.08826,68.95021
-23.09379,68.94302
-23.09699,68.93991
-23.10184,68.92910
-23.10276,68.92799
-23.10557,68.92566
-23.10650,68.92439
-23.10988,68.91719
-23.10955,68.91033
-23.11000,68.90876
-23.11152,68.90717
-23.13172,68.89073
-23.13368,68.88965
-23.13722,68.88845
-23.13864,68.88786
-23.13966,68.88728
-23.14053,68.88654
-23.14277,68.88182
-23.14268,68.88040
-23.14113,68.87650
-23.14144,68.87543
-23.14234,68.87452
-23.14445,68.87300
-23.14614,68.87204
-23.16615,68.86289
-23.17700,68.85610
-23.17810,68.85513
-23.18379,68.84850
-23.18599,68.84339
-23.18652,68.84257
-23.18767,68.84154
-23.18945,68.84060
-23.19136,68.83993
-23.19375,68.83939
-23.19555,68.83915
-23.19931,68.83883
-23.20076,68.83857
-23.20204,68.83807
-23.20416,68.83673
-23.20514,68.83642
-23.20625,68.83621
-23.20804,68.83605
-23.24068,68.83458
-23.24291,68.83431
-23.24490,68.83391
-23.24670,68.83335
-23.24802,68.83278
-23.26031,68.82355
-23.26195,68.82193
-23.26275,68.82060
-23.26719,68.80875
-23.26800,68.80777
-23.26985,68.80668
-23.27174,68.80608
-23.27354,68.80572
-23.28285,68.80431
-23.28550,68.80360
-23.28725,68.80283
-23.28875,68.80150
-23.29766,68.78987
-23.29832,68.78801
-23.30195,68.77320
-23.30324,68.76165
-23.30721,68.74939
-23.30679,68.74831
-23.30278,68.74436
-23.30223,68.74344
-23.30212,68.74246
-23.31220,68.71829
-23.31246,68.71633
-23.31173,68.71332
-23.31184,68.71239
-23.31481,68.70752
-23.31564,68.70661
-23.31668,68.70580
-23.31836,68.70488
-23.32083,68.70389
-23.32756,68.70213
-23.32978,68.70139
-23.33135,68.70044
-23.33197,68.69942
-23.33188,68.69836
-23.32755,68.68219
-23.32225,68.67146
-23.32076,68.66527
-23.32064,68.66393
-23.32113,68.66243
-23.32203,68.66086
-23.32678,68.65482
-23.32790,68.65274
-23.33063,68.64001
-23.32823,68.62274
-23.32839,68.62109
-23.33009,68.61760
-23.33957,68.60008
-23.33993,68.59875
-23.34112,68.58401
-23.34094,68.58216
-23.34032,68.58055
-23.33312,68.56804
-23.33133,68.56586
-23.32215,68.55682
-23.32092,68.55522
-23.32019,68.55381
-23.31984,68.55276
-23.31969,68.55081
-23.32000,68.54652
-23.32028,68.54392
-23.32249,68.53796
-23.32246,68.53652
-23.32193,68.53506
-23.32083,68.53363
-23.31961,68.53257
-23.31525,68.52987
-23.31095,68.52672
-23.30748,68.52464
-23.30639,68.52373
-23.30560,68.52254
-23.30535,68.52141
-23.30517,68.51705
-23.30544,68.51540
-23.30625,68.51359
-23.30962,68.50826
-23.31076,68.50455
-23.31231,68.50229
-23.31386,68.50093
-23.31542,68.49984
-23.31712,68.49888
-23.32010,68.49756
-23.34993,68.48769
-23.36016,68.48337
-23.37440,68.47875
-23.37656,68.47779
-23.38013,68.47566
-23.38248,68.47447
-23.41164,68.46237
-23.41567,68.46119
-23.42063,68.46012
-23.43648,68.45781
-23.44097,68.45701
-23.44701,68.45557
-23.45357,68.45343
-23.45556,68.45256
-23.45722,68.45166
-23.45913,68.45026
-23.46121,68.44829
-23.46369,68.44670
-23.46505,68.44604
-23.46846,68.44470
-23.50581,68.43108
-23.51273,68.42898
-23.51531,68.42813
-23.51729,68.42735
-23.52044,68.42571
-23.52593,68.42194
-23.52847,68.42081
-23.53632,68.41826
-23.54096,68.41698
-23.57028,68.41041
-23.58466,68.40643
-23.58701,68.40559
-23.58985,68.40416
-23.59098,68.40340
-23.59187,68.40256
-23.60471,68.38591
-23.58885,68.38661
-23.58460,68.38642
-23.58086,68.38592
-23.57875,68.38544
-23.57257,68.38341
-23.57053,68.38290
-23.56858,68.38259
-23.55642,68.38126
-23.54878,68.38013
-23.54646,68.37973
-23.54245,68.37850
-23.54037,68.37800
-23.52763,68.37626
-23.52504,68.37583
-23.52246,68.37524
-23.50928,68.37094
-23.50697,68.37033
-23.49696,68.36838
-23.47620,68.36534
-23.47394,68.36484
-23.47248,68.36440
-23.47093,68.36381
-23.46603,68.36147
-23.46398,68.36076
-23.46222,68.36029
-23.45977,68.35993
-23.45528,68.35961
-23.45211,68.35925
-23.44959,68.35882
-23.44722,68.35827
-23.44436,68.35736
-23.43822,68.35487
-23.43137,68.35294
-23.42912,68.35211
-23.42626,68.35084
-23.42264,68.34975
-23.40852,68.34596
-23.40674,68.34557
-23.40258,68.34490
-23.39908,68.34418
-23.39640,68.34339
-23.39176,68.34151
-23.38861,68.34059
-23.38246,68.33930
-23.37111,68.33743
-23.36130,68.33474
-23.35972,68.33420
-23.35806,68.33337
-23.35750,68.33295
-23.34375,68.31893
-23.34274,68.31830
-23.34127,68.31768
-23.33809,68.31687
-23.33521,68.31651
-23.29625,68.31266
-23.28331,68.30999
-23.27396,68.30909
-23.27181,68.30912
-23.26141,68.31021
-23.25931,68.31036
-23.24980,68.31058
-23.22003,68.31081
-23.20868,68.31141
-23.20584,68.31135
-23.19982,68.31105
-23.19007,68.31130
-23.18670,68.31128
-23.18419,68.31115
-23.18072,68.31077
-23.17671,68.31000
-23.17063,68.30816
-23.16789,68.30709
-23.16272,68.30422
-23.16196,68.30388
-23.15928,68.30309
-23.15258,68.30136
-23.14191,68.29934
-23.13009,68.29578
-23.12801,68.29530
-23.12507,68.29482
-23.10887,68.29272
-23.10556,68.29213
-23.10326,68.29142
-23.10059,68.29032
-23.09868,68.28966
-23.08907,68.28728
-23.08232,68.28445
-23.08103,68.28401
-23.08073,68.28401
-23.07919,68.28918
-23.07668,68.29293
-23.07511,68.29967
-23.07517,68.30021
-23.07571,68.30094
-23.07863,68.30266
-23.07979,68.30383
-23.07988,68.30470
-23.07921,68.30810
-23.07852,68.30909
-23.07797,68.30949
-23.07056,68.31423
-23.06944,68.31478
-23.05700,68.31855
-23.04458,68.32093
-23.02549,68.32267
-22.99555,68.32514
-22.99214,68.32567
-22.99014,68.32624
-22.98778,68.32714
-22.98295,68.33035
-22.98175,68.33104
-22.98081,68.33140
-22.97427,68.33363
-22.97180,68.33415
-22.96608,68.33511
-22.95929,68.33579
-22.95635,68.33582
-22.94437,68.33580
-22.94297,68.33576
-22.93686,68.33526
-22.93373,68.33531
-22.92290,68.33616
-22.92051,68.33657
-22.91671,68.33762
-22.91265,68.33962
-22.91125,68.34070
-22.90788,68.34533
-22.90255,68.34827
-22.89736,68.35078
-22.89317,68.35474
-22.89224,68.35539
-22.88959,68.35624
-22.87224,68.36097
-22.86920,68.36131
-22.85955,68.36187
-22.85757,68.36218
-22.85596,68.36267
-22.85088,68.36470
-22.84908,68.36574
-22.84717,68.36826
-22.84477,68.36998
-22.84447,68.37072
-22.84457,68.37116
-22.84517,68.37172
-22.84881,68.37317
-22.84979,68.37413
-22.85127,68.37878
-22.85123,68.38008
-22.85059,68.38141
-22.84945,68.38274
-22.84407,68.38662
-22.84231,68.38836
-22.84205,68.38981
-22.84316,68.39218
-22.84184,68.39545
-22.84119,68.39617
-22.83441,68.39943
-22.82153,68.40493
-22.81526,68.40817
-22.81361,68.40920
-22.81346,68.41003
-22.81369,68.41054
-22.81448,68.41118
-22.81896,68.41379
-22.81976,68.41472
-22.82036,68.41587
-22.82021,68.41656
-22.81814,68.41942
-22.81702,68.42064
-22.81612,68.42121
-22.81089,68.42347
-22.80907,68.42401
-22.80595,68.42453
-22.80035,68.42502
-22.79681,68.42575
-22.77902,68.43183
-22.77800,68.43225
-22.77483,68.43407
-22.77326,68.43471
-22.74841,68.44227
-22.74634,68.44271
-22.74359,68.44302
-22.72698,68.44398
-22.72069,68.44509
-22.71806,68.44544
-22.69388,68.44653
-22.69082,68.44657
-22.68797,68.44632
-22.68503,68.44572
-22.68325,68.44513
-22.67439,68.44064
-22.67267,68.43994
-22.67051,68.43938
-22.66856,68.43906
-22.64738,68.43649
-22.64544,68.43645
-22.64029,68.43674
-22.63179,68.43692
-22.62858,68.43709
-22.62682,68.43732
-22.61830,68.43891
-22.60523,68.44019
-22.60219,68.44033
-22.59972,68.44021
-22.57259,68.43760
-22.55888,68.43567
-22.55613,68.43546
-22.55353,68.43545
-22.53863,68.43637
-22.53554,68.43678
-22.51769,68.44093
-22.50310,68.44404
-22.48880,68.44804
-22.48410,68.44920
-22.47762,68.44558
-22.47678,68.44499
-22.47650,68.44448
-22.47657,68.44400
-22.47824,68.44124
-22.47721,68.44103
-22.47367,68.43979
-22.47264,68.43955
-22.46249,68.43926
-22.45792,68.43885
-22.45807,68.43867
-22.45829,68.43865
-22.45928,68.43875
-22.45911,68.43897
-22.45335,68.43838
-22.44466,68.43655
-22.44167,68.43572
-22.43872,68.43460
-22.43545,68.43262
-22.42942,68.42598
-22.42780,68.42453
-22.42521,68.42293
-22.42241,68.42177
-22.42074,68.42120
-22.41113,68.41861
-22.40394,68.41684
-22.39742,68.41462
-22.39103,68.41259
-22.38699,68.41147
-22.38434,68.41095
-22.38125,68.41048
-22.37733,68.41015
-22.36048,68.40952
-22.35624,68.40921
-22.35279,68.40874
-22.34866,68.40780
-22.34569,68.40687
-22.32384,68.39904
-22.29692,68.38818
-22.29057,68.38605
-22.28805,68.38531
-22.25907,68.37873
-22.25622,68.37800
-22.25515,68.37770
-22.24669,68.37471
-22.24142,68.37323
-22.23843,68.37257
-22.23488,68.37199
-22.23082,68.37155
-22.22515,68.37110
-22.22070,68.37041
-22.21538,68.36913
-22.21244,68.36828
-22.20744,68.36626
-22.19912,68.36238
-22.19558,68.35988
-22.19205,68.35692
-22.19118,68.35593
-22.19069,68.35501
-22.19042,68.35359
-22.19049,68.35134
-22.18986,68.35004
-22.18828,68.34846
-22.18422,68.34563
-22.18361,68.34505
-22.18049,68.34026
-22.17863,68.33876
-22.17367,68.33631
-22.17156,68.33478
-22.16159,68.32644
-22.16089,68.32573
-22.15945,68.32325
-22.15818,68.32218
-22.15609,68.32115
-22.15371,68.32033
-22.14473,68.31840
-22.13684,68.31646
-22.13352,68.31538
-22.13020,68.31387
-22.12755,68.31196
-22.12199,68.30626
-22.11962,68.30234
-22.11818,68.30101
-22.10279,68.29103
-22.10042,68.28970
-22.09796,68.28877
-22.09182,68.28689
-22.08422,68.28373
-22.08206,68.28298
-22.07918,68.28221
-22.07554,68.28156
-22.07163,68.28111
-22.06967,68.28080
-22.06388,68.27937
-22.05604,68.27856
-22.05285,68.27806
-22.03854,68.27483
-22.03016,68.27353
-22.02601,68.27265
-22.02291,68.27183
-22.01818,68.27046
-22.01418,68.26915
-22.01093,68.26772
-22.00737,68.26566
-22.00493,68.26462
-22.00333,68.26405
-21.99917,68.26286
-21.99372,68.26142
-21.98972,68.25991
-21.98638,68.25826
-21.97593,68.25249
-21.97451,68.25161
-21.97292,68.25036
-21.97037,68.24735
-21.96889,68.24606
-21.94645,68.22985
-21.94302,68.22719
-21.94047,68.22560
-21.93485,68.22295
-21.92847,68.22063
-21.90119,68.21194
-21.88496,68.20875
-21.88308,68.20825
-21.87270,68.20502
-21.86218,68.20239
-21.84795,68.19902
-21.84504,68.19852
-21.83911,68.19779
-21.83578,68.19717
-21.83237,68.19619
-21.83020,68.19533
-21.82822,68.19421
-21.82680,68.19312
-21.81206,68.17881
-21.81087,68.17793
-21.80840,68.17661
-21.80356,68.17474
-21.80218,68.17401
-21.80110,68.17337
-21.79974,68.17217
-21.79921,68.17148
-21.79722,68.16716
-21.79467,68.16344
-21.79152,68.16066
-21.79002,68.15806
-21.78364,68.15320
-21.78197,68.15148
-21.78116,68.14993
-21.78057,68.14543
-21.77951,68.14354
-21.77830,68.14246
-21.77691,68.14159
-21.77514,68.14076
-21.76830,68.13813
-21.76534,68.13679
-21.76326,68.13554
-21.76143,68.13401
-21.75986,68.13167
-21.75964,68.13068
-21.75960,68.12942
-21.76001,68.12702
-21.75974,68.12584
-21.75891,68.12466
-21.75822,68.12409
-21.75645,68.12296
-21.75507,68.12229
-21.74308,68.11781
-21.73239,68.11281
-21.73088,68.11221
-21.72205,68.10960
-21.71922,68.10848
-21.70686,68.10219
-21.70447,68.10117
-21.70017,68.09959
-21.69856,68.09859
-21.69799,68.09778
-21.69796,68.09705
-21.69934,68.09390
-21.69980,68.09178
-21.70079,68.09071
-21.70522,68.08682
-21.70709,68.08593
-21.70902,68.08543
-21.71917,68.08367
-21.72218,68.08300
-21.72487,68.08210
-21.72621,68.08152
-21.75408,68.06612
-21.75621,68.06474
-21.75712,68.06385
-21.75819,68.06205
-21.75980,68.05583
-21.76399,68.05024
-21.76412,68.04918
-21.76370,68.04826
-21.76237,68.04704
-21.76061,68.04613
-21.75544,68.04432
-21.75368,68.04387
-21.75186,68.04357
-21.74877,68.04334
-21.74554,68.04340
-21.74317,68.04368
-21.73685,68.04470
-21.73454,68.04489
-21.73153,68.04493
-21.72880,68.04472
-21.72527,68.04416
-21.72238,68.04351
-21.71985,68.04274
-21.71700,68.04155
-21.71544,68.04058
-21.71261,68.03835
-21.71069,68.03719
-21.70930,68.03653
-21.70582,68.03500
-21.69574,68.03146
-21.69405,68.03070
-21.67382,68.01891
-21.67167,68.01777
-21.66360,68.01436
-21.66106,68.01310
-21.65775,68.01121
-21.65475,68.00909
-21.65100,68.00590
-21.64700,68.00238
-21.64619,68.00129
-21.64562,67.99972
-21.64600,67.99769
-21.64687,67.99545
-21.64687,67.99435
-21.64289,67.98537
-21.64178,67.98399
-21.64091,67.98324
-21.63899,67.98208
-21.62994,67.97744
-21.62865,67.97666
-21.62480,67.97376
-21.61737,67.97007
-21.61616,67.96933
-21.61420,67.96781
-21.61152,67.96508
-21.60814,67.96270
-21.60687,67.96138
-21.60646,67.96053
-21.60608,67.95747
-21.60537,67.95607
-21.59957,67.94964
-21.59867,67.94824
-21.59812,67.94628
-21.59816,67.93608
-21.59704,67.93284
-21.59679,67.93119
-21.59840,67.92562
-21.59820,67.91952
-21.59833,67.91544
-21.59802,67.91039
-21.59525,67.90050
-21.59532,67.89968
-21.59719,67.89387
-21.59740,67.89203
-21.59719,67.88833
-21.59156,67.86387
-21.59011,67.85983
-21.58954,67.85527
-21.58813,67.85149
-21.58782,67.84844
-21.58786,67.84592
-21.58928,67.84045
-21.59120,67.83688
-21.59170,67.83545
-21.59173,67.83417
-21.59110,67.83039
-21.59149,67.82815
-21.59212,67.82698
-21.59337,67.82556
-21.59484,67.82431
-21.59671,67.82324
-21.59798,67.82262
-21.60359,67.82043
-21.60591,67.81933
-21.60797,67.81819
-21.61038,67.81656
-21.61430,67.81315
-21.61573,67.81156
-21.61798,67.80810
-21.61953,67.80689
-21.62148,67.80605
-21.62720,67.80423
-21.62879,67.80341
-21.62984,67.80257
-21.63056,67.80156
-21.63238,67.79688
-21.63351,67.79512
-21.63491,67.79352
-21.63646,67.79219
-21.63869,67.79064
-21.64542,67.78697
-21.64637,67.78632
-21.64791,67.78485
-21.64890,67.78305
-21.65331,67.77200
-21.65355,67.76961
-21.65235,67.76610
-21.65202,67.76356
-21.65152,67.76282
-21.64790,67.75899
-21.64524,67.75528
-21.63516,67.74574
-21.63419,67.74448
-21.63364,67.74339
-21.63332,67.74141
-21.63348,67.74004
-21.63423,67.73852
-21.63904,67.73269
-21.64015,67.73153
-21.64162,67.73056
-21.64683,67.72800
-21.64787,67.72726
-21.64876,67.72633
-21.64937,67.72539
-21.64949,67.72346
-21.64888,67.72236
-21.64762,67.72111
-21.64565,67.71991
-21.64247,67.71845
-21.64042,67.71725
-21.63801,67.71538
-21.63661,67.71394
-21.63450,67.70857
-21.62839,67.69703
-21.62794,67.69537
-21.62800,67.69382
-21.62839,67.69259
-21.63063,67.68895
-21.63102,67.68784
-21.63085,67.68339
-21.63146,67.68291
-21.63763,67.68003
-21.64269,67.67817
-21.64456,67.67766
-21.64276,67.67678
-21.64111,67.67745
-21.64109,67.67755
-21.64269,67.67817
-21.64136,67.67863
-21.63035,67.67520
-21.62869,67.67448
-21.62616,67.67282
-21.62429,67.67186
-21.61914,67.67007
-21.61849,67.66974
-21.61768,67.66901
-21.61752,67.66836
-21.61190,67.66830
-21.60942,67.66813
-21.60680,67.66783
-21.60260,67.66712
-21.59908,67.66627
-21.58882,67.66459
-21.57652,67.66242
-21.56961,67.66163
-21.56225,67.66107
-21.55675,67.66019
-21.54985,67.65861
-21.54623,67.65793
-21.54209,67.65751
-21.54031,67.65741
-21.53672,67.65741
-21.53363,67.65758
-21.52703,67.65825
-21.49624,67.66217
-21.49256,67.66242
-21.47864,67.66277
-21.46547,67.66289
-21.45776,67.66283
-21.44511,67.66232
-21.44018,67.66247
-21.43486,67.66312
-21.43164,67.66375
-21.42075,67.66639
-21.41193,67.66810
-21.40642,67.66899
-21.40104,67.66971
-21.39799,67.67008
-21.39278,67.67051
-21.38007,67.67071
-21.36514,67.67075
-21.36172,67.67062
-21.35517,67.67021
-21.34381,67.66917
-21.33847,67.66851
-21.32655,67.66623
-21.32176,67.66553
-21.31695,67.66498
-21.31050,67.66458
-21.29724,67.66427
-21.27935,67.66283
-21.24388,67.65957
-21.23851,67.65899
-21.23306,67.65834
-21.22495,67.65722
-21.20654,67.65428
-21.20209,67.65379
-21.18583,67.65227
-21.17060,67.65049
-21.16426,67.64948
-21.15552,67.64762
-21.13917,67.64517
-21.13614,67.64487
-21.13258,67.64465
-21.12910,67.64458
-21.11946,67.64487
-21.11448,67.64470
-21.11189,67.64441
-21.10806,67.64378
-21.08926,67.63954
-21.08444,67.63854
-21.06722,67.63538
-21.06895,67.63432
-21.07064,67.63353
-21.08093,67.62981
-21.08411,67.62830
-21.08640,67.62668
-21.09436,67.61853
-21.09581,67.61713
-21.09761,67.61585
-21.09970,67.61462
-21.10975,67.61038
-21.11191,67.60935
-21.11713,67.60618
-21.11874,67.60493
-21.11992,67.60371
-21.12123,67.60142
-21.12170,67.59787
-21.12267,67.59583
-21.13068,67.58287
-21.13624,67.57832
-21.13840,67.57633
-21.14062,67.57324
-21.14774,67.56240
-21.14836,67.56082
-21.14845,67.55948
-21.14818,67.55815
-21.14403,67.54758
-21.14371,67.54655
-21.14373,67.54548
-21.14402,67.54439
-21.14484,67.54317
-21.14577,67.54228
-21.15039,67.53860
-21.15140,67.53736
-21.15190,67.53639
-21.15208,67.53538
-21.15164,67.53332
-21.14850,67.52426
-21.14424,67.51870
-21.14271,67.51244
-21.14145,67.50965
-21.14042,67.50822
-21.13770,67.50548
-21.12311,67.49324
-21.12150,67.49113
-21.12067,67.48878
-21.12079,67.48682
-21.12173,67.48450
-21.12250,67.48337
-21.12554,67.48021
-21.12708,67.47836
-21.12826,67.47643
-21.12867,67.47469
-21.12822,67.47307
-21.12771,67.47229
-21.12537,67.46986
-21.12453,67.46827
-21.12427,67.46683
-21.12518,67.46142
-21.12467,67.46007
-21.12345,67.45816
-21.12287,67.45682
-21.12128,67.44798
-21.12041,67.44651
-21.11805,67.44422
-21.11680,67.44265
-21.11636,67.44112
-21.11638,67.43951
-21.11737,67.43757
-21.11915,67.43596
-21.12052,67.43509
-21.12508,67.43301
-21.12655,67.43214
-21.13693,67.42403
-21.13763,67.42311
-21.13779,67.42222
-21.13742,67.42128
-21.13667,67.42047
-21.13548,67.41968
-21.13418,67.41912
-21.13245,67.41860
-21.12976,67.41809
-21.12303,67.41748
-21.12103,67.41720
-21.11890,67.41675
-21.11579,67.41575
-21.11364,67.41463
-21.11000,67.41164
-21.10642,67.40973
-21.10526,67.40866
-21.10464,67.40762
-21.10450,67.40654
-21.10465,67.40592
-21.10491,67.40533
-21.10571,67.40444
-21.10905,67.40196
-21.10994,67.40104
-21.11086,67.39928
-21.11099,67.39818
-21.11066,67.39687
-21.11001,67.39578
-21.10904,67.39475
-21.10725,67.39347
-21.09953,67.38879
-21.09771,67.38782
-21.09583,67.38705
-21.09389,67.38643
-21.08481,67.38441
-21.08224,67.38356
-21.08054,67.38278
-21.07926,67.38201
-21.07837,67.38125
-21.07753,67.38014
-21.07718,67.37920
-21.07723,67.37792
-21.07794,67.37666
-21.07870,67.37589
-21.08031,67.37477
-21.08364,67.37327
-21.08522,67.37237
-21.08877,67.36958
-21.09248,67.36740
-21.09360,67.36630
-21.09428,67.36537
-21.09460,67.36458
-21.09546,67.35979
-21.09761,67.35455
-21.09739,67.35266
-21.09665,67.35140
-21.09523,67.34965
-21.09438,67.34751
-21.09433,67.34585
-21.09496,67.34364
-21.09492,67.34282
-21.09447,67.34170
-21.09370,67.34074
-21.09171,67.33929
-21.09062,67.33871
-21.08471,67.33646
-21.08326,67.33572
-21.08131,67.33445
-21.08052,67.33374
-21.07962,67.33256
-21.07849,67.33012
-21.07849,67.32873
-21.07914,67.32748
-21.07986,67.32664
-21.08156,67.32516
-21.08236,67.32418
-21.08281,67.32318
-21.08285,67.32195
-21.08139,67.31696
-21.08110,67.31394
-21.08129,67.31232
-21.08188,67.31044
-21.08388,67.30654
-21.08434,67.30510
-21.08450,67.30275
-21.08392,67.30058
-21.07912,67.29172
-21.07755,67.28991
-21.07553,67.28817
-21.07202,67.28596
-21.06908,67.28453
-21.05315,67.27800
-21.04805,67.27558
-21.04328,67.27293
-21.04073,67.27134
-21.03706,67.26878
-21.03128,67.26425
-21.02967,67.26263
-21.02339,67.25494
-21.02223,67.25368
-21.02078,67.25242
-21.01834,67.25076
-21.01561,67.24927
-21.00554,67.24455
-21.00354,67.24316
-21.00270,67.24228
-21.00184,67.24090
-21.00166,67.23889
-21.00672,67.22875
-21.00780,67.22742
-21.00905,67.22635
-21.01431,67.22312
-21.01570,67.22209
-21.01672,67.22116
-21.01819,67.21911
-21.01907,67.21720
-21.01941,67.21498
-21.01910,67.21403
-21.01795,67.21236
-21.01727,67.21171
-21.01551,67.21052
-21.01385,67.20964
-21.01171,67.20883
-20.98882,67.20237
-20.98592,67.20130
-20.98335,67.19993
-20.98132,67.19821
-20.98009,67.19624
-20.97958,67.19465
-20.97904,67.19092
-20.97810,67.18861
-20.97649,67.18646
-20.97449,67.18463
-20.97253,67.18324
-20.97028,67.18192
-20.94481,67.16846
-20.94331,67.16737
-20.94243,67.16639
-20.94174,67.16523
-20.94038,67.16061
-20.93979,67.15969
-20.93801,67.15797
-20.93499,67.15615
-20.92479,67.15115
-20.91176,67.14359
-20.91008,67.14254
-20.90719,67.14024
-20.90473,67.13755
-20.89638,67.13831
-20.88201,67.14034
-20.87508,67.14118
-20.83049,67.14595
-20.82627,67.14653
-20.81578,67.14822
-20.81013,67.14878
-20.80591,67.14883
-20.80252,67.14864
-20.79573,67.14793
-20.78016,67.14536
-20.77560,67.14481
-20.77035,67.14435
-20.76373,67.14391
-20.75601,67.14363
-20.75211,67.14365
-20.73576,67.14404
-20.73322,67.14401
-20.72934,67.14379
-20.72424,67.14329
-20.71972,67.14265
-20.71524,67.14177
-20.71258,67.14113
-20.71154,67.14116
-20.71092,67.14081
-20.70984,67.14053
-20.70095,67.14011
-20.69283,67.13932
-20.68332,67.13881
-20.68239,67.13870
-20.68067,67.13830
-20.67943,67.13762
-20.67875,67.13680
-20.67873,67.13561
-20.67836,67.13549
-20.67872,67.13535
-20.67880,67.13464
-20.67824,67.13400
-20.67736,67.13365
-20.67645,67.13348
-20.67204,67.13321
-20.67134,67.13328
-20.66982,67.13303
-20.66409,67.13263
-20.66293,67.13259
-20.66081,67.13276
-20.66086,67.13295
-20.66199,67.13371
-20.66086,67.13295
-20.66081,67.13276
-20.66293,67.13259
-20.66982,67.13303
-20.67095,67.13307
-20.67141,67.13301
-20.67290,67.13325
-20.67645,67.13348
-20.67736,67.13365
-20.67824,67.13400
-20.67880,67.13464
-20.67872,67.13535
-20.67904,67.13549
-20.67873,67.13561
-20.67865,67.13651
-20.67915,67.13736
-20.67979,67.13787
-20.68067,67.13830
-20.68239,67.13870
-20.68442,67.13889
-20.69283,67.13932
-20.70095,67.14011
-20.70951,67.14050
-20.71147,67.14077
-20.71277,67.14039
-20.71601,67.13881
-20.71796,67.13803
-20.72175,67.13680
-20.72527,67.13591
-20.73322,67.13447
-20.73505,67.13404
-20.73677,67.13356
-20.73925,67.13264
-20.74068,67.13194
-20.74873,67.12704
-20.75539,67.12365
-20.76075,67.12127
-20.76830,67.11849
-20.77485,67.11643
-20.78537,67.11360
-20.79219,67.11203
-20.79883,67.11068
-20.80922,67.10886
-20.81970,67.10731
-20.82796,67.10626
-20.83698,67.10535
-20.84668,67.10472
-20.85495,67.10449
-20.86390,67.10458
-20.87208,67.10495
-20.88609,67.10599
-20.88892,67.10613
-20.89313,67.10613
-20.89895,67.10584
-20.92896,67.10334
-20.93755,67.10223
-20.96484,67.09770
-20.97074,67.09662
-20.98456,67.09371
-20.99416,67.09182
-21.00708,67.08956
-21.01602,67.08813
-21.01900,67.08778
-21.02312,67.08752
-21.02515,67.08749
-21.03323,67.08769
-21.03614,67.08756
-21.03899,67.08722
-21.04136,67.08673
-21.04349,67.08611
-21.05562,67.08149
-21.05967,67.08035
-21.06210,67.07982
-21.08766,67.07576
-21.09302,67.07479
-21.09786,67.07371
-21.11972,67.06843
-21.12327,67.06766
-21.12552,67.06727
-21.12978,67.06673
-21.13798,67.06607
-21.14296,67.06554
-21.14774,67.06478
-21.15322,67.06355
-21.16300,67.06052
-21.16709,67.05944
-21.17203,67.05834
-21.17876,67.05703
-21.18424,67.05561
-21.18905,67.05387
-21.20294,67.04731
-21.20731,67.04562
-21.21532,67.04314
-21.21938,67.04205
-21.23308,67.03868
-21.23646,67.03769
-21.23818,67.03707
-21.24164,67.03560
-21.24391,67.03438
-21.24759,67.03195
-21.25614,67.02418
-21.25926,67.02201
-21.26158,67.02084
-21.26433,67.01978
-21.27299,67.01715
-21.27552,67.01614
-21.27761,67.01502
-21.27917,67.01393
-21.28021,67.01296
-21.28288,67.00940
-21.28432,67.00831
-21.28679,67.00696
-21.28889,67.00611
-21.29145,67.00535
-21.30459,67.00238
-21.30832,67.00140
-21.31314,66.99979
-21.31738,66.99822
-21.32170,66.99641
-21.32500,66.99479
-21.32670,66.99377
-21.32856,66.99236
-21.33452,66.98599
-21.33645,66.98444
-21.33846,66.98322
-21.34587,66.97975
-21.34842,66.97830
-21.36408,66.96594
-21.36669,66.96429
-21.36791,66.96367
-21.37111,66.96234
-21.37448,66.96125
-21.38084,66.95943
-21.38555,66.95840
-21.39045,66.95748
-21.39440,66.95647
-21.39828,66.95512
-21.40613,66.95122
-21.41867,66.94661
-21.42264,66.94542
-21.43254,66.94307
-21.43557,66.94212
-21.44232,66.93975
-21.44936,66.93777
-21.45372,66.93688
-21.46250,66.93574
-21.46625,66.93510
-21.46954,66.93434
-21.48300,66.93066
-21.48536,66.93012
-21.48898,66.92947
-21.49215,66.92903
-21.49616,66.92872
-21.50615,66.92846
-21.51100,66.92812
-21.52115,66.92690
-21.52589,66.92603
-21.52907,66.92517
-21.53097,66.92451
-21.53338,66.92345
-21.53533,66.92234
-21.53872,66.92006
-21.54178,66.91852
-21.54501,66.91722
-21.56470,66.91087
-21.58677,66.90430
-21.59569,66.90154
-21.60631,66.89772
-21.61133,66.89576
-21.63166,66.88757
-21.63551,66.88587
-21.64034,66.88306
-21.64393,66.88020
-21.64603,66.87829
-21.65290,66.87140
-21.65512,66.86952
-21.66919,66.86134
-21.67097,66.85998
-21.67424,66.85642
-21.67675,66.85430
-21.68084,66.85145
-21.68386,66.84985
-21.68600,66.84895
-21.68984,66.84767
-21.70167,66.84462
-21.70696,66.84312
-21.71945,66.83888
-21.72439,66.83757
-21.72815,66.83688
-21.73096,66.83648
-21.74387,66.83518
-21.77111,66.83136
-21.77470,66.83066
-21.77901,66.82952
-21.78219,66.82841
-21.78530,66.82712
-21.78769,66.82584
-21.79013,66.82406
-21.79116,66.82305
-21.79366,66.81979
-21.79514,66.81827
-21.79718,66.81655
-21.80371,66.81210
-21.80965,66.80837
-21.81067,66.80756
-21.81209,66.80594
-21.81765,66.79705
-21.81983,66.79480
-21.82108,66.79385
-21.82472,66.79171
-21.84119,66.78419
-21.84456,66.78250
-21.84689,66.78097
-21.85165,66.77733
-21.85411,66.77599
-21.86016,66.77302
-21.86618,66.76900
-21.87319,66.76572
-21.87487,66.76481
-21.87708,66.76329
-21.87802,66.76245
-21.88088,66.75912
-21.88277,66.75730
-21.88434,66.75611
-21.88696,66.75446
-21.88989,66.75280
-21.89603,66.74965
-21.90159,66.74720
-21.90494,66.74607
-21.91434,66.74326
-21.92489,66.73969
-21.93503,66.73571
-21.94168,66.73280
-21.95458,66.72674
-21.96336,66.72242
-21.97062,66.71837
-21.98117,66.71201
-21.98941,66.70760
-22.01126,66.69746
-22.01504,66.69607
-22.01862,66.69514
-22.02510,66.69371
-22.03473,66.69190
-22.04907,66.68976
-22.05270,66.68903
-22.05463,66.68857
-22.05769,66.68764
-22.06361,66.68564
-22.06737,66.68468
-22.11551,66.67626
-22.12118,66.67522
-22.12620,66.67416
-22.13370,66.67223
-22.14891,66.66796
-22.16673,66.66210
-22.16960,66.66094
-22.17323,66.65905
-22.17570,66.65733
-22.17740,66.65569
-22.18291,66.64969
-22.18503,66.64778
-22.18786,66.64605
-22.19412,66.64327
-22.19653,66.64191
-22.19966,66.63953
-22.20415,66.63519
-22.20672,66.63321
-22.20951,66.63147
-22.21973,66.62631
-22.22867,66.62140
-22.23037,66.62027
-22.24099,66.61186
-22.24228,66.61100
-22.24468,66.60971
-22.25085,66.60680
-22.25362,66.60501
-22.25794,66.60078
-22.26228,66.59740
-22.26423,66.59549
-22.26548,66.59330
-22.26674,66.58894
-22.26779,66.58660
-22.26921,66.58442
-22.27098,66.58248
-22.27429,66.57962
-22.28812,66.56938
-22.29087,66.56768
-22.29319,66.56659
-22.29597,66.56554
-22.30549,66.56270
-22.31011,66.56097
-22.31241,66.55982
-22.31401,66.55884
-22.31807,66.55591
-22.32039,66.55469
-22.32291,66.55361
-22.32606,66.55255
-22.34688,66.54730
-22.35227,66.54575
-22.35832,66.54367
-22.37280,66.53809
-22.37629,66.53692
-22.37926,66.53614
-22.38144,66.53569
-22.38538,66.53506
-22.40341,66.53329
-22.40740,66.53268
-22.41204,66.53166
-22.42964,66.52749
-22.43333,66.52645
-22.43779,66.52469
-22.44010,66.52346
-22.44297,66.52140
-22.45259,66.51061
-22.46123,66.50048
-22.46381,66.49800
-22.46948,66.49343
-22.47373,66.49033
-22.48295,66.48483
-22.49744,66.47485
-22.49966,66.47269
-22.50178,66.46937
-22.50318,66.46786
-22.50851,66.46345
-22.51065,66.46213
-22.51407,66.46071
-22.52186,66.45844
-22.52772,66.45597
-22.53046,66.45505
-22.53353,66.45430
-22.54379,66.45262
-22.54705,66.45196
-22.55013,66.45113
-22.56504,66.44661
-22.57294,66.44368
-22.57547,66.44246
-22.57941,66.44012
-22.58122,66.43918
-22.58455,66.43778
-22.58706,66.43692
-22.59051,66.43597
-22.59428,66.43515
-22.60597,66.43324
-22.60916,66.43259
-22.61365,66.43131
-22.61667,66.43014
-22.61972,66.42861
-22.62767,66.42364
-22.63432,66.41976
-22.63848,66.41748
-22.65086,66.41117
-22.65366,66.40942
-22.65978,66.40426
-22.66797,66.39657
-22.66929,66.39487
-22.67134,66.39093
-22.67236,66.38945
-22.67680,66.38535
-22.67906,66.38383
-22.68172,66.38260
-22.68527,66.38144
-22.69657,66.37893
-22.70602,66.37596
-22.71232,66.37491
-22.71431,66.37443
-22.71690,66.37305
-22.72459,66.36958
-22.72571,66.36876
-22.72891,66.36588
-22.73200,66.36389
-22.73402,66.36304
-22.74303,66.35995
-22.74656,66.35807
-22.74832,66.35738
-22.74983,66.35694
-22.75242,66.35644
-22.76210,66.35554
-22.76373,66.35532
-22.76598,66.35484
-22.76837,66.35404
-22.77574,66.35001
-22.77688,66.34922
-22.77950,66.34686
-22.78607,66.34236
-22.79350,66.33838
-22.79674,66.33626
-22.79818,66.33560
-22.80792,66.33198
-22.80893,66.33143
-22.80959,66.33084
-22.81137,66.32815
-22.81405,66.32472
-22.81480,66.32265
-22.81482,66.32162
-22.81451,66.32037
-22.81039,66.31088
-22.81000,66.30927
-22.80995,66.30775
-22.81022,66.30634
-22.81081,66.30479
-22.81648,66.29557
-22.81715,66.29403
-22.81728,66.29291
-22.81703,66.28842
-22.81728,66.28751
-22.81858,66.28482
-22.81887,66.28343
-22.81835,66.27973
-22.81805,66.27504
-22.81905,66.27151
-22.81909,66.27027
-22.81699,66.26326
-22.81125,66.25058
-22.81021,66.24921
-22.80926,66.24833
-22.80447,66.24512
-22.80335,66.24421
-22.80241,66.24322
-22.80158,66.24190
-22.79977,66.23650
-22.79875,66.22695
-22.79910,66.22486
-22.80029,66.22285
-22.80906,66.21410
-22.80955,66.21298
-22.81055,66.20861
-22.81039,66.20668
-22.80846,66.20326
-22.80818,66.20244
-22.80777,66.19807
-22.80752,66.18989
-22.80721,66.18909
-22.80579,66.18704
-22.80548,66.18596
-22.80558,66.18515
-22.80601,66.18423
-22.80786,66.18217
-22.80832,66.18129
-22.80867,66.17807
-22.81011,66.17396
-22.80990,66.17206
-22.80906,66.17060
-22.80796,66.16949
-22.80646,66.16841
-22.80347,66.16664
-22.80218,66.16551
-22.80104,66.16395
-22.80025,66.16149
-22.79962,66.16039
-22.79859,66.15927
-22.79559,66.15655
-22.78906,66.15116
-22.78415,66.14848
-22.78262,66.14743
-22.78134,66.14619
-22.77958,66.14349
-22.77862,66.14251
-22.77722,66.14148
-22.77397,66.13977
-22.77195,66.13881
-22.77011,66.13810
-22.76791,66.13743
-22.76517,66.13680
-22.74633,66.13326
-22.73373,66.13158
-22.73133,66.13118
-22.71891,66.12815
-22.71536,66.12688
-22.70775,66.12336
-22.70586,66.12204
-22.70497,66.12118
-22.70412,66.12003
-22.70371,66.11830
-22.70408,66.11639
-22.70752,66.11161
-22.70833,66.10838
-22.70878,66.10743
-22.71132,66.10468
-22.71209,66.10322
-22.71223,66.10215
-22.71183,66.09586
-22.71293,66.09315
-22.71339,66.09139
-22.71362,66.08555
-22.71416,66.08219
-22.71394,66.08100
-22.71331,66.07976
-22.71040,66.07675
-22.70955,66.07542
-22.70752,66.07177
-22.70639,66.06857
-22.70574,66.06778
-22.70377,66.06627
-22.70298,66.06537
-22.70261,66.06441
-22.70248,66.06211
-22.70321,66.06014
-22.70456,66.05865
-22.70617,66.05749
-22.71365,66.05287
-22.71509,66.05173
-22.71658,66.05025
-22.71792,66.04832
-22.71844,66.04709
-22.71880,66.04538
-22.71871,66.04372
-22.71677,66.03830
-22.71384,66.03282
-22.71036,66.02787
-22.70031,66.01563
-22.69678,66.00974
-22.69467,66.00475
-22.69350,66.00063
-22.69284,65.99593
-22.69307,65.99330
-22.69443,65.98543
-22.69444,65.98157
-22.69400,65.97907
-22.69105,65.96834
-22.69010,65.96672
-22.68817,65.96457
-22.68616,65.96287
-22.68186,65.95970
-22.68007,65.95809
-22.67039,65.94790
-22.66876,65.94598
-22.66758,65.94425
-22.66643,65.94210
-22.66560,65.93977
-22.66515,65.93696
-22.66530,65.93449
-22.66471,65.93251
-22.66325,65.93041
-22.65786,65.92430
-22.65689,65.92266
-22.65657,65.92056
-22.65746,65.91742
-22.65757,65.91511
-22.65709,65.91317
-22.65576,65.91060
-22.65503,65.91030
-22.64992,65.90947
-22.64252,65.90866
-22.63780,65.90787
-22.61917,65.90381
-22.61055,65.90153
-22.60353,65.89921
+25.97746,70.98037
+25.97661,70.98099
+25.97340,70.98180
+25.97233,70.98196
+25.97030,70.98205
+25.96897,70.98302
+25.96757,70.98343
+25.96715,70.98371
+25.96696,70.98450
+25.96749,70.98561
+25.96734,70.98613
+25.96666,70.98693
+25.96734,70.98895
+25.96706,70.98932
+25.96573,70.98999
+25.96557,70.99053
+25.96596,70.99083
+25.96878,70.99201
+25.97204,70.99285
+25.97306,70.99399
+25.97160,70.99549
+25.96829,70.99711
+25.96841,70.99970
+25.96782,71.00014
+25.96562,71.00094
+25.96548,71.00132
+25.96589,71.00178
+25.96568,71.00180
+25.96489,71.00172
+25.96336,71.00132
+25.96180,71.00069
+25.96082,70.99926
+25.96085,70.99793
+25.95975,70.99706
+25.95939,70.99647
+25.95875,70.99615
+25.95674,70.99588
+25.95610,70.99567
+25.95582,70.99532
+25.95610,70.99451
+25.95555,70.99414
+25.95466,70.99390
+25.95358,70.99380
+25.95152,70.99388
+25.94872,70.99371
+25.94540,70.99369
+25.94389,70.99346
+25.94203,70.99289
+25.94047,70.99269
+25.93891,70.99271
+25.93498,70.99307
+25.93194,70.99295
+25.92235,70.99151
+25.90597,70.98923
+25.86062,70.98380
+25.85062,70.98231
+25.84284,70.98096
+25.83543,70.97954
+25.81795,70.97584
+25.81583,70.97551
+25.81355,70.97532
+25.81076,70.97528
+25.80790,70.97539
+25.79867,70.97621
+25.79183,70.97663
+25.78977,70.97668
+25.78477,70.97652
+25.78313,70.97665
+25.78106,70.97697
+25.77766,70.97776
+25.77040,70.98006
+25.76634,70.98106
+25.76144,70.98208
+25.75988,70.98258
+25.75877,70.98313
+25.75805,70.98373
+25.75744,70.98568
+25.75614,70.98686
+25.75374,70.98780
+25.74915,70.98895
+25.74702,70.99016
+25.74588,70.99062
+25.74316,70.99115
+25.73987,70.99125
+25.73692,70.99088
+25.73479,70.99017
+25.73391,70.98952
+25.73138,70.98688
+25.73021,70.98632
+25.72714,70.98536
+25.72617,70.98484
+25.72572,70.98421
+25.72551,70.98301
+25.72478,70.98239
+25.72352,70.98189
+25.72080,70.98126
+25.71952,70.98085
+25.71880,70.98045
+25.71687,70.97873
+25.71508,70.97782
+25.70470,70.97458
+25.70312,70.97381
+25.70255,70.97320
+25.70243,70.97258
+25.70273,70.97198
+25.70426,70.97051
+25.70442,70.96988
+25.70415,70.96925
+25.70320,70.96849
+25.70019,70.96684
+25.69798,70.96493
+25.69537,70.96348
+25.69455,70.96269
+25.69445,70.96186
+25.69487,70.96088
+25.69572,70.95986
+25.69679,70.95900
+25.69972,70.95744
+25.70835,70.95407
+25.71003,70.95329
+25.71121,70.95248
+25.71187,70.95175
+25.71222,70.95096
+25.71222,70.95021
+25.71177,70.94928
+25.70876,70.94535
+25.69556,70.92269
+25.68221,70.89910
+25.68070,70.89706
+25.67779,70.89396
+25.67760,70.89301
+25.67809,70.89207
+25.67898,70.89136
+25.68042,70.89065
+25.68229,70.89005
+25.68428,70.88963
+25.68716,70.88929
+25.69356,70.88899
+25.69596,70.88868
+25.70027,70.88789
+25.70795,70.88733
+25.71376,70.88671
+25.71668,70.88631
+25.71959,70.88576
+25.72147,70.88524
+25.72272,70.88468
+25.72335,70.88420
+25.72372,70.88356
+25.72316,70.88170
+25.72379,70.88075
+25.72480,70.88018
+25.72705,70.87924
+25.73228,70.87736
+25.73334,70.87670
+25.73387,70.87591
+25.73357,70.87490
+25.73083,70.87254
+25.73045,70.87086
+25.72988,70.87003
+25.72380,70.86584
+25.72293,70.86480
+25.72319,70.86382
+25.72455,70.86285
+25.72680,70.86214
+25.72945,70.86174
+25.73158,70.86164
+25.73404,70.86173
+25.73581,70.86196
+25.73781,70.86242
+25.73903,70.86288
+25.74240,70.86485
+25.74413,70.86558
+25.75062,70.86734
+25.75615,70.86949
+25.75873,70.87005
+25.76162,70.87029
+25.76394,70.87028
+25.77267,70.86932
+25.77539,70.86922
+25.78064,70.86960
+25.78346,70.86995
+25.78738,70.87064
+25.79247,70.87193
+25.80806,70.87752
+25.80928,70.87789
+25.81142,70.87832
+25.82730,70.87973
+25.82891,70.87980
+25.83108,70.87962
+25.83246,70.87929
+25.83344,70.87887
+25.83407,70.87814
+25.83391,70.87760
+25.83319,70.87707
+25.82677,70.87430
+25.81709,70.86903
+25.81027,70.86653
+25.80805,70.86558
+25.80678,70.86488
+25.80502,70.86358
+25.80387,70.86207
+25.80101,70.85592
+25.79918,70.85344
+25.79779,70.85079
+25.79648,70.84917
+25.78995,70.84269
+25.78935,70.84177
+25.78836,70.83861
+25.78780,70.83760
+25.78711,70.83686
+25.78591,70.83599
+25.78429,70.83516
+25.78017,70.83346
+25.77864,70.83246
+25.77573,70.82822
+25.77475,70.82739
+25.77054,70.82456
+25.76751,70.82135
+25.76578,70.82054
+25.75918,70.81827
+25.75404,70.81568
+25.74799,70.81339
+25.74577,70.81222
+25.74174,70.80892
+25.73718,70.80599
+25.73289,70.80157
+25.73157,70.80048
+25.72685,70.79738
+25.72353,70.79401
+25.72253,70.79345
+25.71878,70.79184
+25.71805,70.79118
+25.71710,70.78960
+25.71598,70.78896
+25.70965,70.78727
+25.70735,70.78694
+25.70615,70.78698
+25.70461,70.78723
+25.70292,70.78786
+25.70182,70.78813
+25.70044,70.78825
+25.69920,70.78817
+25.69714,70.78765
+25.69239,70.78608
+25.68792,70.78539
+25.68345,70.78397
+25.67956,70.78253
+25.67579,70.78165
+25.66847,70.78048
+25.66562,70.77990
+25.66467,70.77985
+25.66329,70.77994
+25.65979,70.78049
+25.65765,70.78061
+25.65613,70.78055
+25.65114,70.77995
+25.64677,70.77969
+25.64069,70.77843
+25.63597,70.77781
+25.63157,70.77682
+25.62941,70.77663
+25.62391,70.77638
+25.62128,70.77599
+25.61908,70.77531
+25.61523,70.77335
+25.61435,70.77262
+25.61359,70.77033
+25.60862,70.76688
+25.60583,70.76530
+25.59698,70.76124
+25.59460,70.75971
+25.59342,70.75838
+25.59184,70.75534
+25.58916,70.75180
+25.58931,70.75107
+25.58996,70.75038
+25.59494,70.74654
+25.59585,70.74623
+25.59691,70.74604
+25.60122,70.74576
+25.60288,70.74542
+25.60367,70.74496
+25.60477,70.74367
+25.60660,70.74217
+25.60707,70.74129
+25.60752,70.74096
+25.61026,70.74007
+25.61734,70.73815
+25.61822,70.73777
+25.61882,70.73726
+25.61891,70.73677
+25.61865,70.73636
+25.61552,70.73404
+25.60945,70.73041
+25.60771,70.72955
+25.59548,70.72488
+25.58908,70.72226
+25.57862,70.71895
+25.56830,70.71422
+25.55787,70.70852
+25.55619,70.70786
+25.54936,70.70575
+25.54712,70.70528
+25.54490,70.70516
+25.54114,70.70542
+25.53805,70.70625
+25.53589,70.70647
+25.52627,70.70653
+25.52423,70.70637
+25.52287,70.70604
+25.51982,70.70463
+25.51737,70.70254
+25.51676,70.70170
+25.51700,70.70038
+25.51647,70.69972
+25.51567,70.69916
+25.51275,70.69785
+25.50904,70.69724
+25.50782,70.69692
+25.49931,70.69371
+25.49781,70.69297
+25.49157,70.68849
+25.48996,70.68643
+25.48992,70.68439
+25.48723,70.68216
+25.48493,70.68115
+25.48181,70.68010
+25.47330,70.67845
+25.47015,70.67691
+25.46667,70.67581
+25.46289,70.67437
+25.45579,70.67276
+25.45404,70.67247
+25.44340,70.67099
+25.43505,70.67042
+25.43265,70.67041
+25.42444,70.67119
+25.42186,70.67125
+25.41898,70.67098
+25.41413,70.66996
+25.41260,70.66982
+25.41087,70.66981
+25.40830,70.67013
+25.40185,70.67177
+25.39928,70.67200
+25.39758,70.67192
+25.39630,70.67172
+25.39295,70.67072
+25.39101,70.66979
+25.38955,70.66871
+25.38898,70.66785
+25.38938,70.66709
+25.39016,70.66668
+25.39107,70.66642
+25.39567,70.66580
+25.39995,70.66457
+25.40478,70.66236
+25.40662,70.66131
+25.40713,70.66080
+25.40703,70.66027
+25.40500,70.65764
+25.40433,70.65718
+25.40081,70.65553
+25.39967,70.65373
+25.39909,70.65319
+25.39766,70.65263
+25.39365,70.65168
+25.39206,70.65118
+25.38865,70.64965
+25.38609,70.64868
+25.38401,70.64750
+25.38244,70.64705
+25.38087,70.64685
+25.37864,70.64681
+25.37234,70.64693
+25.36768,70.64730
+25.36570,70.64734
+25.36415,70.64719
+25.36310,70.64698
+25.36123,70.64623
+25.36029,70.64539
+25.36010,70.64449
+25.36061,70.64352
+25.36192,70.64234
+25.36392,70.64114
+25.36589,70.64036
+25.36875,70.63963
+25.37244,70.63904
+25.37352,70.63869
+25.37395,70.63836
+25.37405,70.63797
+25.37380,70.63765
+25.37304,70.63729
+25.37191,70.63705
+25.36876,70.63667
+25.36467,70.63583
+25.35610,70.63431
+25.35300,70.63357
+25.34536,70.63146
+25.32500,70.62696
+25.32075,70.62641
+25.30768,70.62541
+25.30304,70.62474
+25.29869,70.62368
+25.29664,70.62297
+25.29474,70.62210
+25.29238,70.62044
+25.29164,70.61954
+25.29123,70.61856
+25.29106,70.61148
+25.29056,70.60610
+25.28932,70.59823
+25.28899,70.59739
+25.28824,70.59648
+25.28670,70.59538
+25.28465,70.59444
+25.28215,70.59364
+25.27889,70.59294
+25.26801,70.59163
+25.26659,70.59161
+25.26075,70.59188
+25.25709,70.59167
+25.25376,70.59128
+25.24835,70.59037
+25.24667,70.58998
+25.24520,70.58938
+25.24444,70.58880
+25.24437,70.58809
+25.24500,70.58752
+25.24702,70.58647
+25.24744,70.58595
+25.24635,70.58120
+25.24359,70.57890
+25.23963,70.57730
+25.23796,70.57613
+25.23760,70.57541
+25.23788,70.57452
+25.23852,70.57398
+25.24045,70.57293
+25.24087,70.57209
+25.24039,70.57153
+25.23715,70.56921
+25.23581,70.56777
+25.23500,70.56725
+25.23044,70.56552
+25.22525,70.56399
+25.22384,70.56374
+25.21583,70.56295
+25.21239,70.56249
+25.20723,70.56127
+25.20304,70.56014
+25.19792,70.55907
+25.19362,70.55834
+25.18872,70.55698
+25.18585,70.55587
+25.18287,70.55505
+25.17969,70.55398
+25.17872,70.55347
+25.17632,70.55169
+25.17195,70.55006
+25.16596,70.54829
+25.15463,70.54454
+25.15171,70.54382
+25.14748,70.54305
+25.14634,70.54272
+25.14505,70.54206
+25.14383,70.54100
+25.13962,70.53960
+25.13714,70.53772
+25.13599,70.53725
+25.13483,70.53704
+25.12814,70.53646
+25.12286,70.53566
+25.11657,70.53566
+25.11168,70.53525
+25.10982,70.53480
+25.10778,70.53384
+25.10682,70.53353
+25.10572,70.53339
+25.10323,70.53337
+25.10187,70.53323
+25.09709,70.53185
+25.09491,70.53094
+25.09204,70.52897
+25.09221,70.52834
+25.09360,70.52722
+25.09336,70.52666
+25.09208,70.52627
+25.08861,70.52605
+25.08688,70.52572
+25.08325,70.52431
+25.07991,70.52251
+25.07851,70.52170
+25.07768,70.52095
+25.07725,70.51878
+25.07683,70.51825
+25.06852,70.51426
+25.06052,70.50856
+25.05855,70.50735
+25.05116,70.50367
+25.04919,70.50323
+25.04228,70.50238
+25.04081,70.50187
+25.03961,70.50115
+25.03906,70.50059
+25.03894,70.49994
+25.04039,70.49574
+25.04088,70.49505
+25.04216,70.49432
+25.04885,70.49185
+25.04998,70.49132
+25.05314,70.48892
+25.05534,70.48643
+25.05588,70.48606
+25.05712,70.48572
+25.05886,70.48560
+25.06472,70.48627
+25.06705,70.48626
+25.06840,70.48604
+25.07078,70.48518
+25.07508,70.48452
+25.07655,70.48386
+25.07696,70.48304
+25.07608,70.48225
+25.07498,70.48186
+25.06814,70.48017
+25.06713,70.47958
+25.06680,70.47887
+25.06776,70.47743
+25.07220,70.47312
+25.07860,70.47001
+25.07970,70.46971
+25.08072,70.46965
+25.08191,70.46972
+25.09500,70.47148
+25.11941,70.47298
+25.12389,70.47345
+25.13087,70.47365
+25.15318,70.47482
+25.15947,70.47573
+25.16437,70.47606
+25.17069,70.47663
+25.18210,70.47795
+25.19461,70.47882
+25.19847,70.47925
+25.20635,70.47946
+25.21340,70.47920
+25.21898,70.47948
+25.22079,70.47940
+25.22243,70.47914
+25.22392,70.47849
+25.22430,70.47780
+25.22107,70.46955
+25.22433,70.46452
+25.22586,70.46165
+25.22598,70.46112
+25.22546,70.45849
+25.22628,70.45653
+25.22614,70.45557
+25.22551,70.45460
+25.21782,70.44782
+25.21371,70.44284
+25.21251,70.44197
+25.19960,70.43783
+25.19335,70.43537
+25.18511,70.43334
+25.17811,70.43110
+25.17690,70.43062
+25.17262,70.42843
+25.16043,70.42363
+25.15840,70.42271
+25.15739,70.42190
+25.15286,70.41697
+25.15286,70.41571
+25.15454,70.41379
+25.15474,70.41261
+25.15195,70.40762
+25.15080,70.40638
+25.14930,70.40550
+25.14752,70.40479
+25.13894,70.40268
+25.13701,70.40193
+25.13432,70.39946
+25.12821,70.39568
+25.12362,70.39323
+25.12147,70.39164
+25.11957,70.39053
+25.11830,70.38952
+25.11752,70.38807
+25.11470,70.38602
+25.11266,70.38484
+25.10818,70.38345
+25.10225,70.38082
+25.09976,70.37883
+25.09535,70.37626
+25.09335,70.37470
+25.09215,70.37333
+25.09141,70.37280
+25.08147,70.36878
+25.07538,70.36731
+25.07444,70.36675
+25.07350,70.36525
+25.07175,70.36436
+25.06486,70.36245
+25.06176,70.36119
+25.05790,70.36036
+25.05438,70.35983
+25.04757,70.35853
+25.04506,70.35789
+25.04223,70.35692
+25.04018,70.35598
+25.03936,70.35545
+25.03689,70.35285
+25.03666,70.35237
+25.03680,70.35178
+25.03776,70.35113
+25.04359,70.34928
+25.04544,70.34774
+25.04614,70.34737
+25.04716,70.34713
+25.04827,70.34717
+25.05131,70.34787
+25.05374,70.34861
+25.05553,70.34884
+25.06173,70.34863
+25.06608,70.34814
+25.06781,70.34774
+25.06974,70.34701
+25.07153,70.34598
+25.07383,70.34511
+25.07786,70.34269
+25.07790,70.34227
+25.07690,70.34058
+25.07349,70.33794
+25.07262,70.33603
+25.07143,70.33464
+25.06991,70.33223
+25.06992,70.33164
+25.07108,70.33069
+25.07139,70.33013
+25.07083,70.32767
+25.07051,70.32723
+25.07000,70.32694
+25.06499,70.32518
+25.05566,70.32205
+25.05101,70.32026
+25.04710,70.31848
+25.04543,70.31745
+25.04383,70.31673
+25.04330,70.31637
+25.04311,70.31597
+25.04334,70.31571
+25.04385,70.31552
+25.04757,70.31503
+25.04959,70.31452
+25.05079,70.31398
+25.05234,70.31277
+25.05265,70.31233
+25.05255,70.31184
+25.05172,70.31081
+25.05178,70.31045
+25.05218,70.31016
+25.05369,70.30979
+25.05825,70.30930
+25.05956,70.30889
+25.06079,70.30817
+25.06163,70.30632
+25.06387,70.30363
+25.06668,70.30210
+25.06669,70.30182
+25.06524,70.30026
+25.06506,70.29971
+25.06532,70.29944
+25.06712,70.29852
+25.06952,70.29628
+25.06996,70.29504
+25.06985,70.29262
+25.07356,70.28803
+25.07371,70.28747
+25.07337,70.28666
+25.06624,70.28170
+25.06312,70.27894
+25.06372,70.27538
+25.06163,70.27389
+25.05989,70.27202
+25.05620,70.27027
+25.05516,70.26994
+25.04340,70.26844
+25.04174,70.26814
+25.03438,70.26535
+25.03298,70.26523
+25.03000,70.26548
+25.02894,70.26535
+25.02793,70.26501
+25.02738,70.26451
+25.02728,70.26308
+25.02584,70.26032
+25.02270,70.25796
+25.02176,70.25656
+25.01972,70.25522
+25.01926,70.25428
+25.01650,70.25286
+25.01099,70.25123
+25.00666,70.24958
+25.00453,70.24845
+25.00064,70.24753
+24.99779,70.24653
+24.99513,70.24585
+24.99286,70.24489
+24.98928,70.24407
+24.98627,70.24304
+24.98142,70.24242
+24.96655,70.23919
+24.95910,70.23658
+24.95718,70.23623
+24.95344,70.23594
+24.95183,70.23568
+24.94788,70.23438
+24.94224,70.23282
+24.93778,70.23186
+24.93583,70.23112
+24.93561,70.23075
+24.93597,70.23043
+24.93883,70.22964
+24.94046,70.22884
+24.94195,70.22657
+24.94189,70.22564
+24.93950,70.22409
+24.93882,70.22323
+24.93794,70.22269
+24.93053,70.22049
+24.92495,70.21832
+24.92143,70.21658
+24.91800,70.21546
+24.91656,70.21483
+24.91603,70.21396
+24.91673,70.21259
+24.91551,70.20956
+24.91395,70.20821
+24.91356,70.20689
+24.91198,70.20591
+24.91164,70.20551
+24.91194,70.20328
+24.91281,70.20025
+24.91710,70.19323
+24.91272,70.18717
+24.90872,70.18334
+24.90824,70.18267
+24.90885,70.17149
+24.90860,70.17002
+24.90746,70.16886
+24.89583,70.15981
+24.89092,70.15689
+24.89031,70.15583
+24.89070,70.15516
+24.89129,70.15477
+24.89691,70.15226
+24.89922,70.15062
+24.90412,70.14785
+24.90393,70.14674
+24.90413,70.14613
+24.91110,70.14070
+24.91321,70.13723
+24.91532,70.13563
+24.91592,70.13478
+24.91723,70.13122
+24.91649,70.12748
+24.91589,70.12614
+24.91657,70.12309
+24.91756,70.12091
+24.92079,70.11928
+24.92123,70.11862
+24.92101,70.11821
+24.91883,70.11686
+24.91981,70.11230
+24.91946,70.11133
+24.91836,70.11009
+24.91711,70.10808
+24.91816,70.10525
+24.91814,70.10461
+24.91755,70.10387
+24.91507,70.10258
+24.91427,70.10198
+24.91195,70.09859
+24.91147,70.09611
+24.91226,70.09377
+24.91178,70.09213
+24.91482,70.08188
+24.91559,70.08112
+24.92283,70.07615
+24.92356,70.07295
+24.92923,70.06756
+24.92930,70.06653
+24.92853,70.06437
+24.92887,70.06338
+24.94103,70.05342
+24.94264,70.05256
+24.94453,70.05195
+24.94692,70.05149
+24.94945,70.05120
+24.96023,70.05124
+24.96008,70.05330
+24.96429,70.05308
+24.96439,70.05127
+24.97838,70.05139
+24.97959,70.05131
+24.97105,70.03035
+24.97094,70.02936
+24.97139,70.02711
+24.97130,70.02636
+24.97068,70.02557
+24.96722,70.02250
+24.96670,70.01948
+24.96462,70.01751
+24.96421,70.01684
+24.96424,70.01593
+24.96572,70.01329
+24.96569,70.01231
+24.96528,70.01139
+24.96394,70.00999
+24.94932,69.99849
+24.94871,69.99732
+24.95095,69.99215
+24.95256,69.98998
+24.96514,69.97517
+24.96602,69.97452
+24.96917,69.97304
+24.96978,69.97249
+24.97011,69.97175
+24.97042,69.96768
+24.97014,69.96695
+24.95730,69.95700
+24.95625,69.95602
+24.95574,69.95521
+24.95566,69.95349
+24.95883,69.94609
+24.95959,69.94509
+24.96060,69.94436
+24.97287,69.93770
+24.97405,69.93661
+24.97866,69.93103
+24.98235,69.92814
+24.98266,69.92720
+24.98011,69.91846
+24.98034,69.91720
+24.98169,69.91609
+24.98710,69.91244
+24.98911,69.91161
+24.99294,69.91053
+24.99532,69.90911
+24.99649,69.90799
+25.00047,69.90177
+25.00048,69.90102
+24.99973,69.90014
+24.99277,69.89638
+24.99204,69.89585
+24.99148,69.89490
+24.99178,69.89421
+24.99291,69.89333
+24.99446,69.89273
+25.02070,69.88484
+25.02210,69.88426
+25.02283,69.88346
+25.02192,69.88134
+25.02208,69.88064
+25.02259,69.88005
+25.03799,69.87174
+25.03936,69.87076
+25.04020,69.86930
+25.03951,69.86651
+25.03981,69.86569
+25.04087,69.86467
+25.04774,69.86105
+25.04902,69.86012
+25.04975,69.85884
+25.05028,69.85538
+25.05102,69.85440
+25.05247,69.85358
+25.06019,69.85062
+25.06217,69.85019
+25.06828,69.84924
+25.06969,69.84886
+25.07082,69.84835
+25.07582,69.84444
+25.07593,69.84395
+25.07519,69.84262
+25.07515,69.84187
+25.07572,69.84111
+25.07686,69.84038
+25.08317,69.83805
+25.08472,69.83761
+25.08838,69.83708
+25.09720,69.83659
+25.09878,69.83620
+25.10185,69.83506
+25.10396,69.83458
+25.10563,69.83440
+25.11497,69.83386
+25.12293,69.83274
+25.12789,69.83248
+25.13260,69.83178
+25.13954,69.83137
+25.14209,69.83098
+25.14352,69.83048
+25.14472,69.82970
+25.14686,69.82603
+25.14750,69.82537
+25.14942,69.82440
+25.15548,69.82182
+25.15655,69.82119
+25.15701,69.82048
+25.15683,69.81851
+25.15702,69.81758
+25.15766,69.81660
+25.15959,69.81458
+25.16129,69.81330
+25.16528,69.81129
+25.16679,69.81031
+25.16817,69.80910
+25.17281,69.80400
+25.17366,69.80344
+25.17674,69.80194
+25.17777,69.80072
+25.17694,69.79546
+25.17653,69.79425
+25.17514,69.79179
+25.17395,69.78847
+25.16983,69.78180
+25.16736,69.77266
+25.16699,69.77087
+25.16720,69.77008
+25.16817,69.76907
+25.16995,69.76814
+25.17461,69.76682
+25.17956,69.76523
+25.18201,69.76482
+25.19766,69.76298
+25.20006,69.76243
+25.20215,69.76174
+25.20354,69.76107
+25.20612,69.75949
+25.21171,69.75716
+25.21868,69.75357
+25.22000,69.75225
+25.22178,69.74904
+25.22250,69.74840
+25.22484,69.74693
+25.22565,69.74618
+25.22810,69.74046
+25.23352,69.73369
+25.23489,69.72650
+25.24164,69.71131
+25.24291,69.70996
+25.25436,69.70150
+25.25602,69.69987
+25.25668,69.69852
+25.26369,69.67845
+25.26394,69.67557
+25.26492,69.67460
+25.26737,69.67330
+25.26820,69.67269
+25.26951,69.67001
+25.27505,69.66504
+25.27570,69.66425
+25.27813,69.65453
+25.28184,69.64430
+25.28440,69.64125
+25.28801,69.63788
+25.28989,69.63664
+25.29730,69.63263
+25.29839,69.63162
+25.30080,69.61649
+25.30152,69.61525
+25.30408,69.61336
+25.30770,69.61130
+25.31021,69.61042
+25.31774,69.60851
+25.31946,69.60798
+25.32605,69.60445
+25.32676,69.60360
+25.32725,69.60186
+25.32934,69.59915
+25.32955,69.59649
+25.33032,69.59537
+25.33132,69.59464
+25.34377,69.58761
+25.34622,69.58601
+25.34823,69.58416
+25.35242,69.57853
+25.35412,69.57715
+25.35794,69.57468
+25.36100,69.57300
+25.36463,69.57140
+25.37826,69.56640
+25.40370,69.55435
+25.41701,69.54898
+25.41901,69.54797
+25.42185,69.54545
+25.42853,69.54073
+25.43759,69.53157
+25.43936,69.53059
+25.44516,69.52843
+25.44725,69.52744
+25.45263,69.52335
+25.46048,69.51851
+25.46283,69.51669
+25.46393,69.51541
+25.46584,69.51229
+25.46870,69.50975
+25.46932,69.50888
+25.46868,69.50304
+25.46777,69.49997
+25.46813,69.49915
+25.46948,69.49806
+25.47105,69.49720
+25.47247,69.49668
+25.47824,69.49544
+25.48028,69.49483
+25.48169,69.49418
+25.48582,69.49174
+25.48784,69.49099
+25.49101,69.49040
+25.49614,69.49004
+25.49832,69.48978
+25.50043,69.48934
+25.50239,69.48875
+25.50372,69.48812
+25.50672,69.48598
+25.51107,69.48352
+25.51577,69.48142
+25.51683,69.48018
+25.51711,69.47899
+25.51672,69.47747
+25.51583,69.47655
+25.51486,69.47606
+25.51241,69.47524
+25.50287,69.47257
+25.50300,69.47245
+25.50389,69.47234
+25.50945,69.47204
+25.51089,69.47180
+25.50983,69.46996
+25.50509,69.46582
+25.50497,69.46546
+25.50525,69.46518
+25.51134,69.46352
+25.51460,69.46217
+25.51964,69.46100
+25.52648,69.46029
+25.53524,69.45988
+25.55474,69.45739
+25.55899,69.45701
+25.56120,69.45665
+25.56941,69.45493
+25.57207,69.45427
+25.58159,69.45145
+25.58577,69.44997
+25.58892,69.44923
+25.59135,69.44893
+25.59379,69.44875
+25.60911,69.44816
+25.61777,69.44734
+25.62005,69.44701
+25.62717,69.44536
+25.64487,69.43953
+25.64695,69.43914
+25.65368,69.43824
+25.66182,69.43759
+25.66979,69.43644
+25.67453,69.43602
+25.68624,69.43588
+25.69490,69.43538
+25.70548,69.43519
+25.70827,69.43505
+25.71039,69.43473
+25.71592,69.43341
+25.71828,69.43309
+25.72101,69.43292
+25.72569,69.43285
+25.73076,69.43240
+25.73603,69.43214
+25.73833,69.43193
+25.74166,69.43126
+25.74749,69.42961
+25.75385,69.42849
+25.75639,69.42819
+25.75959,69.42815
+25.77542,69.42866
+25.77802,69.42889
+25.78673,69.43019
+25.78900,69.43026
+25.79113,69.43001
+25.79233,69.42969
+25.79330,69.42924
+25.79397,69.42866
+25.79419,69.42815
+25.79357,69.42513
+25.79379,69.42340
+25.79156,69.42111
+25.79115,69.42039
+25.79126,69.41929
+25.79232,69.41771
+25.79334,69.41693
+25.79559,69.41601
+25.79834,69.41449
+25.80218,69.41282
+25.80393,69.41177
+25.80579,69.40981
+25.80679,69.40803
+25.80945,69.40552
+25.80945,69.40352
+25.80985,69.40277
+25.81052,69.40225
+25.81143,69.40186
+25.81275,69.40151
+25.81466,69.40121
+25.82621,69.40050
+25.83373,69.39949
+25.84029,69.39830
+25.84185,69.39825
+25.84656,69.39841
+25.85348,69.39764
+25.85592,69.39753
+25.90781,69.40042
+25.95263,69.40274
+25.95609,69.40276
+26.00799,69.40131
+26.01059,69.40117
+26.06214,69.39570
+26.06387,69.39558
+26.07063,69.39545
+26.08264,69.39489
+26.14273,69.39123
+26.16937,69.38941
+26.17328,69.38891
+26.18471,69.38674
+26.18855,69.38630
+26.24401,69.38341
+26.24944,69.38304
+26.25131,69.38264
+26.27353,69.37684
+26.27578,69.37643
+26.40919,69.36346
+26.41220,69.36312
+26.41773,69.36213
+26.43942,69.35994
+26.46412,69.35555
+26.46543,69.35542
+26.46969,69.35533
+26.47159,69.35512
+26.47331,69.35470
+26.47861,69.35277
+26.48070,69.35236
+26.48321,69.35220
+26.49006,69.35216
+26.49397,69.35199
+26.54030,69.34706
+26.54267,69.34668
+26.54607,69.34557
+26.57318,69.33431
+26.63236,69.31891
+26.65671,69.31072
+26.66404,69.30930
+26.68578,69.30416
+26.70739,69.29785
+26.70893,69.29723
+26.71231,69.29533
+26.72242,69.29229
+26.72405,69.29194
+26.73885,69.29009
+26.76726,69.28419
+26.76980,69.28356
+26.77139,69.28300
+26.81512,69.26177
+26.81564,69.26111
+26.81632,69.25943
+26.82056,69.24766
+26.82152,69.24543
+26.82210,69.24473
+26.83075,69.23942
+26.85106,69.22358
+26.85234,69.22213
+26.85839,69.21348
+26.85930,69.21275
+26.86074,69.21216
+26.86221,69.21180
+26.89898,69.20487
+26.90826,69.20230
+26.91044,69.20148
+26.91378,69.19940
+26.92005,69.19661
+26.93714,69.18939
+26.93890,69.18886
+26.94119,69.18855
+26.95116,69.18764
+26.96721,69.18532
+26.98005,69.18334
+27.03154,69.17188
+27.03352,69.17127
+27.03593,69.17020
+27.05799,69.15973
+27.05943,69.15917
+27.09183,69.15069
+27.11925,69.14369
+27.12148,69.14337
+27.19719,69.13631
+27.20173,69.13623
+27.21720,69.13697
+27.21943,69.13691
+27.22309,69.13651
+27.22530,69.13644
+27.23165,69.13160
+27.23251,69.13077
+27.23328,69.12910
+27.23286,69.12745
+27.22877,69.12358
+27.22703,69.12254
+27.22509,69.12175
+27.21763,69.11947
+27.21559,69.11858
+27.21418,69.11775
+27.21272,69.11624
+27.21243,69.11545
+27.21238,69.11320
+27.21193,69.11238
+27.21109,69.11155
+27.20914,69.11042
+27.20515,69.10895
+27.20351,69.10818
+27.20216,69.10724
+27.20005,69.10493
+27.19827,69.10362
+27.19657,69.10286
+27.19267,69.10156
+27.19156,69.10087
+27.19109,69.10004
+27.19138,69.09849
+27.19121,69.09759
+27.19027,69.09660
+27.18834,69.09542
+27.18742,69.09466
+27.18481,69.08951
+27.18436,69.08788
+27.18431,69.08511
+27.18377,69.08370
+27.18263,69.08233
+27.17796,69.07854
+27.17612,69.07543
+27.17546,69.07470
+27.17278,69.07279
+27.16994,69.07152
+27.14638,69.06355
+27.14237,69.06203
+27.12787,69.05545
+27.12523,69.05375
+27.12039,69.04951
+27.11809,69.04827
+27.11564,69.04746
+27.11307,69.04688
+27.11136,69.04662
+27.10750,69.04630
+27.08595,69.04614
+27.08344,69.04600
+27.08075,69.04569
+27.07838,69.04526
+27.07618,69.04471
+27.06709,69.04159
+27.06421,69.04077
+27.05434,69.03883
+27.05048,69.03771
+27.04807,69.03664
+27.04476,69.03413
+27.04180,69.03243
+27.03975,69.03155
+27.03733,69.03073
+27.02926,69.02834
+27.02607,69.02696
+27.02493,69.02624
+27.02390,69.02544
+27.02245,69.02351
+27.02158,69.01972
+27.02083,69.01891
+27.01856,69.01746
+27.00390,69.01004
+27.00114,69.00877
+26.99715,69.00745
+26.99016,69.00579
+26.98791,69.00499
+26.98530,69.00350
+26.98426,69.00240
+26.98384,69.00138
+26.98390,69.00001
+26.98458,68.99871
+26.98599,68.99735
+26.99394,68.99233
+26.99520,68.99105
+26.99591,68.98967
+26.99596,68.98858
+26.99545,68.98724
+26.99207,68.98326
+26.99128,68.98195
+26.99123,68.98109
+26.99232,68.97858
+26.99243,68.97725
+26.99176,68.97523
+26.99071,68.97412
+26.98877,68.97292
+26.98585,68.97183
+26.98120,68.97057
+26.97768,68.96930
+26.97476,68.96776
+26.97214,68.96590
+26.97079,68.96515
+26.96843,68.96414
+26.96229,68.96221
+26.95827,68.96049
+26.95576,68.95905
+26.94934,68.95430
+26.94862,68.95315
+26.94864,68.95228
+26.94899,68.95156
+26.95067,68.95014
+26.95323,68.94876
+26.95445,68.94793
+26.95548,68.94665
+26.95574,68.94517
+26.95516,68.94385
+26.95433,68.94297
+26.94751,68.93701
+26.94677,68.93532
+26.94717,68.93340
+26.94832,68.93207
+26.95115,68.93015
+26.96545,68.92179
+26.97066,68.91951
+26.97362,68.91851
+26.97904,68.91710
+26.98403,68.91614
+27.00015,68.91362
+27.00467,68.91258
+27.00880,68.91145
+27.01084,68.91087
+27.01234,68.91026
+27.01494,68.90749
+27.01566,68.90704
+27.01674,68.90669
+27.02012,68.90627
+27.02516,68.90644
+27.02726,68.90623
+27.02901,68.90582
+27.02999,68.90545
+27.03414,68.90285
+27.03519,68.90238
+27.03676,68.90204
+27.04167,68.90143
+27.04498,68.90071
+27.04648,68.90059
+27.05268,68.90051
+27.05693,68.90101
+27.06723,68.90120
+27.06965,68.90115
+27.07393,68.90081
+27.07664,68.90037
+27.08125,68.89871
+27.08297,68.89822
+27.09219,68.89668
+27.09512,68.89593
+27.09760,68.89489
+27.09901,68.89386
+27.09980,68.89281
+27.10059,68.89011
+27.10162,68.88914
+27.10271,68.88860
+27.10551,68.88772
+27.10717,68.88704
+27.11074,68.88456
+27.11391,68.88308
+27.12300,68.87996
+27.12625,68.87900
+27.13105,68.87810
+27.13851,68.87717
+27.14251,68.87645
+27.14602,68.87552
+27.15269,68.87327
+27.15886,68.87166
+27.16141,68.87064
+27.16568,68.86811
+27.17073,68.86633
+27.17525,68.86429
+27.17817,68.86372
+27.18288,68.86330
+27.19428,68.86103
+27.19754,68.86027
+27.19953,68.85949
+27.20238,68.85771
+27.20417,68.85693
+27.20638,68.85630
+27.21548,68.85428
+27.21755,68.85360
+27.22394,68.85097
+27.22490,68.85047
+27.22565,68.84993
+27.22803,68.84737
+27.22910,68.84671
+27.23107,68.84609
+27.23422,68.84540
+27.24120,68.84283
+27.24806,68.84167
+27.25161,68.84060
+27.25477,68.84003
+27.25873,68.83869
+27.26781,68.83731
+27.27115,68.83651
+27.27380,68.83549
+27.27552,68.83444
+27.27639,68.83345
+27.27691,68.83173
+27.27734,68.83119
+27.28210,68.82815
+27.28344,68.82763
+27.28709,68.82687
+27.28886,68.82632
+27.29350,68.82325
+27.29486,68.82269
+27.29677,68.82223
+27.30088,68.82159
+27.30315,68.82094
+27.30704,68.81885
+27.30994,68.81786
+27.31127,68.81704
+27.31274,68.81648
+27.31663,68.81570
+27.31912,68.81547
+27.32087,68.81544
+27.32366,68.81582
+27.32620,68.81673
+27.32714,68.81694
+27.32851,68.81710
+27.32999,68.81713
+27.33175,68.81696
+27.33440,68.81641
+27.33775,68.81617
+27.33997,68.81563
+27.34191,68.81474
+27.34716,68.81138
+27.34896,68.81083
+27.35314,68.80985
+27.35578,68.80896
+27.36105,68.80754
+27.36413,68.80583
+27.36764,68.80480
+27.36889,68.80426
+27.36961,68.80373
+27.37118,68.80198
+27.37222,68.80130
+27.37391,68.80064
+27.37950,68.79904
+27.38441,68.79651
+27.38529,68.79577
+27.38568,68.79509
+27.38560,68.79267
+27.38587,68.79184
+27.38677,68.79108
+27.38976,68.78988
+27.39060,68.78937
+27.39096,68.78863
+27.39104,68.78731
+27.39222,68.78592
+27.39272,68.78424
+27.39357,68.78358
+27.39526,68.78303
+27.39693,68.78282
+27.40522,68.78288
+27.40757,68.78274
+27.40946,68.78238
+27.41735,68.78037
+27.41956,68.77955
+27.42065,68.77892
+27.42474,68.77516
+27.42591,68.77449
+27.42765,68.77395
+27.43245,68.77300
+27.44267,68.76908
+27.44423,68.76871
+27.44891,68.76792
+27.45054,68.76738
+27.45524,68.76494
+27.45690,68.76359
+27.45854,68.76270
+27.45919,68.76191
+27.45904,68.76064
+27.45952,68.75933
+27.45945,68.75870
+27.45881,68.75779
+27.45706,68.75650
+27.45655,68.75564
+27.45711,68.75358
+27.45738,68.74975
+27.45719,68.74884
+27.45623,68.74726
+27.45425,68.74561
+27.45171,68.74430
+27.44746,68.74295
+27.44665,68.74243
+27.44493,68.74057
+27.44412,68.73869
+27.44539,68.73435
+27.44512,68.73296
+27.44402,68.73137
+27.43897,68.72650
+27.43812,68.72498
+27.43797,68.72354
+27.43881,68.72162
+27.44089,68.71971
+27.44336,68.71841
+27.44814,68.71669
+27.44992,68.71588
+27.45200,68.71463
+27.45383,68.71298
+27.45490,68.71086
+27.45561,68.70129
+27.45672,68.69916
+27.45810,68.69781
+27.45949,68.69683
+27.46160,68.69571
+27.46707,68.69342
+27.46932,68.69234
+27.47510,68.68851
+27.47710,68.68749
+27.48111,68.68572
+27.48908,68.68307
+27.49255,68.68160
+27.49588,68.67965
+27.49848,68.67786
+27.49987,68.67717
+27.50339,68.67594
+27.51070,68.67442
+27.51412,68.67348
+27.51722,68.67224
+27.52457,68.66869
+27.53523,68.66490
+27.53682,68.66399
+27.53774,68.66311
+27.53885,68.66007
+27.53860,68.65982
+27.53901,68.65970
+27.53931,68.65984
+27.53896,68.65996
+27.53860,68.65982
+27.53889,68.65960
+27.53963,68.65783
+27.53947,68.65760
+27.53991,68.65721
+27.54108,68.65530
+27.54098,68.65508
+27.54150,68.65464
+27.54292,68.65242
+27.54362,68.65049
+27.54376,68.64746
+27.54249,68.63827
+27.54235,68.63566
+27.54283,68.63381
+27.54470,68.63043
+27.54435,68.62894
+27.53885,68.62024
+27.53620,68.61804
+27.53353,68.61653
+27.52973,68.61493
+27.52679,68.61398
+27.51399,68.61070
+27.51062,68.61004
+27.50567,68.60942
+27.49578,68.60870
+27.49225,68.60812
+27.48871,68.60703
+27.48203,68.60438
+27.48001,68.60323
+27.47889,68.60202
+27.47862,68.60116
+27.47866,68.59835
+27.47763,68.59626
+27.47547,68.59466
+27.47143,68.59286
+27.46940,68.59173
+27.46813,68.59018
+27.46759,68.58840
+27.46780,68.58678
+27.46899,68.58457
+27.47049,68.58276
+27.47229,68.58106
+27.47645,68.57823
+27.48350,68.57459
+27.48837,68.57154
+27.49123,68.56921
+27.49827,68.56239
+27.49954,68.56142
+27.50303,68.55950
+27.51961,68.55244
+27.52184,68.55090
+27.52377,68.54895
+27.52529,68.54596
+27.52579,68.54323
+27.52569,68.54090
+27.52471,68.53724
+27.52476,68.53586
+27.52548,68.53424
+27.52736,68.53164
+27.52774,68.53022
+27.52499,68.52142
+27.52506,68.52050
+27.52597,68.51838
+27.52593,68.51770
+27.52545,68.51687
+27.52423,68.51582
+27.51768,68.51152
+27.51527,68.51032
+27.51325,68.50954
+27.51075,68.50874
+27.50779,68.50802
+27.49772,68.50635
+27.49316,68.50522
+27.49017,68.50415
+27.48457,68.50143
+27.48007,68.49960
+27.46197,68.49394
+27.45828,68.49253
+27.45526,68.49084
+27.45365,68.48945
+27.45241,68.48776
+27.45112,68.48445
+27.44937,68.48273
+27.44660,68.48120
+27.44055,68.47889
+27.43673,68.47714
+27.43377,68.47532
+27.43189,68.47379
+27.43066,68.47245
+27.42948,68.47048
+27.42896,68.46875
+27.42894,68.46717
+27.43008,68.46432
+27.43297,68.46088
+27.43316,68.46018
+27.43299,68.45952
+27.43212,68.45869
+27.43110,68.45817
+27.42632,68.45676
+27.42451,68.45604
+27.42288,68.45495
+27.42220,68.45382
+27.42250,68.45231
+27.42500,68.44952
+27.42560,68.44843
+27.42567,68.44727
+27.42521,68.44600
+27.42372,68.44446
+27.42139,68.44291
+27.41750,68.44118
+27.41358,68.43994
+27.40956,68.43846
+27.40651,68.43674
+27.40530,68.43543
+27.40491,68.43398
+27.40500,68.43333
+27.40772,68.42966
+27.40877,68.42706
+27.40867,68.42530
+27.40788,68.42331
+27.40987,68.42324
+27.41006,68.42287
+27.40980,68.42198
+27.40799,68.42104
+27.40762,68.41925
+27.40803,68.41917
+27.40913,68.41942
+27.41047,68.41957
+27.41177,68.41884
+27.41378,68.41865
+27.41449,68.41786
+27.41452,68.41714
+27.41444,68.41691
+27.41334,68.41630
+27.41120,68.41648
+27.41004,68.41671
+27.40953,68.41669
+27.40985,68.41607
+27.40952,68.41549
+27.40871,68.41524
+27.40712,68.41519
+27.40623,68.41324
+27.39983,68.40408
+27.39832,68.40287
+27.39334,68.40030
+27.39182,68.39894
+27.39114,68.39767
+27.39113,68.39645
+27.39192,68.39556
+27.39441,68.39369
+27.39612,68.39174
+27.39647,68.39078
+27.39614,68.38995
+27.39502,68.38906
+27.39373,68.38850
+27.38687,68.38674
+27.38402,68.38585
+27.38187,68.38505
+27.37893,68.38368
+27.36400,68.37461
+27.35896,68.37019
+27.35764,68.36930
+27.35491,68.36784
+27.34711,68.36467
+27.34495,68.36364
+27.34255,68.36222
+27.33976,68.35999
+27.33860,68.35860
+27.33657,68.35524
+27.33326,68.34960
+27.33278,68.34827
+27.33312,68.34694
+27.33580,68.34426
+27.33643,68.34310
+27.33593,68.33919
+27.33528,68.33715
+27.33432,68.33605
+27.33106,68.33375
+27.32990,68.33264
+27.32922,68.33142
+27.32844,68.32757
+27.32770,68.32623
+27.32106,68.31997
+27.30965,68.31121
+27.30019,68.30618
+27.29844,68.30493
+27.29682,68.30339
+27.29574,68.30176
+27.28762,68.28329
+27.28682,68.28219
+27.28422,68.27950
+27.28341,68.27832
+27.28079,68.27058
+27.27995,68.26932
+27.27856,68.26808
+27.27639,68.26685
+27.26704,68.26256
+27.25968,68.25744
+27.24817,68.25233
+27.24544,68.25093
+27.23151,68.24228
+27.22916,68.24099
+27.22696,68.24007
+27.22434,68.23922
+27.21673,68.23740
+27.21232,68.23607
+27.20927,68.23476
+27.20512,68.23233
+27.20100,68.23042
+27.19823,68.22953
+27.19053,68.22746
+27.18778,68.22653
+27.18430,68.22487
+27.17910,68.22128
+27.17551,68.21974
+27.17324,68.21905
+27.16929,68.21819
+27.15447,68.21599
+27.11813,68.21006
+27.11501,68.20943
+27.11238,68.20875
+27.10859,68.20745
+27.10498,68.20563
+27.10302,68.20410
+27.10150,68.20199
+27.10069,68.19822
+27.09949,68.19600
+27.09812,68.19458
+27.09259,68.19004
+27.09169,68.18894
+27.09108,68.18736
+27.09128,68.18570
+27.09271,68.18287
+27.09442,68.17590
+27.09602,68.17409
+27.09935,68.17184
+27.10069,68.17061
+27.10135,68.16957
+27.10167,68.16834
+27.10095,68.15977
+27.10032,68.15789
+27.09600,68.14959
+27.09549,68.14680
+27.09576,68.14484
+27.09715,68.14170
+27.09990,68.13851
+27.11256,68.12869
+27.11554,68.12581
+27.11686,68.12390
+27.11792,68.12169
+27.11838,68.11938
+27.11842,68.11547
+27.11918,68.11381
+27.12125,68.11149
+27.12619,68.10812
+27.12694,68.10695
+27.12697,68.10621
+27.12630,68.10497
+27.12169,68.10119
+27.12020,68.09622
+27.11957,68.09524
+27.11843,68.09413
+27.09239,68.07616
+27.09110,68.07505
+27.08996,68.07339
+27.08797,68.06846
+27.08540,68.06486
+27.08199,68.05859
+27.07248,68.04790
+27.06977,68.04599
+27.06628,68.04450
+27.03524,68.03472
+27.03076,68.03343
+27.02686,68.03268
+27.00436,68.02929
+26.98469,68.02565
+26.97954,68.02500
+26.96255,68.02323
+26.95820,68.02253
+26.95348,68.02146
+26.94679,68.01925
+26.89431,68.00053
+26.89233,67.99957
+26.89027,67.99817
+26.88884,67.99658
+26.88669,67.99355
+26.88382,67.99119
+26.88136,67.98976
+26.86778,67.98309
+26.85231,67.97771
+26.84629,67.97529
+26.84382,67.97449
+26.84017,67.97369
+26.81830,67.96956
+26.81597,67.96898
+26.77936,67.95431
+26.77774,67.95351
+26.77675,67.95286
+26.77550,67.95171
+26.77012,67.94388
+26.76966,67.94235
+26.76859,67.93488
+26.76783,67.93341
+26.76573,67.93170
+26.75709,67.92759
+26.75398,67.92589
+26.75215,67.92442
+26.75089,67.92284
+26.74898,67.91773
+26.74831,67.91500
+26.74899,67.91277
+26.75199,67.90937
+26.75242,67.90849
+26.75261,67.90042
+26.75236,67.89809
+26.74496,67.88441
+26.73328,67.87279
+26.73243,67.87141
+26.72892,67.85663
+26.72901,67.85574
+26.73032,67.85264
+26.73063,67.85123
+26.73146,67.84682
+26.73119,67.84566
+26.73047,67.84490
+26.72914,67.84410
+26.72357,67.84202
+26.72191,67.84107
+26.72063,67.83959
+26.71978,67.83797
+26.71974,67.83716
+26.72011,67.83658
+26.72087,67.83600
+26.72295,67.83523
+26.72467,67.83487
+26.73200,67.83380
+26.74238,67.83096
+26.74939,67.82787
+26.75118,67.82695
+26.75346,67.82556
+26.76625,67.81694
+26.76770,67.81581
+26.76969,67.81329
+26.77450,67.81039
+26.77676,67.80785
+26.77995,67.80494
+26.78064,67.80364
+26.78084,67.80250
+26.78051,67.80095
+26.77987,67.79986
+26.77832,67.79833
+26.77698,67.79735
+26.77511,67.79514
+26.77470,67.79411
+26.77365,67.78885
+26.77241,67.78742
+26.76972,67.78520
+26.76864,67.78386
+26.76831,67.78263
+26.76922,67.77911
+26.76916,67.77819
+26.76847,67.77635
+26.76132,67.76680
+26.76049,67.76541
+26.76012,67.76351
+26.76036,67.76211
+26.76389,67.75457
+26.76391,67.75206
+26.76023,67.73996
+26.75088,67.72123
+26.75034,67.71965
+26.75022,67.71776
+26.75056,67.71567
+26.75355,67.71001
+26.75430,67.70727
+26.75439,67.70533
+26.75389,67.70266
+26.74939,67.69074
+26.74784,67.68802
+26.74638,67.68621
+26.72179,67.66064
+26.72002,67.65829
+26.71949,67.65713
+26.72175,67.65032
+26.72242,67.64918
+26.72780,67.64233
+26.74291,67.62603
+26.74407,67.62439
+26.74497,67.62221
+26.74518,67.62080
+26.74504,67.61911
+26.73965,67.59849
+26.74150,67.57992
+26.74125,67.57883
+26.73897,67.57619
+26.73797,67.57465
+26.73798,67.57383
+26.73939,67.56874
+26.73929,67.56751
+26.73835,67.56634
+26.73660,67.56526
+26.68635,67.53996
+26.68471,67.53866
+26.68041,67.53317
+26.67949,67.53240
+26.67820,67.53170
+26.67674,67.53115
+26.67476,67.53060
+26.65116,67.52443
+26.64909,67.52361
+26.63847,67.51826
+26.63548,67.51639
+26.63434,67.51588
+26.63129,67.51507
+26.61713,67.51207
+26.61397,67.51099
+26.61208,67.50980
+26.61149,67.50915
+26.61102,67.50804
+26.61130,67.50652
+26.61304,67.50399
+26.61622,67.50102
+26.61711,67.49988
+26.61765,67.49835
+26.61728,67.49666
+26.61602,67.49500
+26.60819,67.48712
+26.60635,67.48478
+26.60479,67.48201
+26.60271,67.47611
+26.60057,67.47288
+26.59902,67.47129
+26.59420,67.46707
+26.59213,67.46493
+26.58985,67.46211
+26.58537,67.45561
+26.58314,67.45347
+26.57941,67.45042
+26.57732,67.44808
+26.57543,67.44440
+26.57214,67.43622
+26.57231,67.43484
+26.57343,67.43344
+26.58449,67.42512
+26.58708,67.42296
+26.58789,67.42180
+26.58768,67.42127
+26.58796,67.42117
+26.58880,67.42120
+26.58939,67.42100
+26.59273,67.41814
+26.59324,67.41737
+26.59318,67.41559
+26.59244,67.41456
+26.59101,67.41363
+26.58994,67.41344
+26.58882,67.41352
+26.58863,67.41301
+26.58790,67.41257
+26.57848,67.40968
+26.57261,67.40806
+26.57020,67.40701
+26.56926,67.40624
+26.56879,67.40558
+26.56671,67.39930
+26.56677,67.39842
+26.56718,67.39758
+26.56795,67.39681
+26.56891,67.39619
+26.57149,67.39513
+26.58305,67.39138
+26.58794,67.38951
+26.59284,67.38718
+26.59692,67.38469
+26.59884,67.38323
+26.59984,67.38206
+26.60277,67.37635
+26.60443,67.37421
+26.60656,67.37221
+26.61426,67.36602
+26.62044,67.35893
+26.62958,67.34996
+26.63183,67.34806
+26.63405,67.34653
+26.63686,67.34491
+26.64193,67.34260
+26.65336,67.33794
+26.65619,67.33650
+26.65872,67.33481
+26.66050,67.33290
+26.66357,67.32829
+26.66520,67.32659
+26.66844,67.32428
+26.67509,67.32043
+26.67675,67.31920
+26.67788,67.31801
+26.67956,67.31537
+26.68272,67.30789
+26.68331,67.30552
+26.68359,67.30151
+26.68413,67.30021
+26.68554,67.29847
+26.69162,67.29312
+26.69272,67.29156
+26.69358,67.28946
+26.69387,67.28720
+26.69341,67.28555
+26.69215,67.28383
+26.68935,67.28130
+26.68813,67.27983
+26.68170,67.26831
+26.68071,67.26609
+26.68006,67.26392
+26.67983,67.26154
+26.68020,67.25427
+26.68007,67.25260
+26.67962,67.25107
+26.67824,67.24875
+26.67684,67.24722
+26.67222,67.24305
+26.66894,67.23907
+26.66744,67.23768
+26.66480,67.23585
+26.65751,67.23146
+26.65180,67.22749
+26.63244,67.21194
+26.63090,67.21053
+26.63034,67.20956
+26.63023,67.20863
+26.63058,67.20749
+26.63947,67.19683
+26.64107,67.19343
+26.64147,67.18743
+26.64545,67.15849
+26.64722,67.15254
+26.64735,67.15116
+26.64692,67.14775
+26.64773,67.13970
+26.64777,67.13121
+26.64763,67.12933
+26.64577,67.11930
+26.64554,67.11435
+26.64524,67.11321
+26.64452,67.11191
+26.64283,67.11008
+26.63776,67.10614
+26.63580,67.10435
+26.63081,67.09849
+26.62591,67.09392
+26.62413,67.09263
+26.62164,67.09122
+26.61780,67.08960
+26.61369,67.08830
+26.60786,67.08702
+26.60356,67.08639
+26.58916,67.08489
+26.58457,67.08431
+26.58007,67.08346
+26.57603,67.08239
+26.57305,67.08133
+26.56285,67.07724
+26.50882,67.05845
+26.50502,67.05728
+26.49773,67.05575
+26.49379,67.05478
+26.48839,67.05299
+26.46515,67.04345
+26.45339,67.03804
+26.44188,67.03350
+26.43851,67.03170
+26.43238,67.02787
+26.42888,67.02643
+26.42572,67.02551
+26.42259,67.02488
+26.40933,67.02304
+26.40373,67.02200
+26.40130,67.02141
+26.39698,67.02012
+26.39182,67.01805
+26.38878,67.01655
+26.38569,67.01476
+26.38151,67.01174
+26.37847,67.00867
+26.37440,67.00288
+26.37292,67.00110
+26.37042,66.99937
+26.36757,66.99805
+26.36094,66.99571
+26.35532,66.99346
+26.34129,66.98697
+26.32855,66.98159
+26.31993,66.97758
+26.31068,66.97396
+26.29913,66.96902
+26.29707,66.96793
+26.29541,66.96630
+26.29502,66.96469
+26.29602,66.96201
+26.29613,66.95935
+26.29670,66.95701
+26.29967,66.95240
+26.29971,66.95144
+26.29928,66.95035
+26.29781,66.94905
+26.28718,66.94256
+26.28359,66.94051
+26.28010,66.93883
+26.27393,66.93644
+26.26734,66.93411
+26.25887,66.93142
+26.25463,66.93032
+26.25078,66.92964
+26.24720,66.92927
+26.23541,66.92867
+26.21727,66.92710
+26.21151,66.92611
+26.20919,66.92551
+26.20649,66.92448
+26.20524,66.92375
+26.20459,66.92315
+26.20402,66.92202
+26.20361,66.91371
+26.20299,66.90998
+26.20325,66.90672
+26.20304,66.90155
+26.20055,66.89636
+26.19926,66.89474
+26.19427,66.89094
+26.18927,66.88824
+26.18463,66.88626
+26.18283,66.88525
+26.18099,66.88352
+26.18039,66.88201
+26.18039,66.88122
+26.18086,66.87999
+26.18321,66.87606
+26.18489,66.87440
+26.18566,66.87334
+26.18639,66.87085
+26.18872,66.86665
+26.19204,66.84328
+26.19297,66.84140
+26.19439,66.83973
+26.20951,66.82688
+26.21085,66.82538
+26.21185,66.82319
+26.22184,66.79622
+26.22263,66.79465
+26.22470,66.79262
+26.23363,66.78630
+26.23520,66.78435
+26.23743,66.77765
+26.23720,66.76067
+26.24068,66.75418
+26.24266,66.75228
+26.24402,66.75140
+26.24603,66.75037
+26.24909,66.74922
+26.25557,66.74740
+26.25819,66.74634
+26.26066,66.74495
+26.26250,66.74341
+26.26586,66.73996
+26.26697,66.73906
+26.27426,66.73477
+26.27715,66.73275
+26.27850,66.73141
+26.27961,66.72980
+26.28034,66.72819
+26.28047,66.72666
+26.28017,66.72442
+26.27937,66.72228
+26.27830,66.72065
+26.27668,66.71883
+26.27377,66.71656
+26.27124,66.71499
+26.26623,66.71232
+26.25954,66.70778
+26.25757,66.70570
+26.25546,66.70184
+26.25456,66.70088
+26.25279,66.69958
+26.24983,66.69809
+26.24743,66.69719
+26.23957,66.69483
+26.23677,66.69374
+26.23490,66.69280
+26.23262,66.69139
+26.22794,66.68775
+26.22484,66.68565
+26.21994,66.68287
+26.20458,66.67501
+26.20225,66.67344
+26.20024,66.67149
+26.19928,66.66941
+26.19897,66.66492
+26.19818,66.66142
+26.19720,66.65886
+26.19526,66.65509
+26.19478,66.65355
+26.19456,66.65146
+26.19525,66.64821
+26.19634,66.64608
+26.20363,66.63699
+26.20403,66.63621
+26.20621,66.62617
+26.20565,66.62492
+26.20407,66.62368
+26.20247,66.62297
+26.19978,66.62226
+26.17140,66.61823
+26.16749,66.61743
+26.16086,66.61577
+26.15508,66.61470
+26.15044,66.61410
+26.11849,66.61099
+26.11024,66.60985
+26.09531,66.60741
+26.09107,66.60660
+26.08857,66.60591
+26.08578,66.60485
+26.08023,66.60179
+26.07437,66.59947
+26.07035,66.59811
+26.05755,66.59440
+26.05299,66.59279
+26.04953,66.59128
+26.04469,66.58874
+26.04193,66.58764
+26.03961,66.58693
+26.03218,66.58514
+26.02770,66.58390
+25.99258,66.57207
+25.98843,66.57088
+25.98401,66.56982
+25.97770,66.56875
+25.97134,66.56807
+25.95023,66.56669
+25.94691,66.56634
+25.94200,66.56543
+25.93470,66.56330
+25.93091,66.56245
+25.92707,66.56198
+25.91470,66.56104
+25.91183,66.56072
+25.90930,66.56010
+25.90779,66.55950
+25.89980,66.55413
+25.89689,66.55282
+25.89448,66.55201
+25.88940,66.55076
+25.88390,66.54975
+25.86398,66.54709
+25.85200,66.54519
+25.85329,66.54385
+25.85302,66.54380
+25.84339,66.54264
+25.83541,66.54194
+25.83038,66.54163
+25.81931,66.53852
+25.81890,66.53861
+25.81856,66.53894
+25.81805,66.53977
+25.81782,66.54084
+25.81791,66.54253
+25.80956,66.54203
+25.80174,66.54118
+25.79341,66.53981
+25.78501,66.53796
+25.78019,66.53662
+25.77432,66.53465
+25.76878,66.53237
+25.76526,66.53057
+25.76091,66.52791
+25.75818,66.52584
+25.75267,66.52023
+25.75077,66.51868
+25.74748,66.51644
+25.73325,66.50872
+25.73116,66.50787
+25.72740,66.50697
+25.72944,66.50535
+25.72922,66.50393
+25.73320,66.50379
+25.73189,66.50115
+25.73016,66.50151
+25.73039,66.50183
+25.73160,66.50168
+25.73166,66.50176
+25.73071,66.50187
+25.73111,66.50238
+25.73154,66.50232
+25.73138,66.50211
+25.73093,66.50216
+25.73071,66.50187
+25.73166,66.50176
+25.73160,66.50168
+25.73039,66.50183
+25.73016,66.50151
+25.72781,66.50199
+25.72930,66.50382
+25.72970,66.50513
+25.73035,66.50599
+25.73010,66.50626
+25.72875,66.50651
+25.72814,66.50634
+25.72704,66.50508
+25.72495,66.50356
+25.71811,66.49990
+25.71567,66.49751
+25.71263,66.49558
+25.70969,66.49340
+25.70791,66.49254
+25.70620,66.49199
+25.70322,66.49145
+25.68598,66.48961
+25.67493,66.48891
+25.66335,66.48846
+25.65580,66.48774
+25.65074,66.48704
+25.64555,66.48613
+25.63847,66.48460
+25.63464,66.48350
+25.63078,66.48192
+25.62797,66.48031
+25.60947,66.46680
+25.60782,66.46580
+25.60348,66.46414
+25.59546,66.46136
+25.56132,66.44495
+25.55816,66.44377
+25.55022,66.44153
+25.53463,66.43833
+25.53275,66.43781
+25.52778,66.43608
+25.52525,66.43538
+25.52273,66.43486
+25.51981,66.43446
+25.50662,66.43321
+25.49221,66.43147
+25.48939,66.43128
+25.48590,66.43128
+25.46049,66.43246
+25.45736,66.43241
+25.43453,66.43081
+25.43148,66.43028
+25.42945,66.42971
+25.42756,66.42899
+25.42551,66.42782
+25.41246,66.41583
+25.41084,66.41461
+25.39219,66.40432
+25.39070,66.40334
+25.38932,66.40194
+25.38701,66.39845
+25.37956,66.39195
+25.37693,66.38675
+25.37690,66.38525
+25.37715,66.38445
+25.37890,66.38134
+25.38015,66.37943
+25.38249,66.37724
+25.38320,66.37623
+25.38333,66.37519
+25.38279,66.37395
+25.38139,66.37269
+25.37187,66.36557
+25.36552,66.36177
+25.34565,66.34711
+25.34223,66.34450
+25.34130,66.34324
+25.34125,66.34236
+25.34189,66.34117
+25.36081,66.31776
+25.36159,66.31644
+25.36185,66.31522
+25.36171,66.31141
+25.36139,66.31014
+25.36037,66.30859
+25.35411,66.30157
+25.34941,66.29074
+25.34801,66.28929
+25.34689,66.28852
+25.34188,66.28591
+25.33994,66.28448
+25.33065,66.27571
+25.32959,66.27433
+25.32976,66.27267
+25.33244,66.26770
+25.34096,66.26181
+25.34205,66.26077
+25.34281,66.25964
+25.34332,66.25793
+25.34450,66.24692
+25.34438,66.24530
+25.34383,66.24411
+25.34159,66.24140
+25.33918,66.23723
+25.33290,66.23103
+25.32173,66.22271
+25.31996,66.22168
+25.30985,66.21731
+25.30246,66.21218
+25.29571,66.20616
+25.27374,66.18437
+25.27248,66.18337
+25.27069,66.18249
+25.26533,66.18068
+25.26385,66.18006
+25.25760,66.17662
+25.25553,66.17583
+25.25237,66.17519
+25.23810,66.17357
+25.23446,66.17329
+25.23089,66.17321
+25.22762,66.17336
+25.21952,66.17411
+25.21589,66.17416
+25.21268,66.17399
+25.20744,66.17336
+25.19799,66.17176
+25.19401,66.17122
+25.18850,66.17075
+25.17925,66.17034
+25.17511,66.16994
+25.17065,66.16925
+25.16220,66.16761
+25.15706,66.16690
+25.15089,66.16644
+25.13657,66.16585
+25.12933,66.16529
+25.12388,66.16465
+25.11802,66.16373
+25.11172,66.16246
+25.09523,66.15879
+25.09205,66.15820
+25.08771,66.15756
+25.08282,66.15700
+25.07465,66.15651
+25.05911,66.15637
+25.05420,66.15609
+25.04915,66.15555
+25.03501,66.15323
+25.03186,66.15284
+25.02727,66.15246
+25.02247,66.15227
+25.01866,66.15226
+25.00543,66.15271
+24.99840,66.15272
+24.99399,66.15252
+24.99084,66.15225
+24.98715,66.15181
+24.98377,66.15128
+24.97805,66.15009
+24.97413,66.14897
+24.95735,66.14359
+24.94689,66.14108
+24.93790,66.13849
+24.92969,66.13645
+24.92161,66.13490
+24.90438,66.13230
+24.88324,66.12866
+24.86684,66.12631
+24.86319,66.12562
+24.85919,66.12468
+24.85356,66.12291
+24.84100,66.11785
+24.83054,66.11444
+24.82453,66.11233
+24.81689,66.10931
+24.80691,66.10479
+24.80272,66.10308
+24.79865,66.10162
+24.79062,66.09903
+24.78637,66.09744
+24.78391,66.09624
+24.78117,66.09451
+24.77935,66.09292
+24.77664,66.08977
+24.77412,66.08768
+24.77201,66.08644
+24.76428,66.08293
+24.76186,66.08168
+24.76019,66.08048
+24.75859,66.07892
+24.75762,66.07724
+24.75737,66.07526
+24.75917,66.07026
+24.75924,66.06803
+24.75867,66.06624
+24.75712,66.06403
+24.73901,66.04646
+24.73724,66.04456
+24.73474,66.04085
+24.73331,66.03935
+24.73197,66.03835
+24.72981,66.03714
+24.72309,66.03419
+24.72045,66.03228
+24.71954,66.03116
+24.71893,66.02982
+24.71862,66.02679
+24.71795,66.02501
+24.71606,66.02290
+24.71136,66.01906
+24.70952,66.01692
+24.70822,66.01451
+24.70688,66.01059
+24.70554,66.00858
+24.70422,66.00727
+24.69926,66.00330
+24.69593,65.99916
+24.69225,65.99560
+24.68884,65.99302
+24.67904,65.98662
+24.67556,65.98365
+24.67321,65.98049
+24.67022,65.97353
+24.66858,65.97102
+24.66618,65.96870
+24.66204,65.96576
+24.65899,65.96297
+24.64830,65.94872
+24.64615,65.94626
+24.64334,65.94392
+24.63996,65.94180
+24.63178,65.93792
+24.62791,65.93570
+24.62537,65.93381
+24.62177,65.93071
+24.61800,65.92814
+24.60821,65.92299
+24.59645,65.91520
+24.59238,65.91283
+24.57953,65.90583
+24.57598,65.90346
+24.57422,65.90206
+24.57174,65.89974
+24.56953,65.89721
+24.56746,65.89336
+24.56621,65.88885
+24.56517,65.88705
+24.56438,65.88614
+24.56330,65.88512
+24.56127,65.88365
+24.55567,65.88073
+24.55329,65.87931
+24.55069,65.87732
+24.54775,65.87460
+24.54547,65.87166
+24.54385,65.86853
+24.54256,65.86449
+24.54122,65.86181
+24.53845,65.85823
+24.53551,65.85548
+24.53284,65.85348
+24.52026,65.84568
+24.51539,65.84224
+24.51220,65.83963
+24.49892,65.82786
+24.49651,65.82520
+24.49456,65.82084
+24.49364,65.81967
+24.49263,65.81881
+24.49455,65.81817
+24.49466,65.81775
+24.49416,65.81747
+24.49311,65.81736
+24.49211,65.81757
+24.48379,65.82045
+24.47706,65.82229
+24.47020,65.82371
+24.46252,65.82485
+24.45541,65.82553
+24.44825,65.82588
+24.40395,65.82586
+24.40007,65.82595
+24.39229,65.82640
+24.38412,65.82734
+24.37770,65.82840
+24.35190,65.83386
+24.34436,65.83527
+24.33409,65.83676
+24.32570,65.83766
+24.31841,65.83821
+24.31114,65.83855
+24.30530,65.83866
+24.29736,65.83861
+24.29085,65.83840
+24.28217,65.83788
+24.27493,65.83722
+24.26693,65.83625
+24.26390,65.83600
+24.25948,65.83582
+24.25377,65.83594
+24.25003,65.83622
+24.23952,65.83750
+24.23636,65.83768
+24.22909,65.83783
+24.22377,65.83819
+24.19969,65.84112
+24.19885,65.84159
+24.19669,65.84165
+24.19192,65.84255
+24.18784,65.84303
+24.16216,65.84454
+24.15286,65.84458
+24.15168,65.84528
+24.14819,65.84639
+24.14891,65.84678
+24.15035,65.84633
+24.14961,65.84594
+24.15152,65.84532
+24.15262,65.84445
+24.15158,65.84408
+24.14896,65.84260
+24.14817,65.84242
+24.14749,65.84178
+24.14579,65.84125
+24.14388,65.84108
+24.13885,65.84147
+24.13808,65.84170
+24.13753,65.84159
+24.13763,65.84112
+24.13707,65.84039
+24.13750,65.83992
+24.13879,65.83554
+24.12983,65.83508
+24.12896,65.83776
+24.12888,65.83886
+24.12792,65.84116
+24.12801,65.84143
+24.12850,65.84161
+24.12861,65.84185
+24.12802,65.84216
+24.12722,65.84216
+24.12570,65.84175
+24.12003,65.84103
+24.11648,65.84038
+24.11478,65.84038
+24.11337,65.83992
+24.10708,65.83846
+24.10231,65.83703
+24.09592,65.83470
+24.08651,65.83082
+24.08138,65.82889
+24.07433,65.82654
+24.06517,65.82395
+24.06218,65.82329
+24.05864,65.82275
+24.04046,65.82123
+24.03665,65.82077
+24.03247,65.82008
+24.02672,65.81876
+24.00299,65.81193
+23.99868,65.81091
+23.99282,65.80993
+23.98572,65.80924
+23.98065,65.80901
+23.97754,65.80901
+23.96697,65.80953
+23.95015,65.81069
+23.93558,65.81128
+23.92022,65.81151
+23.89134,65.81139
+23.88183,65.81162
+23.87673,65.81188
+23.87007,65.81237
+23.85569,65.81394
+23.83539,65.81654
+23.82226,65.81867
+23.81368,65.82036
+23.80548,65.82234
+23.79774,65.82461
+23.78283,65.82952
+23.77811,65.83079
+23.77376,65.83178
+23.76805,65.83283
+23.75883,65.83417
+23.72914,65.83815
+23.72320,65.83911
+23.70771,65.84226
+23.70233,65.84314
+23.69588,65.84379
+23.69144,65.84401
+23.68797,65.84404
+23.68203,65.84383
+23.66701,65.84276
+23.66050,65.84265
+23.61554,65.84436
+23.61217,65.84457
+23.60694,65.84515
+23.56901,65.85056
+23.56635,65.85113
+23.56392,65.85181
+23.55813,65.85393
+23.55527,65.85474
+23.55024,65.85582
+23.54595,65.85649
+23.53242,65.85802
+23.50904,65.85879
+23.50670,65.85874
+23.50379,65.85837
+23.49639,65.85662
+23.47101,65.85145
+23.46632,65.85031
+23.46134,65.84886
+23.45656,65.84715
+23.45155,65.84495
+23.44824,65.84316
+23.44333,65.84014
+23.43737,65.83735
+23.43400,65.83522
+23.43227,65.83433
+23.42975,65.83334
+23.42707,65.83256
+23.42377,65.83175
+23.42006,65.83102
+23.41464,65.83026
+23.40989,65.82986
+23.37533,65.82837
+23.36656,65.82809
+23.35631,65.82793
+23.33547,65.82784
+23.32988,65.82759
+23.32542,65.82711
+23.32144,65.82646
+23.31513,65.82515
+23.30634,65.82306
+23.29975,65.82189
+23.29579,65.82144
+23.29058,65.82109
+23.28669,65.82102
+23.28197,65.82110
+23.27746,65.82138
+23.25271,65.82332
+23.24636,65.82420
+23.24150,65.82519
+23.23734,65.82631
+23.20476,65.83704
+23.20243,65.83771
+23.19934,65.83837
+23.19631,65.83879
+23.18020,65.84007
+23.17744,65.84055
+23.17515,65.84115
+23.17299,65.84193
+23.17147,65.84270
+23.16641,65.84638
+23.16312,65.84799
+23.14794,65.85302
+23.14561,65.85360
+23.14358,65.85394
+23.14316,65.85417
+23.14215,65.85408
+23.13878,65.85414
+23.13545,65.85387
+23.13458,65.85392
+23.13276,65.85314
+23.12620,65.85147
+23.12495,65.85130
+23.12428,65.85128
+23.12338,65.85142
+23.12182,65.85113
+23.12063,65.85107
+23.11843,65.85122
+23.11699,65.85146
+23.11463,65.85227
+23.11176,65.85406
+23.10864,65.85555
+23.10626,65.85635
+23.09819,65.85869
+23.09037,65.86180
+23.08698,65.86274
+23.08091,65.86403
+23.07845,65.86467
+23.07576,65.86558
+23.06849,65.86841
+23.06539,65.86930
+23.06289,65.86986
+23.05755,65.87067
+23.05293,65.87094
+23.04850,65.87081
+23.04158,65.87002
+23.03763,65.86982
+23.03329,65.86993
+23.02832,65.87048
+23.02399,65.87126
+23.02121,65.87193
+23.01857,65.87273
+23.01019,65.87560
+23.00448,65.87707
+22.99925,65.87804
+22.98840,65.87950
+22.98294,65.88035
+22.97723,65.88156
+22.97165,65.88306
+22.96901,65.88348
+22.96533,65.88363
+22.96345,65.88352
+22.96149,65.88325
+22.95889,65.88262
+22.95491,65.88110
+22.95295,65.88066
+22.95114,65.88044
+22.94900,65.88036
+22.94702,65.88046
+22.93996,65.88143
+22.93521,65.88235
+22.93012,65.88369
+22.92599,65.88513
+22.91866,65.88817
+22.91256,65.89000
+22.89868,65.89332
+22.85430,65.90340
+22.84224,65.90568
+22.83139,65.90847
+22.82801,65.90914
+22.82413,65.90972
+22.79931,65.91260
+22.77595,65.91679
+22.76963,65.91748
+22.76115,65.91784
+22.75274,65.91774
+22.74237,65.91720
+22.72823,65.91620
+22.71406,65.91486
+22.70511,65.91365
+22.69102,65.91125
+22.68553,65.91055
+22.68071,65.91006
+22.67483,65.90969
+22.66809,65.90946
+22.65258,65.90948
+22.64538,65.90900
+22.64183,65.90856
+22.63815,65.90794
+22.62374,65.90484
+22.61629,65.90310
+22.60861,65.90092
+22.60219,65.89872
 22.59759,65.89687
 22.56809,65.88326
 22.56513,65.88202
@@ -25781,7 +26185,6 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.46557,65.87206
 22.46126,65.87198
 22.45055,65.87206
-22.44522,65.87221
 22.43440,65.87270
 22.40587,65.87288
 22.39919,65.87315
@@ -25807,7 +26210,6 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.30314,65.84642
 22.29724,65.84503
 22.29395,65.84438
-22.29049,65.84390
 22.28720,65.84357
 22.28293,65.84332
 22.27519,65.84308
@@ -25820,20 +26222,17 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.25198,65.83817
 22.24762,65.83604
 22.20743,65.81534
-22.20510,65.81403
-22.20184,65.81164
-22.18757,65.79998
-22.18515,65.79784
-22.18360,65.79587
+22.20453,65.81366
+22.19065,65.80250
+22.18489,65.79757
+22.18325,65.79530
 22.18045,65.79026
 22.16945,65.77706
-22.16897,65.77588
 22.16833,65.77312
 22.16728,65.76236
 22.16774,65.76051
 22.17074,65.75375
 22.17111,65.75105
-22.17086,65.74954
 22.17032,65.74812
 22.16713,65.74301
 22.16562,65.74119
@@ -25855,9 +26254,7 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.09263,65.66074
 22.09200,65.66090
 22.09163,65.66117
-22.09158,65.66152
 22.09196,65.66235
-22.08753,65.66282
 22.08155,65.66331
 22.07789,65.66348
 22.07521,65.66345
@@ -25868,13 +26265,11 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.05559,65.66006
 22.05476,65.65973
 22.05245,65.65748
-22.05194,65.65718
 22.05129,65.65700
 22.04820,65.65671
 22.04462,65.65702
 22.04343,65.65700
 22.04057,65.65670
-22.03931,65.65641
 22.03847,65.65610
 22.03382,65.65308
 22.03188,65.65086
@@ -25883,17 +26278,12 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.02698,65.64674
 22.02720,65.64647
 22.02821,65.64600
-22.02905,65.64626
-22.02945,65.64600
-22.02939,65.64589
-22.02974,65.64575
+22.02968,65.64581
 22.03001,65.64495
-22.03254,65.64363
 22.03873,65.64008
 22.03951,65.63981
 22.04363,65.63897
 22.04593,65.63776
-22.04618,65.63742
 22.04616,65.63697
 22.04584,65.63659
 22.04516,65.63625
@@ -25912,15 +26302,12 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.06211,65.62334
 22.06668,65.62228
 22.08890,65.61784
-22.09329,65.61681
 22.09705,65.61580
 22.10004,65.61469
 22.10048,65.61414
 22.10198,65.61381
 22.10919,65.61085
-22.12276,65.60626
 22.12724,65.60463
-22.13069,65.60319
 22.13262,65.60225
 22.13312,65.60197
 22.13355,65.60135
@@ -25931,13 +26318,11 @@ Geen live routeadvies; controleer wegstatus en veerdienst.</description>
 22.14270,65.59392
 22.14625,65.58996
 22.15006,65.58635
-22.14885,65.58512
 22.14844,65.58489
 22.14392,65.58434
-22.14386,65.58416
 22.14439,65.58339
 22.14570,65.58353
-</coordinates>
+        </coordinates>
         </LineString>
       </Placemark>
       <Placemark id="route-17">

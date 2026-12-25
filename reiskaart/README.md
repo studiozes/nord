@@ -1,6 +1,6 @@
 # Scandinavië-reiskaart
 
-Offline puntenkaart met 182 locaties in drie groepen: 27 overnachtingen, 66 stops en 89 reservevoorzieningen. Tankadviezen staan uitsluitend bij reservevoorzieningen. Uitwijkaccommodaties staan bij overnachtingen.
+Offline puntenkaart met 176 locaties in drie groepen: 28 overnachtingen, 65 stops en 83 reservevoorzieningen. Tankadviezen staan uitsluitend bij reservevoorzieningen. Uitwijkaccommodaties staan bij overnachtingen.
 
 - [Importeer de actuele kaart in Topo GPS](https://www.topo-gps.com/import?url=https%3A%2F%2Fraw.githubusercontent.com%2Fstudiozes%2Fnord%2Fmain%2Freiskaart%2Fscandinavie-reiskaart.kmz)
 - [KMZ downloaden](https://raw.githubusercontent.com/studiozes/nord/main/reiskaart/scandinavie-reiskaart.kmz)
@@ -8,9 +8,9 @@ Offline puntenkaart met 182 locaties in drie groepen: 27 overnachtingen, 66 stop
 
 ## Routelijn
 
-Naast de drie puntgroepen bevat de kaart een aparte map Route (indicatief), met dunne lijnen over het wegennet en een lichtere kleur voor veerverbindingen. De planvolgorde is afgeleid uit NORD (assets/plan-v7.js); de geometrie is berekend via Mapbox en licht vereenvoudigd. Voor de veerverbinding Kiel–Göteborg is de [OpenStreetMap-veerroute 409892450](https://www.openstreetmap.org/way/409892450) gebruikt (© OpenStreetMap contributors, ODbL; [copyright](https://www.openstreetmap.org/copyright)). Zie ook [Mapbox-kaartattributie](https://www.mapbox.com/about/maps/).
+Naast de drie puntgroepen bevat de kaart een aparte map Route (indicatief), met dunne lijnen over het wegennet en een lichtere kleur voor veerverbindingen. De planvolgorde is afgeleid uit NORD (assets/plan-v7.js) en de geactualiseerde Polarsteps-route via Finland. Geometrie is berekend via Mapbox en licht vereenvoudigd. De terugweg loopt vanaf Honningsvåg via Karasjok, Ivalo, Vuotso, Santa Claus Village, Tornio en Haparanda naar Luleå; de voormalige route via Kautokeino en Gällivare is niet langer opgenomen. Op de Lofoten staat Offersøya / Leknes als centrale zoekregio aangegeven; geen specifieke accommodatie is geboekt of verondersteld. Voor de veerverbinding Kiel–Göteborg is de [OpenStreetMap-veerroute 409892450](https://www.openstreetmap.org/way/409892450) gebruikt (© OpenStreetMap contributors, ODbL; [copyright](https://www.openstreetmap.org/copyright)). Zie ook [Mapbox-kaartattributie](https://www.mapbox.com/about/maps/).
 
-Optionele stops leiden niet automatisch tot omwegen. Het traject over Senja via Botnhamn–Brensholmen is een indicatieve, het hele jaar aangeboden veerverbinding ([Visit Senja](https://www.visitsenja.no/en/ferge-og-hurtigbat-i-senjaregionen)); de actuele dienstregeling moet worden gecontroleerd. De terugrit via dezelfde wegen bij Kiel en Noordkaap en de nachtveerboot zijn eenmaal weergegeven. De openbare route begint en eindigt bij knooppunt Ewijk (A50), zonder privévertrekpunt. De route is ter oriëntatie en geen navigatie-, vaar- of winterveiligheidsadvies. Bij een planwijziging moeten de gewijzigde tracés opnieuw berekend worden.
+Optionele stops leiden niet automatisch tot omwegen. Het traject over Senja via Botnhamn–Brensholmen is een indicatieve, het hele jaar aangeboden veerverbinding ([Visit Senja](https://www.visitsenja.no/en/ferge-og-hurtigbat-i-senjaregionen)); de actuele dienstregeling moet worden gecontroleerd. De terugrit via dezelfde wegen bij Kiel, Noordkaap en op de Lofoten en de nachtveerboot zijn niet afzonderlijk gedupliceerd; aansluitende routegedeelten kunnen plaatselijk overlappen. De openbare route begint en eindigt bij knooppunt Ewijk (A50), zonder privévertrekpunt. De route is ter oriëntatie en geen navigatie-, vaar- of winterveiligheidsadvies. Bij een planwijziging moeten de gewijzigde tracés opnieuw berekend worden.
 
 ## Kaartlabels
 
