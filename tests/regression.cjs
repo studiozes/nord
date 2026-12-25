@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const read=name=>fs.readFileSync(path.join(__dirname,'..',name),'utf8');
 const context=vm.createContext({window:{},Intl,Date});
-for(const f of ['assets/plan-v7.js','assets/core-v7.js','assets/app-v8.js','sw.js'])new vm.Script(read(f),{filename:f});
+for(const f of ['assets/plan-v7.js','assets/core-v7.js','assets/app-v9.js','sw.js'])new vm.Script(read(f),{filename:f});
 for(const f of ['assets/plan-v7.js','assets/core-v7.js'])vm.runInContext(read(f),context);
 const {NordCore:c,NORD_PLAN:p}=context.window;
 assert.equal(p.length,14);
@@ -18,3 +18,33 @@ for(const m of html.matchAll(/(?:href|src)="\.\/(assets\/[^"]+)"/g)){
 }
 assert.ok(!html.includes('data:image/png;base64,'));
 console.log('Nord regression checks passed');
+
+// Offline startup and both selectors. Lightweight DOM harness deliberately does not emulate rendering.
+const makeElement=()=>({innerHTML:'',textContent:'',open:false,dataset:{},attrs:{},listeners:{},setAttribute(k,v){this.attrs[k]=String(v)},addEventListener(k,f){this.listeners[k]=f},querySelector(){return null},querySelectorAll(){return []},scrollIntoView(){}});
+const elements=new Map(),element=id=>{if(!elements.has(id))elements.set(id,makeElement());return elements.get(id)};
+const mem=new Map();
+const doc={getElementById:element,querySelector:()=>null,documentElement:{dataset:{}},addEventListener(){},hidden:false};
+const win={matchMedia:q=>({matches:q.includes('820px'),addEventListener(){}}),addEventListener(){}};
+const ui=vm.createContext({window:win,document:doc,navigator:{onLine:false},location:{protocol:'http:'},
+  localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)},
+  matchMedia:win.matchMedia,Intl,Date,URL,URLSearchParams,console,requestAnimationFrame:()=>1});
+for(const f of ['assets/plan-v7.js','assets/core-v7.js','assets/app-v9.js'])vm.runInContext(read(f),ui,{filename:f});
+assert.equal((element('timeline').innerHTML.match(/class="day-card/g)||[]).length,14);
+assert.ok(element('sideDetail').innerHTML.includes('<h2 tabindex="-1">'));
+assert.ok(element('sideDetail').innerHTML.includes('https://aura.studiozes.nl/'));
+assert.ok(element('sideDetail').innerHTML.includes('Open route'));
+assert.ok(element('sideDetail').innerHTML.includes('Wegstatus'));
+assert.ok(element('sideDetail').innerHTML.includes('Geen opgeslagen weersverwachting'));
+assert.ok(!read('assets/app-v9.js').includes('services.swpc.noaa.gov'));
+element('stage-select').listeners.change({target:{value:'trip-5'}});
+assert.ok(element('sideDetail').innerHTML.includes('<h2 tabindex="-1">Tromsø</h2>'));
+assert.ok(element('stage-select').innerHTML.includes('value="trip-5" selected'));
+assert.ok(element('sideDetail').innerHTML.includes('Booking'));
+assert.ok(element('sideDetail').innerHTML.includes('data-stay-date'));
+element('mode-preview').listeners.click();
+assert.ok(element('mode-preview').attrs['aria-pressed']==='true');
+assert.ok(element('stage-select').innerHTML.includes('preview-0'));
+element('mode-trip').listeners.click();
+assert.ok(element('timeline').innerHTML.includes('trip-13'));
+assert.ok(element('sideDetail').innerHTML.includes('aura-link'));
+console.log('KFE: offline startup, selection, itinerary, source links and AURA separation passed');

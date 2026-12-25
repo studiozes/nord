@@ -1,5 +1,19 @@
 # Nord
 
+## KFE-productstandaard · 25 december 2026
+
+NORD is de reiscockpit; AURA is de afzonderlijke noorderlichtvoorspeller.
+KISS, Focus en Excellence vormen de minimale kwaliteitslat.
+
+- Eén geselecteerde etappe, met bestemming, datum, route en officiële wegstatus bovenaan. Op mobiel een native etappekeuze; de volledige reisplanning blijft uitklapbaar. Op desktop blijft de etappelijst naast het detailpaneel beschikbaar.
+- Geen uitgebreide lege meetroosters wanneer de verwachting nog niet beschikbaar is. Route, veerboten, overnachten, daglicht, brandstof, camera's en bronverwijzingen blijven bereikbaar; verdieping wordt gegroepeerd.
+- Eén uitgang naar AURA; geen dubbele aurora-score, NOAA-verzoeken of overdracht van GPS-coördinaten. Het huidige lokale weer blijft via Open-Meteo beschikbaar voor vandaag.
+- Consistente systeemtypografie, duidelijke aanraakvlakken, rustige kleuren, focusstaten, lichte en donkere weergave, responsieve lay-out en zichtbare offline status. Geen kleur als enige informatiedrager; geen routeveiligheidsclaim.
+- De reisplanning en persoonlijke wijzigingen blijven lokaal beschikbaar. De versies van HTML, app, stylesheet en service worker worden samen uitgebracht. Externe live bronnen werken alleen wanneer bereikbaar.
+- Acceptatie: dient het doel, kan iets weg zonder waardeverlies, klopt het inhoudelijk en in detail, werkt het in de praktijk, en is het direct bruikbaar? Visuele en live bronvalidatie op iPhone/Safari blijven nodig; regressietests draaien zonder netwerk.
+
+De hieronder genoemde eerdere releases zijn historische documentatie. De noorderlichtmodules en NOAA-koppelingen uit die releases horen niet meer bij de actieve NORD-cockpit.
+
 ## Wegcamera’s als bronlinks
 
 Wegcamera’s staan direct boven Direct openen in dezelfde vaste linkstijl. Bekende camera’s openen de oorspronkelijke officiële Vegvesen-pagina; voor andere Noorse etappes is de algemene camerakaart beschikbaar. Bij een onbekende of aangepaste route blijft een streepje met de officiële verkeersbron staan. De app haalt geen camerabeelden meer automatisch op. De offline shell is bijgewerkt naar v8.

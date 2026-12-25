@@ -10,40 +10,44 @@
   <meta name="apple-mobile-web-app-title" content="Nord">
   <link rel="icon" type="image/png" href="./assets/icon-v7.png">
   <link rel="apple-touch-icon" href="./assets/icon-v7.png">
-  <link rel="stylesheet" href="./assets/nord-v7.css">
+  <link rel="stylesheet" href="./assets/nord-v9.css">
   
   
 </head>
 <body>
   <main class="app-shell">
-    <div class="toolbar">
-      <div class="modes" role="group" aria-label="Gegevensperiode">
-        <button type="button" id="mode-preview" aria-pressed="false">Komende dagen</button>
-        <button type="button" id="mode-trip" aria-pressed="true">Reis 2027</button>
-      </div>
+    <header class="masthead">
+      <div class="brand"><h1>Nord <span class="brand-year">2027</span></h1><p id="range"></p></div>
       <div class="mast-actions">
         <button class="icon-button" id="refresh" type="button" aria-label="Ververs gegevens" title="Ververs gegevens"></button>
         <button class="icon-button" id="theme" type="button" aria-label="Wijzig kleurmodus" title="Wijzig kleurmodus"></button>
       </div>
-    </div>
-    <div class="heading">
-      <h1>Nord <span class="brand-year">2027</span></h1>
-      <div class="heading-meta">
-        <p id="range">&nbsp;</p>
+      <div class="toolbar">
+        <div class="modes" role="group" aria-label="Gegevensperiode">
+          <button type="button" id="mode-trip" aria-pressed="true">Reis 2027</button>
+          <button type="button" id="mode-preview" aria-pressed="false">Komende dagen</button>
+        </div>
         <span id="update" class="update" role="status" aria-live="polite">Gegevens laden…</span>
       </div>
+    </header>
+    <div class="stage-picker">
+      <label for="stage-select">Etappe</label>
+      <select id="stage-select"></select>
     </div>
     <div class="layout">
-      <section class="timeline" id="timeline" aria-label="Alle etappes"></section>
-      <aside class="side-detail" id="sideDetail" aria-label="Details geselecteerde dag"></aside>
+      <details class="route-list" id="route-list" open>
+        <summary id="route-list-title">Alle etappes</summary>
+        <section class="timeline" id="timeline" aria-label="Alle etappes"></section>
+      </details>
+      <section class="side-detail" id="sideDetail" aria-label="Details geselecteerde dag"></section>
     </div>
-    <footer style="padding:24px 0 16px;text-align:center;font-size:12px;opacity:.7">
+    <footer class="app-footer">
       <span>Nord 2027 · Polarsteps: </span><span id="polarsteps-sync" role="status">Nog niet gesynchroniseerd · vaste reisplanning</span>
       <div style="margin-top:8px"><a href="https://www.polarsteps.com/thomaschvanengelen/30116417-noorderlicht?s=e6642c35-5f46-44f5-a69d-7ce40c2046b3&amp;referral=true" target="_blank" rel="noopener noreferrer">Open onze reis in Polarsteps</a></div>
     </footer>
   </main>
 <script defer src="./assets/plan-v7.js"></script>
 <script defer src="./assets/core-v7.js"></script>
-<script defer src="./assets/app-v8.js"></script>
+<script defer src="./assets/app-v9.js"></script>
 </body>
 </html>
