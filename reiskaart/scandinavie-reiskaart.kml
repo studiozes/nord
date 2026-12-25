@@ -4227,6 +4227,363 @@ Coördinaatbron: Mapbox-adresgeocodering</description>
           <coordinates>27.0136570,68.9107346,0</coordinates>
         </Point>
       </Placemark>
+      <Placemark id="poi-210">
+        <name>Foto: Porsangerfjord – Stabbursnes E6</name>
+        <description>Uitzichtpunt | Optioneel | Prioriteit B
+Adres/gebied: E6, Stabbursnes, Porsanger, Noorwegen
+Vlak langs de E6 bij het natuurreservaat, uitzicht over het fjord en winterlandschap. Kleine uitwijkplaats gemeld door reizigers; sneeuwruiming en toegang niet bevestigd. Alleen stoppen als de plek geheel buiten de rijbaan ligt, sneeuwvrij en toegankelijk is.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.stabbursnes.no/bird-watching/stabbursnes-nature-reserve/
+Coördinaatbron: https://park4night.com/en/place/83136 (reizigersbron, parkeerlocatie indicatief)</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Uitzichtpunt</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.stabbursnes.no/bird-watching/stabbursnes-nature-reserve/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Vlak langs de E6 bij het natuurreservaat, uitzicht over het fjord en winterlandschap. Kleine uitwijkplaats gemeld door reizigers; sneeuwruiming en toegang niet bevestigd. Alleen stoppen als de plek geheel buiten de rijbaan ligt, sneeuwvrij en toegankelijk is.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>E6, Stabbursnes, Porsanger, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://park4night.com/en/place/83136 (reizigersbron, parkeerlocatie indicatief)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>24.8954000,70.1594000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-211">
+        <name>Foto: Inarimeer – haven Inari</name>
+        <description>Fotostop / noorderlicht | Optioneel | Prioriteit A
+Adres/gebied: Satamatie 5, Inari, Finland
+Open uitzicht over het meer vanuit de gemeentelijke jachthaven, dicht bij het dorp en de E75. Donkere hemel indien omstandigheden gunstig zijn, maar verlichting ter plekke kan storen. Blijf op de oever; parkeer uitsluitend op een toegankelijke openbare plek.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.suomi.fi/palvelut/palvelupiste/inarin-kirkonkylan-venesatama-inarin-kunta/96475485-7c01-4fce-af4c-eb6a82b2be9a
+Coördinaatbron: https://saja.kapsi.fi/mobihiisi/kaikki.html (Inarin venesatama, parkeerlocatie); https://visitinari.fi/fi/usein-kysytyt-kysymykset/</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop / noorderlicht</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.suomi.fi/palvelut/palvelupiste/inarin-kirkonkylan-venesatama-inarin-kunta/96475485-7c01-4fce-af4c-eb6a82b2be9a</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Open uitzicht over het meer vanuit de gemeentelijke jachthaven, dicht bij het dorp en de E75. Donkere hemel indien omstandigheden gunstig zijn, maar verlichting ter plekke kan storen. Blijf op de oever; parkeer uitsluitend op een toegankelijke openbare plek.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Satamatie 5, Inari, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://saja.kapsi.fi/mobihiisi/kaikki.html (Inarin venesatama, parkeerlocatie); https://visitinari.fi/fi/usein-kysytyt-kysymykset/</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.0200000,68.9082000,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-212">
+        <name>Foto: Kaunispää – panorama Saariselkä</name>
+        <description>Uitzichtpunt / noorderlicht | Optioneel | Prioriteit A
+Adres/gebied: Kaunispääntie 260, Saariselkä, Finland
+Panorama over de tunturi-heuvels, sneeuwlandschap en vrij zicht aan de top. De exploitant vermeldt autotoegang en gratis parkeren. Parkeerpunt aan de top; controleer wind, gladheid en actuele wegtoegang en sla de klim over bij ongunstige omstandigheden.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.kaunispaanhuippu.fi/about-us/
+Coördinaatbron: https://mapcarta.com/fi/W237486519 (parkeerterrein)</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Uitzichtpunt / noorderlicht</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.kaunispaanhuippu.fi/about-us/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Panorama over de tunturi-heuvels, sneeuwlandschap en vrij zicht aan de top. De exploitant vermeldt autotoegang en gratis parkeren. Parkeerpunt aan de top; controleer wind, gladheid en actuele wegtoegang en sla de klim over bij ongunstige omstandigheden.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Kaunispääntie 260, Saariselkä, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/fi/W237486519 (parkeerterrein)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.4427200,68.4338100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-213">
+        <name>Foto: Tankavaara Gold Village</name>
+        <description>Fotostop / cultuur | Optioneel | Prioriteit B
+Adres/gebied: Tankavaarantie 31, Tankavaara, Finland
+Historisch goudzoekersdorp vlak langs de E75 met houten gebouwen en winterse sfeer; restaurant en receptie volgens exploitant geopend in de winter. Bezoek uitsluitend de openbare bezoekersgedeelten; respecteer privéterrein en controleer openingstijden.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.tankavaara.fi/
+Coördinaatbron: https://mapcarta.com/N12095462855 (terrein, geen parkeerpin)</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop / cultuur</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.tankavaara.fi/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Historisch goudzoekersdorp vlak langs de E75 met houten gebouwen en winterse sfeer; restaurant en receptie volgens exploitant geopend in de winter. Bezoek uitsluitend de openbare bezoekersgedeelten; respecteer privéterrein en controleer openingstijden.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Tankavaarantie 31, Tankavaara, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/N12095462855 (terrein, geen parkeerpin)</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.0994300,68.1807200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-214">
+        <name>Foto: Sodankylä – oude kerk / Pappilanniemi</name>
+        <description>Fotostop / noorderlicht | Optioneel | Prioriteit A
+Adres/gebied: Kirkkotie 6, Sodankylä, Finland
+Houten kerk uit 1689 en oever van de Kitinen. Gemeentelijke toerismeorganisatie noemt de Pappilanniemi-oeverroute als noorderlichtlocatie en meldt sneeuwruiming op de oeverroute; de aparte natuurtrail is niet altijd winteronderhouden. Begin bij de parkeerplaats bij de oude kerk. Pin markeert de kerk. Blijf uit de buurt van rivierijs.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://visitsodankylasompio.fi/en/palvelu/northern-lights/
+Coördinaatbron: https://mapcarta.com/39315644 (oude kerk); https://visitsodankylasompio.fi/en/palvelu/the-easiest-day-trip-destinations/</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop / noorderlicht</value>
+          </Data>
+          <Data name="bron">
+            <value>https://visitsodankylasompio.fi/en/palvelu/northern-lights/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Houten kerk uit 1689 en oever van de Kitinen. Gemeentelijke toerismeorganisatie noemt de Pappilanniemi-oeverroute als noorderlichtlocatie en meldt sneeuwruiming op de oeverroute; de aparte natuurtrail is niet altijd winteronderhouden. Begin bij de parkeerplaats bij de oude kerk. Pin markeert de kerk. Blijf uit de buurt van rivierijs.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Kirkkotie 6, Sodankylä, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/39315644 (oude kerk); https://visitsodankylasompio.fi/en/palvelu/the-easiest-day-trip-destinations/</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>26.5968500,67.4146200,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-215">
+        <name>Foto: Vikaköngäs – stroomversnelling</name>
+        <description>Fotostop / natuur | Optioneel | Prioriteit B
+Adres/gebied: Vikaköngäs, E75, Rovaniemi, Finland
+Openbare parkeerplaats bij de Arctic Circle Hiking Area vrijwel langs de E75. Sneeuwbos, rivier en stroomversnelling; de toegang en parkeerplaats zijn volgens Metsähallitus in november 2026 weer beschikbaar en uitgebreid. Natuurpaden hebben geen afzonderlijk winteronderhoud; alleen een korte stop vanaf een veilige, begaanbare plek en niet op het ijs.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.metsa.fi/en/press-releases/the-vikakongas-starting-point-remains-open-as-usual-with-new-services-also-available/
+Coördinaatbron: https://www.etiainen.fi/en/points/vikakongas-parking-area-1-856 (parkeerlocatie); https://www.luontoon.fi/en/destinations/arctic-circle-hiking-area/activities-and-trails/other-activities</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop / natuur</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.metsa.fi/en/press-releases/the-vikakongas-starting-point-remains-open-as-usual-with-new-services-also-available/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Openbare parkeerplaats bij de Arctic Circle Hiking Area vrijwel langs de E75. Sneeuwbos, rivier en stroomversnelling; de toegang en parkeerplaats zijn volgens Metsähallitus in november 2026 weer beschikbaar en uitgebreid. Natuurpaden hebben geen afzonderlijk winteronderhoud; alleen een korte stop vanaf een veilige, begaanbare plek en niet op het ijs.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Vikaköngäs, E75, Rovaniemi, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://www.etiainen.fi/en/points/vikakongas-parking-area-1-856 (parkeerlocatie); https://www.luontoon.fi/en/destinations/arctic-circle-hiking-area/activities-and-trails/other-activities</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>26.1849509,66.6197075,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-216">
+        <name>Foto: Rovaniemi – Arctic Garden (Arktikum)</name>
+        <description>Fotostop / noorderlicht | Optioneel | Prioriteit A
+Adres/gebied: Pohjoisranta 4, Rovaniemi, Finland
+Openbaar park langs de Ounasjoki met vrij zicht naar het noorden, expliciet aanbevolen door Visit Rovaniemi voor zelfstandig noorderlicht kijken. Te voet vanaf Arktikum; parkeer op een toegestane plek bij het museum of in de stad. Coördinaat is een fotolocatie in het park, geen parkeerplaats. Blijf op het land.
+Bronnen geraadpleegd: 25-12-2026. Actuele sneeuwruiming, toegang en zicht zijn niet gegarandeerd; respecteer bebording. Noorderlicht afhankelijk van wolken, duisternis en activiteit.
+Bron: https://www.visitrovaniemi.fi/a-guide-for-responsible-northern-lights-experience-in-rovaniemi/
+Coördinaatbron: https://commons.wikimedia.org/wiki/File:Arboretum_Rovaniemi_2022-09-15_12.jpg (camera-coördinaat); https://arktikum.fi/en/visit/arrival-accessibility/</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>A</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop / noorderlicht</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.visitrovaniemi.fi/a-guide-for-responsible-northern-lights-experience-in-rovaniemi/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Openbaar park langs de Ounasjoki met vrij zicht naar het noorden, expliciet aanbevolen door Visit Rovaniemi voor zelfstandig noorderlicht kijken. Te voet vanaf Arktikum; parkeer op een toegestane plek bij het museum of in de stad. Coördinaat is een fotolocatie in het park, geen parkeerplaats. Blijf op het land.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Pohjoisranta 4, Rovaniemi, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-25</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://commons.wikimedia.org/wiki/File:Arboretum_Rovaniemi_2022-09-15_12.jpg (camera-coördinaat); https://arktikum.fi/en/visit/arrival-accessibility/</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.7258250,66.5095510,0</coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Reservevoorzieningen</name>
