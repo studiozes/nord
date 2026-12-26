@@ -70,23 +70,36 @@ window.NORD_PLAN = [
   {
     "date": "2027-01-25",
     "fromCountry": "no",
-    "place": "Svolvær",
+    "place": "Leknes",
     "country": "no",
-    "lat": 68.2321709,
-    "lon": 14.5646019,
+    "lat": 68.1474646,
+    "lon": 13.6115311,
     "steps": [
       "Reine",
       "Fredvang",
       "Ramberg",
-      "Leknes",
-      "Henningsvær",
-      "Svolvær"
+      "Leknes"
     ],
     "roadEstimateKm": null,
     "from": "Reine"
   },
   {
     "date": "2027-01-26",
+    "fromCountry": "no",
+    "place": "Svolvær",
+    "country": "no",
+    "lat": 68.2321709,
+    "lon": 14.5646019,
+    "steps": [
+      "Leknes",
+      "Henningsvær",
+      "Svolvær"
+    ],
+    "roadEstimateKm": null,
+    "from": "Leknes"
+  },
+  {
+    "date": "2027-01-27",
     "fromCountry": "no",
     "place": "Tromsø",
     "country": "no",
@@ -104,7 +117,7 @@ window.NORD_PLAN = [
     "from": "Svolvær"
   },
   {
-    "date": "2027-01-27",
+    "date": "2027-01-28",
     "fromCountry": "no",
     "place": "Alta",
     "country": "no",
@@ -121,7 +134,7 @@ window.NORD_PLAN = [
     "from": "Tromsø"
   },
   {
-    "date": "2027-01-28",
+    "date": "2027-01-29",
     "fromCountry": "no",
     "place": "Alta",
     "country": "no",
@@ -137,53 +150,62 @@ window.NORD_PLAN = [
     "from": "Alta"
   },
   {
-    "date": "2027-01-29",
+    "date": "2027-01-30",
     "fromCountry": "no",
-    "place": "Noordkaap",
-    "country": "no",
-    "lat": 71.1699506,
-    "lon": 25.7858893,
+    "place": "Saariselkä",
+    "country": "fi",
+    "lat": 68.4213976,
+    "lon": 27.4177638,
     "steps": [
       "Alta",
-      "Noordkaap"
+      "Noordkaap",
+      "Honningsvåg",
+      "Lakselv",
+      "Karasjok",
+      "Kaamanen",
+      "Inari",
+      "Ivalo",
+      "Saariselkä"
     ],
     "roadEstimateKm": null,
     "from": "Alta"
   },
   {
-    "date": "2027-01-30",
-    "fromCountry": "no",
-    "place": "Alta",
-    "country": "no",
-    "lat": 69.86514294626414,
-    "lon": 23.318242408962988,
+    "date": "2027-01-31",
+    "fromCountry": "fi",
+    "place": "Haparanda",
+    "country": "se",
+    "lat": 65.835667,
+    "lon": 24.1357213,
     "steps": [
+      "Saariselkä",
       "Noordkaap",
-      "Alta"
+      "Vuotso",
+      "Rovaniemi",
+      "Tornio",
+      "Haparanda"
     ],
     "roadEstimateKm": null,
-    "from": "Noordkaap"
+    "from": "Saariselkä"
   },
   {
-    "date": "2027-01-31",
-    "fromCountry": "no",
+    "date": "2027-02-01",
+    "fromCountry": "se",
     "place": "Luleå",
     "country": "se",
     "lat": 65.5831187,
     "lon": 22.1459535,
     "steps": [
-      "Alta",
-      "Máze naturreservat",
-      "Kautokeino",
-      "Karesuando",
+      "Haparanda",
+      "Sodankylä",
       "Gammelstadsviken",
       "Luleå"
     ],
     "roadEstimateKm": null,
-    "from": "Alta"
+    "from": "Haparanda"
   },
   {
-    "date": "2027-02-01",
+    "date": "2027-02-02",
     "fromCountry": "se",
     "place": "Gävle",
     "country": "se",
@@ -198,7 +220,7 @@ window.NORD_PLAN = [
     "from": "Luleå"
   },
   {
-    "date": "2027-02-02",
+    "date": "2027-02-03",
     "fromCountry": "se",
     "place": "Göteborg",
     "country": "se",
@@ -215,7 +237,7 @@ window.NORD_PLAN = [
     "ferry": "stena"
   },
   {
-    "date": "2027-02-03",
+    "date": "2027-02-04",
     "fromCountry": "de",
     "place": "Schijndel",
     "country": "nl",
@@ -230,4 +252,4 @@ window.NORD_PLAN = [
   }
 ];
 window.NORD_RETURN = "";
-window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-25T12:20:05.690832+00:00", "modifiedAt": "2026-12-08T18:54:56.089895+00:00"};
+window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-26T11:45:07.527184+00:00", "modifiedAt": "2026-12-25T19:47:44.749462+00:00"};
