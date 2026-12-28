@@ -14,6 +14,8 @@ window.NORD_PLAN = [
     ],
     "roadEstimateKm": null,
     "from": "Schijndel",
+    "fromLat": 51.6176954,
+    "fromLon": 5.4362541,
     "ferry": "stena"
   },
   {
@@ -25,11 +27,12 @@ window.NORD_PLAN = [
     "lon": 10.568360020518753,
     "steps": [
       "Göteborg",
-      "Svinesund",
       "Alvdal"
     ],
     "roadEstimateKm": null,
-    "from": "Göteborg"
+    "from": "Göteborg",
+    "fromLat": 57.7072326,
+    "fromLon": 11.9670171
   },
   {
     "date": "2027-01-23",
@@ -40,13 +43,12 @@ window.NORD_PLAN = [
     "lon": 14.1386991,
     "steps": [
       "Alvdal",
-      "Tynset",
-      "Laksforsen",
-      "Sjøgata district",
       "Mo i Rana"
     ],
     "roadEstimateKm": null,
-    "from": "Alvdal"
+    "from": "Alvdal",
+    "fromLat": 62.1312556322348,
+    "fromLon": 10.568360020518753
   },
   {
     "date": "2027-01-24",
@@ -57,14 +59,13 @@ window.NORD_PLAN = [
     "lon": 13.0887684,
     "steps": [
       "Mo i Rana",
-      "Krokstranda",
-      "Saltstraumen - Stuorstrávve - Stuorrastrávve",
       "Bodø",
-      "Å",
       "Reine"
     ],
     "roadEstimateKm": null,
     "from": "Mo i Rana",
+    "fromLat": 66.3110969,
+    "fromLon": 14.1386991,
     "ferry": "bodo-moskenes"
   },
   {
@@ -76,12 +77,12 @@ window.NORD_PLAN = [
     "lon": 13.6115311,
     "steps": [
       "Reine",
-      "Fredvang",
-      "Ramberg",
       "Leknes"
     ],
     "roadEstimateKm": null,
-    "from": "Reine"
+    "from": "Reine",
+    "fromLat": 67.9324675,
+    "fromLon": 13.0887684
   },
   {
     "date": "2027-01-26",
@@ -96,7 +97,9 @@ window.NORD_PLAN = [
       "Svolvær"
     ],
     "roadEstimateKm": null,
-    "from": "Leknes"
+    "from": "Leknes",
+    "fromLat": 68.1474646,
+    "fromLon": 13.6115311
   },
   {
     "date": "2027-01-27",
@@ -107,102 +110,90 @@ window.NORD_PLAN = [
     "lon": 18.9558585,
     "steps": [
       "Svolvær",
-      "Mefjordvær",
       "Bergsbotn",
-      "Husøy",
-      "Senja",
       "Tromsø"
     ],
     "roadEstimateKm": null,
-    "from": "Svolvær"
+    "from": "Svolvær",
+    "fromLat": 68.2321709,
+    "fromLon": 14.5646019
   },
   {
     "date": "2027-01-28",
     "fromCountry": "no",
-    "place": "Alta",
+    "place": "Honningsvåg",
     "country": "no",
-    "lat": 69.9666046,
-    "lon": 23.2733282,
+    "lat": 70.9802638,
+    "lon": 25.977841,
     "steps": [
       "Tromsø",
-      "Svensby - Bávttit",
-      "Lyngseidet",
-      "Dálusvággi - Olderdalen - Talosvankka",
-      "Alta"
+      "Alta",
+      "Honningsvåg"
     ],
     "roadEstimateKm": null,
-    "from": "Tromsø"
+    "from": "Tromsø",
+    "fromLat": 69.6516345,
+    "fromLon": 18.9558585
   },
   {
     "date": "2027-01-29",
     "fromCountry": "no",
-    "place": "Alta",
+    "place": "Lakselv",
     "country": "no",
-    "lat": 69.9666046,
-    "lon": 23.2733282,
+    "lat": 70.0524983,
+    "lon": 24.9606571,
     "steps": [
-      "Alta",
-      "Porsanger",
       "Honningsvåg",
-      "Magerøya"
+      "Noordkaap",
+      "Lakselv"
     ],
     "roadEstimateKm": null,
-    "from": "Alta"
+    "from": "Honningsvåg",
+    "fromLat": 70.9802638,
+    "fromLon": 25.977841
   },
   {
     "date": "2027-01-30",
     "fromCountry": "no",
-    "place": "Saariselkä",
-    "country": "fi",
-    "lat": 68.4213976,
-    "lon": 27.4177638,
-    "steps": [
-      "Alta",
-      "Noordkaap",
-      "Honningsvåg",
-      "Lakselv",
-      "Karasjok",
-      "Kaamanen",
-      "Inari",
-      "Ivalo",
-      "Saariselkä"
-    ],
+    "place": "Lakselv",
+    "country": "no",
+    "lat": 70.0524983,
+    "lon": 24.9606571,
+    "steps": [],
     "roadEstimateKm": null,
-    "from": "Alta"
+    "unplanned": true,
+    "from": "Lakselv"
   },
   {
     "date": "2027-01-31",
-    "fromCountry": "fi",
-    "place": "Haparanda",
-    "country": "se",
-    "lat": 65.835667,
-    "lon": 24.1357213,
-    "steps": [
-      "Saariselkä",
-      "Noordkaap",
-      "Vuotso",
-      "Rovaniemi",
-      "Tornio",
-      "Haparanda"
-    ],
+    "fromCountry": "no",
+    "place": "Lakselv",
+    "country": "no",
+    "lat": 70.0524983,
+    "lon": 24.9606571,
+    "steps": [],
     "roadEstimateKm": null,
-    "from": "Saariselkä"
+    "unplanned": true,
+    "from": "Lakselv"
   },
   {
     "date": "2027-02-01",
-    "fromCountry": "se",
+    "fromCountry": "no",
     "place": "Luleå",
     "country": "se",
     "lat": 65.5831187,
     "lon": 22.1459535,
     "steps": [
-      "Haparanda",
-      "Sodankylä",
-      "Gammelstadsviken",
+      "Lakselv",
+      "Saariselkä",
+      "Rovaniemi",
       "Luleå"
     ],
     "roadEstimateKm": null,
-    "from": "Haparanda"
+    "from": "Lakselv",
+    "fromLat": 70.0524983,
+    "fromLon": 24.9606571,
+    "fromUncertain": true
   },
   {
     "date": "2027-02-02",
@@ -213,11 +204,12 @@ window.NORD_PLAN = [
     "lon": 17.1467019,
     "steps": [
       "Luleå",
-      "Sandöverken",
       "Gävle"
     ],
     "roadEstimateKm": null,
-    "from": "Luleå"
+    "from": "Luleå",
+    "fromLat": 65.5831187,
+    "fromLon": 22.1459535
   },
   {
     "date": "2027-02-03",
@@ -228,12 +220,14 @@ window.NORD_PLAN = [
     "lon": 11.9670171,
     "steps": [
       "Gävle",
-      "Örebro",
+      "Stockholm",
       "Göteborg",
       "Nachtboot Göteborg – Kiel"
     ],
     "roadEstimateKm": null,
     "from": "Gävle",
+    "fromLat": 60.6750132,
+    "fromLon": 17.1467019,
     "ferry": "stena"
   },
   {
@@ -248,8 +242,10 @@ window.NORD_PLAN = [
       "Schijndel"
     ],
     "roadEstimateKm": null,
-    "from": "Kiel"
+    "from": "Kiel",
+    "fromLat": 54.3227085,
+    "fromLon": 10.135555
   }
 ];
 window.NORD_RETURN = "";
-window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-27T11:52:17.733729+00:00", "modifiedAt": "2026-12-25T19:47:44.749462+00:00"};
+window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-28T16:05:24.609665+00:00", "modifiedAt": "2026-12-28T09:43:26.737977+00:00"};
