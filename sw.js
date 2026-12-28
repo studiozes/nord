@@ -1,5 +1,5 @@
 /* Nord v8: versioned local app-shell; external live sources are never cached. */
-const SHELL_CACHE='nord-shell-2026-12-kiss-v16';
+const SHELL_CACHE='nord-shell-2026-12-kiss-v17';
 const absolute=path=>new URL(path,self.registration.scope).toString();
 const SHELL_URL=absolute('./index.html');
 const ASSETS=['./assets/nord-v9.css','./assets/plan-v7.js','./assets/core-v7.js','./assets/app-v9.js','./assets/icon-v7.png'].map(absolute);

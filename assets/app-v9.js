@@ -183,7 +183,11 @@
     'Tromsø|Alta':[{name:'Kvænangsfjellet',lat:69.9001,lon:21.5566}],
     'Alta|Honningsvåg':[{name:'Sennalandet',lat:70.26854,lon:24.09215},{name:'Nordkapptunnelen',lat:70.9251,lon:25.6971}]
   });
-  const checkPoints=d=>CHECK_POINTS[d.from+'|'+d.place]||[...(CHECK_POINTS[d.place+'|'+d.from]||[])].reverse();
+  const pointsBetween=(from,to)=>CHECK_POINTS[from+'|'+to]||[...(CHECK_POINTS[to+'|'+from]||[])].reverse();
+  function checkPoints(d){
+    const names=Array.isArray(d.steps)&&d.steps.length?d.steps:[d.from,d.place];
+    return uniqueBy([...pointsBetween(d.from,d.place),...names.slice(1).flatMap((name,i)=>pointsBetween(names[i],name))],p=>p.name);
+  }
   function originPoint(d){
     if(Number.isFinite(d.fromLat)&&Number.isFinite(d.fromLon))return {name:d.from,lat:d.fromLat,lon:d.fromLon,country:d.fromCountry};
     const p=ROUTE.find(r=>!r.unplanned&&r.place===d.from&&r.country===d.fromCountry);

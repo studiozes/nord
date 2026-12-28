@@ -66,3 +66,10 @@ if(gapIndex>=0){
   assert.ok(element('sideDetail').innerHTML.includes('Open kaart'));
   assert.ok(element('sideDetail').innerHTML.includes('data-stay-date'));
 }
+
+const northIndex=p.findIndex(d=>!d.fromUncertain&&d.from==='Tromsø'&&d.place==='Honningsvåg'&&d.steps.includes('Alta'));
+if(northIndex>=0){
+  element('stage-select').listeners.change({target:{value:'trip-'+northIndex}});
+  assert.ok(element('sideDetail').innerHTML.includes('Kvænangsfjellet'));
+  assert.ok(element('sideDetail').innerHTML.includes('Sennalandet'));
+}
