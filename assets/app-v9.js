@@ -59,11 +59,11 @@
   function localPoint(d){return d&&d.date===dateAtHome()&&mode==='trip'&&gps&&Date.now()-gps.at<30*60000?{...d,lat:gps.lat,lon:gps.lon,destinationChanged:false,gps:true}:d;}
   function locationLabel(d){
     const coords=d.lat.toFixed(4)+'°, '+d.lon.toFixed(4)+'°';
-    const label=d.gps?'GPS · '+coords+' · ±'+Math.round(gps.accuracy)+' m':'Gepland · '+d.place+' · '+coords;
+    const label=d.gps?'GPS · '+coords+' · ±'+Math.round(gps.accuracy)+' m':(d.unplanned?'Referentie · ':'Gepland · ')+d.place+' · '+coords;
     const url='https://www.openstreetmap.org/?mlat='+encodeURIComponent(d.lat)+'&mlon='+encodeURIComponent(d.lon)+'#map=12/'+d.lat+'/'+d.lon;
     return '<p class="source-meta"><a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>'+(d.gps?' · '+esc(new Intl.DateTimeFormat('nl-NL',{hour:'2-digit',minute:'2-digit'}).format(new Date(gps.at))):'')+'</p>';
   }
-  function requestGPS(){if(gpsPending||mode!=='trip'||!ROUTE.some(d=>d.date===dateAtHome()))return;if(!navigator.geolocation){gpsStatus='GPS niet beschikbaar';return;}gpsPending=true;navigator.geolocation.getCurrentPosition(p=>{gpsPending=false;gps={lat:p.coords.latitude,lon:p.coords.longitude,at:Date.now(),accuracy:p.coords.accuracy};gpsStatus='GPS · nauwkeurigheid '+Math.round(gps.accuracy)+' m';scheduleReadings();fetchCurrentWeather(true).catch(()=>{});},()=>{gpsPending=false;gps=null;gpsStatus='GPS niet beschikbaar · geplande locatie';scheduleReadings();fetchCurrentWeather(true).catch(()=>{});},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});}
+  function requestGPS(){if(gpsPending||mode!=='trip'||!ROUTE.some(d=>d.date===dateAtHome()))return;if(!navigator.geolocation){gpsStatus='GPS niet beschikbaar';return;}gpsPending=true;navigator.geolocation.getCurrentPosition(p=>{gpsPending=false;gps={lat:p.coords.latitude,lon:p.coords.longitude,at:Date.now(),accuracy:p.coords.accuracy};gpsStatus='GPS · nauwkeurigheid '+Math.round(gps.accuracy)+' m';scheduleReadings();fetchCurrentWeather(true).catch(()=>{});},()=>{gpsPending=false;gps=null;gpsStatus='GPS niet beschikbaar · referentielocatie';scheduleReadings();fetchCurrentWeather(true).catch(()=>{});},{enableHighAccuracy:false,timeout:10000,maximumAge:60000});}
   let busy=false, lastError=false;
 
   // Originele reis blijft onaangetast. Wijzigingen worden lokaal per datum bewaard.
@@ -84,11 +84,11 @@
       const overnightPlace=stop?stop.place:original.place,overnightCountry=stop?stop.country:original.country;
       const changedTo=overnightPlace!==original.place||overnightCountry!==original.country;
       return {...original,id:'trip-'+i,stage:'trip',from,fromCountry,overnightPlace,overnightCountry,
-        actualStop:stop,destinationChanged:changedTo,routeChanged:changedTo||changedFrom};
+        actualStop:stop,destinationChanged:changedTo,routeChanged:changedTo||changedFrom||Boolean(original.unplanned||original.fromUncertain)};
     });
   }
   function storeStop(date,place,country){
-    if(mode!=='trip'||!ROUTE.some(d=>d.date===date&&d.ferry!=='stena'&&d.place!=='Schijndel'))return false;
+    if(mode!=='trip'||!ROUTE.some(d=>d.date===date&&d.ferry!=='stena'&&(d.unplanned||d.place!=='Schijndel')))return false;
     const value=String(place||'').trim().replace(/\s+/g,' ');
     if(!value||value.length>85||!STOP_COUNTRIES.includes(country))return false;
     actualStops[date]={place:value,country};
@@ -102,7 +102,7 @@
 
   const countryName=c=>({dk:'Denmark',se:'Sweden',no:'Norway',de:'Germany',nl:'Netherlands',fi:'Finland'})[c]||'Norway';
   const placeCountry=d=>countryName(d.country);
-  const previewPlaces=ROUTE.filter((d,i)=>!d.optional && (i===0 || d.place!==ROUTE[i-1].place)).slice(0,9);
+  const previewPlaces=uniqueBy(ROUTE.filter(d=>!d.optional&&!d.unplanned),d=>d.place+'|'+d.country).slice(0,9);
   function days(){
     if(mode==='trip')return tripDays();
     const today=dateAtHome();
@@ -174,35 +174,21 @@
     </section>`;
   }
 
-  // Officiële, openbare WFS: meldingen rond bekende routepunten, niet de hele rijroute.
-  const ROAD_CHECK_POINTS=Object.freeze({
-    '2027-01-23':[{name:'Mosjøen',lat:65.83753,lon:13.18921}],
-    '2027-01-24':[{name:'Saltfjellet',lat:66.552425,lon:15.322464},{name:'Bodø',lat:67.2884,lon:14.4058}],
-    '2027-01-26':[{name:'Narvik',lat:68.435556,lon:17.437222},{name:'Finnsnes',lat:69.2424,lon:17.9657}],
-    '2027-01-28':[{name:'Kvænangsfjellet',lat:69.9001,lon:21.5566}],
-    '2027-01-29':[{name:'Sennalandet',lat:70.26854,lon:24.09215},{name:'Nordkapptunnelen',lat:70.9251,lon:25.6971}],
-    '2027-01-30':[{name:'Sennalandet',lat:70.26854,lon:24.09215},{name:'Nordkapptunnelen',lat:70.9251,lon:25.6971}]
+  // Bekende controlepunten per etappe, onafhankelijk van de reisdatum.
+  const CHECK_POINTS=Object.freeze({
+    'Alvdal|Mo i Rana':[{name:'Mosjøen',lat:65.83753,lon:13.18921}],
+    'Mo i Rana|Reine':[{name:'Saltfjellet',lat:66.552425,lon:15.322464},{name:'Bodø',lat:67.2884,lon:14.4058}],
+    'Mo i Rana|Å':[{name:'Saltfjellet',lat:66.552425,lon:15.322464},{name:'Bodø',lat:67.2884,lon:14.4058}],
+    'Svolvær|Tromsø':[{name:'Narvik',lat:68.435556,lon:17.437222},{name:'Finnsnes',lat:69.2424,lon:17.9657}],
+    'Tromsø|Alta':[{name:'Kvænangsfjellet',lat:69.9001,lon:21.5566}],
+    'Alta|Honningsvåg':[{name:'Sennalandet',lat:70.26854,lon:24.09215},{name:'Nordkapptunnelen',lat:70.9251,lon:25.6971}]
   });
-
-  // Voorbereide kijkmomenten voor de voorlopig bekende Polarsteps-route.
-  // Uren zijn vaste steekproefmomenten op lokale tijd, GEEN route- of aankomsttijden.
-  // Alle locaties komen uit de bestaande etappes of ROAD_CHECK_POINTS.
-  const ROUTE_WEATHER_SLOTS=Object.freeze({
-    '2027-01-21':[['Schijndel',9],['Kiel',17]],
-    '2027-01-22':[['Göteborg',9],['Tynset',18]],
-    '2027-01-23':[['Tynset',9],['Mosjøen',15],['Mo i Rana',19]],
-    '2027-01-24':[['Mo i Rana',9],['Saltfjellet',12],['Bodø',16],['Reine',20]],
-    '2027-01-25':[['Reine',10],['Svolvær',16]],
-    '2027-01-26':[['Svolvær',9],['Narvik',13],['Mefjordvær',19]],
-    '2027-01-27':[['Mefjordvær',10],['Tromsø',17]],
-    '2027-01-28':[['Tromsø',9],['Kvænangsfjellet',14],['Alta',19]],
-    '2027-01-29':[['Alta',10],['Sennalandet',13],['Honningsvåg',18]],
-    '2027-01-30':[['Honningsvåg',10],['Sennalandet',14],['Alta',18]],
-    '2027-01-31':[['Alta',9],['Luleå',19]],
-    '2027-02-01':[['Luleå',9],['Gävle',19]],
-    '2027-02-02':[['Gävle',9],['Göteborg',18]],
-    '2027-02-03':[['Kiel',9],['Schijndel',18]]
-  });
+  const checkPoints=d=>CHECK_POINTS[d.from+'|'+d.place]||[...(CHECK_POINTS[d.place+'|'+d.from]||[])].reverse();
+  function originPoint(d){
+    if(Number.isFinite(d.fromLat)&&Number.isFinite(d.fromLon))return {name:d.from,lat:d.fromLat,lon:d.fromLon,country:d.fromCountry};
+    const p=ROUTE.find(r=>!r.unplanned&&r.place===d.from&&r.country===d.fromCountry);
+    return p?{name:p.place,lat:p.lat,lon:p.lon,country:p.country}:null;
+  }
   const ROUTE_WEATHER_FIELDS='temperature_2m,wind_gusts_10m,snowfall,visibility,cloud_cover';
   const routeWeatherCache=safeGet('routeWeather',{})||{};
   const routeWeatherAttempts=new Map(),routeWeatherPending=new Map();
@@ -211,15 +197,11 @@
     return gap>=0&&gap<=15;
   };
   function routeWeatherPoints(d){
-    const planDate=d.planDate||d.date;
-    const slots=ROUTE_WEATHER_SLOTS[planDate]||[];
-    const existing=ROUTE.concat(...Object.values(ROAD_CHECK_POINTS));
-    return slots.map(([name,hour])=>{
-      const location=existing.find(p=>p.place===name||p.name===name);
-      return location&&Number.isFinite(location.lat)&&Number.isFinite(location.lon)?
-        {name,hour,lat:location.lat,lon:location.lon,country:location.country||d.country,
-          pass:/Saltfjellet|Kvænangsfjellet|Sennalandet/.test(name)}:null;
-    }).filter(Boolean);
+    if(d.routeChanged||d.unplanned||d.fromUncertain)return [];
+    const origin=originPoint(d),destination={name:d.place,lat:d.lat,lon:d.lon,country:d.country};
+    const points=[...(origin&&origin.name!==destination.name?[{...origin,hour:9}]:[]),
+      ...checkPoints(d).map((p,i)=>({...p,hour:13+i,country:'no'})),{...destination,hour:18}];
+    return points.map(p=>({...p,pass:/Saltfjellet|Kvænangsfjellet|Sennalandet/.test(p.name)}));
   }
   const routeWeatherKey=(d,p)=>[d.date,p.name,p.hour,p.lat.toFixed(3),p.lon.toFixed(3)].join('|');
   const routeWeatherUrl=(d,p)=>'https://api.open-meteo.com/v1/forecast?'+new URLSearchParams({
@@ -236,6 +218,7 @@
       +'<div class="links">'+link('Route bekijken',urls(d).maps)+'</div></section>';
   }
   function routeWeatherContent(d){
+    if(d.unplanned||d.fromUncertain)return emptyRouteWeather(d,'Geen volledige etappe gepland.');
     if(d.routeChanged)return emptyRouteWeather(d,'Route aangepast. Er zijn nog geen passende kijkpunten vastgesteld.');
     const points=routeWeatherPoints(d);
     if(!points.length)return emptyRouteWeather(d,'Geen voorbereide kijkpunten beschikbaar.');
@@ -328,15 +311,15 @@
   }
 
   const ROAD_RADIUS_KM=25,roadAlerts=new Map(),roadPending=new Map();
-  const roadPlan=d=>ROUTE.find(r=>r.date===d.date)||d;
+  const roadPlan=d=>ROUTE.find(r=>r.date===(d.planDate||d.date))||d;
   const roadKey=d=>roadPlan(d).date;
   function roadPoints(d){
-    if(d.routeChanged)return [];
+    if(d.routeChanged||d.unplanned||d.fromUncertain)return [];
     const plan=roadPlan(d),points=[];
-    const origin=ROUTE.find(r=>r.place===plan.from&&r.country==='no');
-    if(origin)points.push({name:origin.place,lat:origin.lat,lon:origin.lon});
+    const origin=originPoint(plan);
+    if(origin?.country==='no')points.push(origin);
     if(plan.country==='no')points.push({name:plan.place,lat:plan.lat,lon:plan.lon});
-    points.push(...(ROAD_CHECK_POINTS[plan.date]||[]));
+    points.push(...checkPoints(plan));
     return points.filter((p,i,all)=>all.findIndex(q=>Math.abs(q.lat-p.lat)<.015&&Math.abs(q.lon-p.lon)<.015)===i).slice(0,6);
   }
   function roadPolygon(p){
@@ -487,7 +470,7 @@
   // Wegcamera's gebruiken dezelfde rustige bronlinks als Direct openen.
   // De actuele afbeelding en tijdstempel staan bij de officiële bron.
   function roadcamContent(d){
-    const cams=d.routeChanged?[]:(ROUTE_CAMERAS[d.place]||[]);
+    const cams=d.routeChanged||d.unplanned||d.fromUncertain?[]:(ROUTE_CAMERAS[d.place]||[]);
     const links=cams.map(cam=>{
       const cameraNumber=String(cam.id).split('_')[0];
       const target=cam.page||'https://www.vegvesen.no/trafikk/vaerveikamera/'+encodeURIComponent(cameraNumber)+'?'+new URLSearchParams({
@@ -509,7 +492,7 @@
     const coord=`${d.lat},${d.lon}`;const place=`${d.overnightPlace||d.place}, ${countryName(d.overnightCountry||d.country)}`;
     const aurora=AURA_URL;
     return {
-      maps:`https://maps.apple.com/?${new URLSearchParams({saddr:`${d.from}, ${countryName(d.fromCountry||d.country)}`,daddr:place,dirflg:'d'})}`,
+      maps:d.unplanned&&!d.actualStop?`https://maps.apple.com/?${new URLSearchParams({q:place})}`:`https://maps.apple.com/?${new URLSearchParams({...(d.fromUncertain||d.unplanned?{}:{saddr:`${d.from}, ${countryName(d.fromCountry||d.country)}`}),daddr:place,dirflg:'d'})}`,
       wind:`https://www.windy.com/?${coord},8`,
       road:({no:'https://www.vegvesen.no/trafikk',dk:'https://trafikinfo.dk/',se:'https://www.trafikverket.se/resa-och-trafik/trafikinformation/',de:'https://verkehr.autobahn.de/web/main/karte/',nl:'https://www.rwsverkeersinfo.nl/'})[d.country]||'https://maps.apple.com/',
       ferry:d.ferry==='bognes'?'https://www.torghatten.no/en/our-routes/18-703':d.ferry==='bodo-moskenes'?'https://www.torghatten.no/en/our-routes/18-782':'https://www.stenaline.nl/routes/kiel-goteborg',
@@ -524,7 +507,7 @@
   // Geen verplichte beddenfilter of harde prijsgrens: een kleine cabin met één bed kan passend zijn.
 
   function stayEditor(d){
-    if(mode!=='trip'||d.ferry==='stena'||d.place==='Schijndel')return '';
+    if(mode!=='trip'||d.ferry==='stena'||(!d.unplanned&&d.place==='Schijndel'))return '';
     const saved=d.actualStop,selectedCountry=saved?.country||d.country;
     const options=STOP_COUNTRIES.map(c=>'<option value="'+c+'"'+(c===selectedCountry?' selected':'')+'>'+esc(countryName(c))+'</option>').join('');
     const title=saved?'Werkelijk: '+saved.place:'Werkelijke overnachting vastleggen';
@@ -578,7 +561,7 @@
   }
   function stayContent(d){
     // Op de veerbootnachten en bij thuiskomst zijn geen extra accommodaties nodig.
-    if(d.ferry==='stena'||d.place==='Schijndel')return '';
+    if(d.ferry==='stena'||(d.unplanned&&!d.actualStop)||(!d.unplanned&&d.place==='Schijndel'))return '';
     const links=staySearch(d);
     const dateFmt=new Intl.DateTimeFormat('nl-NL',{day:'numeric',month:'short',timeZone:'UTC'});
     const nights=dateFmt.format(new Date(d.date+'T12:00:00Z'))+' – '+dateFmt.format(new Date(addDays(d.date,1)+'T12:00:00Z'));
@@ -905,7 +888,7 @@
     const w=d.destinationChanged?null:weather(d),u=urls(d);
     const today=d.date===dateAtHome(),point=localPoint(d);
     const roadPts=roadPoints(d),road=roadPts.length&&today?roadKnown(d):null;
-    const mainPlace=d.overnightPlace||d.place;
+    const mainPlace=d.unplanned&&!d.actualStop?'Nog niet gepland':d.overnightPlace||d.place;
     const current=currentWeatherState.cloud.get(locationId(point));
     const live=Boolean(point.gps&&current?.at&&Date.now()-current.at<65*60000);
     const localTemp=live?current.temp:null;
@@ -922,15 +905,15 @@
       +'<div class="nord-overview-head"><div class="nord-place">'
       +'<span class="nord-eyebrow">'+esc(summaryDate)+(d.stage==='trip'?' · Dag '+(ROUTE.findIndex(x=>x.date===d.date)+1)+' van '+ROUTE.length:' · komende dagen')+'</span>'
       +'<h2 tabindex="-1">'+esc(mainPlace)+'</h2>'
-      +'<span class="nord-overview-route">'+esc(d.from===mainPlace?'Lokale ritten':d.from+' → '+mainPlace)+'</span>'
+      +'<span class="nord-overview-route">'+esc(d.unplanned?(d.actualStop?'Werkelijke overnachting':'Referentie: '+d.place):d.fromUncertain?'Vertrekplaats nog niet bekend':d.from===mainPlace?'Lokale ritten':d.from+' → '+mainPlace)+'</span>'
       +(d.ferry?'<span class="ferry-context">'+ico('ship')+esc(d.ferry==='stena'?'Nacht op de veerboot':'Etappe met veerboot')+'</span>':'')
-      +(d.destinationChanged?'<span class="nord-overview-plan">Weerwaarden gelden voor '+esc(d.place)+' (gepland)</span>':'')
+      +(d.unplanned?'<span class="nord-overview-plan">Weer en daglicht: referentie '+esc(d.place)+'. Actueel weer volgt GPS indien beschikbaar.</span>':d.destinationChanged?'<span class="nord-overview-plan">Weerwaarden gelden voor '+esc(d.place)+' (gepland)</span>':'')
       +'</div><a class="nord-temperature" href="'+esc(weatherDailyUrl(d))+'" target="_blank" rel="noopener noreferrer" title="Gemiddelde dagtemperatuur · Open-Meteo">'
       +'<span class="nord-weather-icon">'+(forecastIconName(w)?ico(forecastIconName(w)):'')+'</span>'
       +'<strong class="'+(n(w?.temp)===null?'is-empty':'')+'" data-overview-value="temp">'+esc(fmtDeg(w?.temp))+'</strong>'
       +'<span class="nord-temp-caption">'+esc(w?.icon?forecastCondition(w):'—')+'</span></a></div>'
       +'<div class="nord-live-context"'+(!point.gps?' hidden':'')+'>'+(point.gps?locationLabel(point)+'<span class="nord-live-temp">'+esc(fmtDeg(localTemp))+' <small>Actueel · GPS</small></span>':'')+'</div>'
-      +'<div class="hero-actions"><a class="route-cta route-cta--primary" href="'+esc(u.maps)+'" target="_blank" rel="noopener noreferrer">'+ico('compass')+'<span>Open route</span>'+ico('link')+'</a>'
+      +'<div class="hero-actions"><a class="route-cta route-cta--primary" href="'+esc(u.maps)+'" target="_blank" rel="noopener noreferrer">'+ico('compass')+'<span>'+(d.unplanned&&!d.actualStop?'Open kaart':'Open route')+'</span>'+ico('link')+'</a>'
       +'<a class="route-cta" href="'+esc(source)+'" target="_blank" rel="noopener noreferrer">'+ico('road')+'<span>Wegstatus</span>'+ico('link')+'</a></div>'
       +'<div class="nord-overview-grid">'+stats+'</div>'
       +'<div class="nord-overview-foot"><span class="nord-weather-meta">'+esc(weatherMeta(d))+'</span></div></section>';
@@ -985,8 +968,8 @@
         <div class="stage-distance"><span>Rijafstand</span><a href="${esc(u.maps)}" target="_blank" rel="noopener noreferrer">${!d.routeChanged&&Number.isFinite(d.roadEstimateKm)?'ca. '+Number(d.roadEstimateKm).toLocaleString('nl-NL')+' km':'Bekijk in Kaarten'} ${ico('link')}</a></div>
       </div>
       ${stayEditor(d)}
-      ${d.routeChanged?`<p class="actual-route-note">Aangepaste route: controleer afstand en officiële wegstatus zelf.${d.destinationChanged?' Weer en daglicht blijven voor de geplande bestemming '+esc(d.place)+'.':''} Vaste datums en veerboten blijven staan.</p>`:''}
-      ${Array.isArray(d.steps)&&d.steps.length?`<details class="route-steps"><summary>Tussenstops · ${d.steps.length}</summary>
+      ${d.unplanned?`<p class="actual-route-note">Geen bestemming in Polarsteps op deze datum. ${esc(d.place)} is alleen een referentie.</p>`:d.fromUncertain?`<p class="actual-route-note">Vertrekplaats nog niet bekend. Controleer de route zelf.</p>`:d.routeChanged?`<p class="actual-route-note">Aangepaste route: controleer afstand en officiële wegstatus zelf.${d.destinationChanged?' Weer en daglicht blijven voor de geplande bestemming '+esc(d.place)+'.':''} Vaste datums en veerboten blijven staan.</p>`:''}
+      ${Array.isArray(d.steps)&&d.steps.length?`<details class="route-steps"><summary>Routepunten · ${d.steps.length}</summary>
         <ol class="step-list">${d.steps.map(step=>`<li>${esc(step)}</li>`).join('')}</ol>
         ${d.roadEstimateNote?`<p class="snow-note">${esc(d.roadEstimateNote)}</p>`:''}
         ${d.note?`<p class="snow-note">${esc(d.note)}</p>`:''}
@@ -1194,16 +1177,16 @@
     $('mode-trip').setAttribute('aria-pressed',String(mode==='trip'));
     $('range').textContent=mode==='preview'?'Actueel weer op onze routeplaatsen':(labelDate(arr[0].date,{day:'numeric',month:'long'})+' – '+labelDate(arr[arr.length-1].date,{day:'numeric',month:'long',year:'numeric'}));
     updateStatus();
-    $('stage-select').innerHTML=arr.map(d=>'<option value="'+esc(d.id)+'"'+(selected===d.id?' selected':'')+'>'+esc(labelDate(d.date,{day:'numeric',month:'short'})+' · '+(d.overnightPlace||d.place))+'</option>').join('');
+    $('stage-select').innerHTML=arr.map(d=>'<option value="'+esc(d.id)+'"'+(selected===d.id?' selected':'')+'>'+esc(labelDate(d.date,{day:'numeric',month:'short'})+' · '+(d.unplanned&&!d.actualStop?'Nog niet gepland':d.overnightPlace||d.place))+'</option>').join('');
     $('route-list-title').textContent='Alle etappes · '+arr.length;
     const cards=arr.map(d=>{
       const w=d.destinationChanged?null:weather(d),open=d.id===selected;
       const to=d.overnightPlace||d.place;
-      const sub=(d.from===to?'Lokale ritten':d.from+' → '+to)+(d.destinationChanged?' · gepland '+d.place:'');
+      const sub=d.unplanned?'Referentie: '+d.place:d.fromUncertain?'Vertrekplaats nog niet bekend':(d.from===to?'Lokale ritten':d.from+' → '+to)+(d.destinationChanged?' · gepland '+d.place:'');
       return `<article class="day-card${open?' is-open':''}${d.date===dateAtHome()&&mode==='trip'?' is-today':''}" data-id="${esc(d.id)}" data-forecast="${w&&[w.temp,w.gust,w.snow,w.nightCloud].some(v=>n(v)!==null)?'available':'missing'}">
         <button type="button" class="day-button" data-select="${esc(d.id)}" aria-current="${open?'true':'false'}" aria-controls="sideDetail">
         <div class="day-main"><span class="day-date"><span class="num">${esc(labelDate(d.date,{day:'numeric'}))}</span><span class="month">${esc(labelDate(d.date,{weekday:'short',month:'short'}))}</span>${d.date===dateAtHome()&&mode==='trip'?'<span class="today-label">Vandaag</span>':''}</span>
-        <span class="day-summary"><span class="day-title">${esc(d.overnightPlace||d.place)}${d.optional?' · optie':''}</span><span class="day-route" style="display:block">${esc(sub)}</span></span>
+        <span class="day-summary"><span class="day-title">${esc(d.unplanned&&!d.actualStop?'Nog niet gepland':d.overnightPlace||d.place)}${d.optional?' · optie':''}</span><span class="day-route" style="display:block">${esc(sub)}</span></span>
         <span class="day-weather"><span class="day-weather-visual">${w?.icon?ico(w.icon):''}</span><span class="reading">${fmtDeg(w?.temp)}</span><span class="feel">${feelsLike(w?.feel)}</span></span>
         ${ico('arrow','chevron')}
         </div><div class="day-glance">

@@ -5,7 +5,13 @@ const context=vm.createContext({window:{},Intl,Date});
 for(const f of ['assets/plan-v7.js','assets/core-v7.js','assets/app-v9.js','sw.js'])new vm.Script(read(f),{filename:f});
 for(const f of ['assets/plan-v7.js','assets/core-v7.js'])vm.runInContext(read(f),context);
 const {NordCore:c,NORD_PLAN:p}=context.window;
-assert.equal(p.length,14);
+assert.ok(p.length>=2);
+for(let i=0;i<p.length;i++){
+  const d=p[i];
+  assert.ok(d.place&&Number.isFinite(d.lat)&&Number.isFinite(d.lon));
+  if(i)assert.equal(d.date,c.addDays(p[i-1].date,1));
+  if(d.unplanned){assert.ok(i>0);assert.equal(d.place,p[i-1].place);assert.equal(d.steps.length,0);assert.ok(!d.ferry);}
+}
 assert.equal(c.n(null),null);assert.equal(c.n(''),null);assert.equal(c.n(0),0);assert.equal(c.n('0'),0);assert.equal(c.n('bad'),null);
 assert.equal(c.addDays('2027-01-31',1),'2027-02-01');
 const items=[{id:1,key:'a'},{id:2,key:'b'},{id:3,key:'a'}];
@@ -29,22 +35,34 @@ const ui=vm.createContext({window:win,document:doc,navigator:{onLine:false},loca
   localStorage:{getItem:k=>mem.get(k)??null,setItem:(k,v)=>mem.set(k,v),removeItem:k=>mem.delete(k)},
   matchMedia:win.matchMedia,Intl,Date,URL,URLSearchParams,console,requestAnimationFrame:()=>1});
 for(const f of ['assets/plan-v7.js','assets/core-v7.js','assets/app-v9.js'])vm.runInContext(read(f),ui,{filename:f});
-assert.equal((element('timeline').innerHTML.match(/class="day-card/g)||[]).length,14);
+assert.equal((element('timeline').innerHTML.match(/class="day-card/g)||[]).length,p.length);
 assert.ok(element('sideDetail').innerHTML.includes('<h2 tabindex="-1">'));
 assert.ok(element('sideDetail').innerHTML.includes('https://aura.studiozes.nl/'));
-assert.ok(element('sideDetail').innerHTML.includes('Open route'));
+assert.match(element('sideDetail').innerHTML,/Open route|Open kaart/);
 assert.ok(element('sideDetail').innerHTML.includes('Wegstatus'));
 assert.ok(element('sideDetail').innerHTML.includes('Geen opgeslagen weersverwachting'));
 assert.ok(!read('assets/app-v9.js').includes('services.swpc.noaa.gov'));
-element('stage-select').listeners.change({target:{value:'trip-5'}});
-assert.ok(element('sideDetail').innerHTML.includes('<h2 tabindex="-1">Tromsø</h2>'));
-assert.ok(element('stage-select').innerHTML.includes('value="trip-5" selected'));
+const selectedIndex=p.findIndex(d=>!d.unplanned&&d.place!=='Schijndel'&&d.ferry!=='stena');
+assert.ok(selectedIndex>=0);
+const selectedId='trip-'+selectedIndex;
+element('stage-select').listeners.change({target:{value:selectedId}});
+assert.ok(element('sideDetail').innerHTML.includes('<h2 tabindex="-1">'+p[selectedIndex].place+'</h2>'));
+assert.ok(element('stage-select').innerHTML.includes('value="'+selectedId+'" selected'));
 assert.ok(element('sideDetail').innerHTML.includes('Booking'));
 assert.ok(element('sideDetail').innerHTML.includes('data-stay-date'));
 element('mode-preview').listeners.click();
 assert.ok(element('mode-preview').attrs['aria-pressed']==='true');
 assert.ok(element('stage-select').innerHTML.includes('preview-0'));
 element('mode-trip').listeners.click();
-assert.ok(element('timeline').innerHTML.includes('trip-13'));
+assert.ok(element('timeline').innerHTML.includes('trip-'+(p.length-1)));
 assert.ok(element('sideDetail').innerHTML.includes('aura-link'));
 console.log('KFE: offline startup, selection, itinerary, source links and AURA separation passed');
+
+const gapIndex=p.findIndex(d=>d.unplanned);
+if(gapIndex>=0){
+  element('stage-select').listeners.change({target:{value:'trip-'+gapIndex}});
+  assert.ok(element('sideDetail').innerHTML.includes('Nog niet gepland'));
+  assert.ok(element('sideDetail').innerHTML.includes('alleen een referentie'));
+  assert.ok(element('sideDetail').innerHTML.includes('Open kaart'));
+  assert.ok(element('sideDetail').innerHTML.includes('data-stay-date'));
+}

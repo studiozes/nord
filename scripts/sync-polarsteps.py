@@ -17,20 +17,32 @@ def convert(data):
         for offset in range(max(1,s['night_count'])):
             groups.setdefault(day(s)+dt.timedelta(days=offset),[]).append(s)
     dates=sorted(groups)
-    if len(dates)<2 or (dates[-1]-dates[0]).days+1!=len(dates): raise ValueError('Missing travel dates')
+    if len(dates)<2: raise ValueError('Too few travel dates')
+    # Keep every travel day accessible without inventing a destination.
+    # A missing date uses the last known point as an explicitly labelled reference.
+    first,last=dates[0],dates[-1]
+    if (last-first).days>120: raise ValueError('Unexpected trip duration')
+    dates=[first+dt.timedelta(days=i) for i in range((last-first).days+1)]
     sail={(s['start_object_uuid'],s['end_object_uuid']) for s in data.get('route_segments',[]) if s.get('transport_mode') in ('sail','ferry')}
-    result=[]; prev=None
+    result=[]; prev=None; previous_unplanned=False
     for date in dates:
-        items=groups[date]; end=items[-1]; start=prev or items[0]
+        items=groups.get(date)
+        if not items:
+            result.append(dict(date=date.isoformat(),fromCountry=country(prev),place=name(prev),country=country(prev),lat=prev['location']['lat'],lon=prev['location']['lon'],steps=[],roadEstimateKm=None,unplanned=True,**{'from':name(prev)}))
+            previous_unplanned=True
+            continue
+        end=items[-1]; start=prev or items[0]
         if prev and (prev['uuid'],items[0]['uuid']) in sail: start=items[0]
         names=list(dict.fromkeys([name(start)]+[name(s) for s in items]))
         row=dict(date=date.isoformat(),fromCountry=country(start),place=name(end),country=country(end),lat=end['location']['lat'],lon=end['location']['lon'],steps=names,roadEstimateKm=None)
         row['from']=name(start)
+        row['fromLat']=start['location']['lat']; row['fromLon']=start['location']['lon']
+        if previous_unplanned: row['fromUncertain']=True
         nxt=next((s for s in steps if s['order']>end['order']),None)
-        if nxt and (end['uuid'],nxt['uuid']) in sail and {name(end),name(nxt)}=={'Kiel','Göteborg'}:
+        if nxt and date==day(end)+dt.timedelta(days=max(1,end['night_count'])-1) and (end['uuid'],nxt['uuid']) in sail and {name(end),name(nxt)}=={'Kiel','Göteborg'}:
             row['ferry']='stena'; row['steps'].append('Nachtboot '+name(end)+' – '+name(nxt))
         if 'Bodø' in names and ('Å' in names or 'Reine' in names): row['ferry']='bodo-moskenes'
-        result.append(row); prev=end
+        result.append(row); prev=end; previous_unplanned=False
     return result
 def main():
     if len(sys.argv)>1:
@@ -43,5 +55,7 @@ def main():
     rows=convert(data)
     content='// Generated from Polarsteps. Do not edit manually.\nwindow.NORD_PLAN = '+json.dumps(rows,ensure_ascii=False,indent=2)+';\nwindow.NORD_RETURN = "";\nwindow.NORD_SYNC = '+json.dumps(meta)+';\n'
     tmp=PLAN.with_suffix('.tmp'); tmp.write_text(content,encoding='utf-8'); tmp.replace(PLAN)
-    print(f'Validated {len(rows)} travel days.')
+    missing=[r['date'] for r in rows if r.get('unplanned')]
+    print(f'Validated {len(rows)} travel days; {len(missing)} without a planned destination.')
+    if missing: print('Unplanned dates: '+', '.join(missing))
 if __name__=='__main__': main()

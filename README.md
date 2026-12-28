@@ -14,6 +14,12 @@ KISS, Focus en Excellence vormen de minimale kwaliteitslat.
 
 De hieronder genoemde eerdere releases zijn historische documentatie. De noorderlichtmodules en NOAA-koppelingen uit die releases horen niet meer bij de actieve NORD-cockpit.
 
+## Polarsteps en flexibele reisdagen
+
+Polarsteps is de bron voor de geplande bestemmingen. NORD neemt de datums en eventuele meernachtsverblijven over. Ontbrekende dagen blijven toegankelijk voor GPS en worden expliciet als 'Nog niet gepland' getoond; de laatst bekende plaats is uitsluitend een referentie. Controlepunten volgen de bekende combinatie van vertrekplaats en bestemming, niet de kalenderdatum. Bij een onvolledige of gewijzigde etappe toont NORD geen automatische routecontrole. De laatste geldige planning blijft beschikbaar als de bron niet toegankelijk is.
+
+De Topo GPS-reiskaart is onafhankelijk van deze synchronisatie.
+
 ## Wegcamera’s als bronlinks
 
 Wegcamera’s staan direct boven Direct openen in dezelfde vaste linkstijl. Bekende camera’s openen de oorspronkelijke officiële Vegvesen-pagina; voor andere Noorse etappes is de algemene camerakaart beschikbaar. Bij een onbekende of aangepaste route blijft een streepje met de officiële verkeersbron staan. De app haalt geen camerabeelden meer automatisch op. De offline shell is bijgewerkt naar v8.
@@ -24,7 +30,7 @@ Wegcamera’s staan direct boven Direct openen in dezelfde vaste linkstijl. Beke
 - De geselecteerde etappe krijgt voorrang bij weer en daglicht. Forecast-verzoeken voor dezelfde exacte locatie en tijdzone delen één lopend verzoek; dagen op dezelfde locatie worden uit één resultaat verwerkt. Actuele Open-Meteo-waarden van vandaag delen het forecast-verzoek. Een handmatige verversing tijdens een lopende cyclus behoudt de forceeroptie.
 - Meetwaarden worden per animatieframe gebundeld; de etappelijst heeft één klikhandler. Bestaande bronlinks, route, lokale overnachtingen, vormgeving en offline basis blijven behouden.
 - De service worker installeert een volledige, versiegebonden lokale app-shell; live externe bronnen worden niet gecachet. Bij een nieuwe assetversie moeten HTML, tests en service worker gezamenlijk worden bijgewerkt.
-- `node tests/regression.cjs` controleert syntax, 14 reisdagen, nul versus ontbrekende waarde, datumgrenzen, prioriteit, groepering en offline assetverwijzingen. Live API's en browserweergave zijn aparte praktijkcontroles.
+- `node tests/regression.cjs` controleert syntax, dynamische reisdagen, nul versus ontbrekende waarde, datumgrenzen, prioriteit, groepering en offline assetverwijzingen. Live API's en browserweergave zijn aparte praktijkcontroles.
 
 
 ## Launch-afwerking: Nord Release Candidate (23 november 2026)
