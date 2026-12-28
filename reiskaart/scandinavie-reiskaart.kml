@@ -1471,6 +1471,108 @@ Coördinaatbron: Mapbox-adresgeocodering; https://kaamasenkievari.fi/en/contact/
           <coordinates>27.1958294,69.1029884,0</coordinates>
         </Point>
       </Placemark>
+      <Placemark id="poi-230">
+        <name>Slapen: Sokosti Puilakka 1 Saariselkä</name>
+        <description>Appartement | Alternatief | Prioriteit B
+Adres: Raitopolku 20, Saariselkä, Finland
+Appartement met twee bedden, keuken en eigen douche. Indicatieve vanafprijs €132, boven richtbudget; prijs, beschikbaarheid en minimumverblijf vooraf controleren. Niet geboekt.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.visitfinland.com/en/product/90f55aec-4669-466b-a656-c5332f83eeda/sokosti-puilakka-1/ ; https://sokosti.com/en/puilakka-1-4/
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</description>
+        <styleUrl>#slapen</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Overnachting</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Alternatief</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Accommodatie</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.visitfinland.com/en/product/90f55aec-4669-466b-a656-c5332f83eeda/sokosti-puilakka-1/ ; https://sokosti.com/en/puilakka-1-4/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Appartement met twee bedden, keuken en eigen douche. Indicatieve vanafprijs €132, boven richtbudget; prijs, beschikbaarheid en minimumverblijf vooraf controleren. Niet geboekt.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Appartement</value>
+          </Data>
+          <Data name="adres">
+            <value>Raitopolku 20, Saariselkä, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Slapen</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.4249991,68.4177784,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-231">
+        <name>Slapen: Haparanda Stadshotell</name>
+        <description>Hotel | Alternatief | Prioriteit B
+Adres: Torget 7, Haparanda, Zweden
+Reservehotel met eigen sanitair. Twee losse bedden, beschikbaarheid en actuele prijs navragen; geen keukentje bevestigd. Niet geboekt.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.haparandastadshotell.se/en/accommodation/
+Coördinaatbron: https://www.ratsit.se/5565058699-Haparanda_Stadshotell_Aktiebolag</description>
+        <styleUrl>#slapen</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Overnachting</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Alternatief</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Accommodatie</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.haparandastadshotell.se/en/accommodation/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Reservehotel met eigen sanitair. Twee losse bedden, beschikbaarheid en actuele prijs navragen; geen keukentje bevestigd. Niet geboekt.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Hotel</value>
+          </Data>
+          <Data name="adres">
+            <value>Torget 7, Haparanda, Zweden</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://www.ratsit.se/5565058699-Haparanda_Stadshotell_Aktiebolag</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Slapen</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>24.1352400,65.8356500,0</coordinates>
+        </Point>
+      </Placemark>
     </Folder>
     <Folder>
       <name>Stops</name>
@@ -4582,6 +4684,57 @@ Coördinaatbron: https://commons.wikimedia.org/wiki/File:Arboretum_Rovaniemi_202
         </ExtendedData>
         <Point>
           <coordinates>25.7258250,66.5095510,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-232">
+        <name>Foto: Henningsvær voetbalveld</name>
+        <description>Fotostop | Optioneel | Prioriteit B
+Adres: Hellandsøya, Henningsvær, Noorwegen
+Bijzonder voetbalveld tussen zee en rotsen. Pin markeert het veld, niet een parkeerplek. Bekijk vanaf een toegankelijke openbare plek; respecteer lokale bewoners, afsluitingen en wintercondities.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://visitlofoten.com/en/destination/henningsvaer/
+Coördinaatbron: https://mapcarta.com/W26407811</description>
+        <styleUrl>#foto</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>03 Lofoten</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="bron">
+            <value>https://visitlofoten.com/en/destination/henningsvaer/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Bijzonder voetbalveld tussen zee en rotsen. Pin markeert het veld, niet een parkeerplek. Bekijk vanaf een toegankelijke openbare plek; respecteer lokale bewoners, afsluitingen en wintercondities.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Fotostop</value>
+          </Data>
+          <Data name="adres">
+            <value>Hellandsøya, Henningsvær, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W26407811</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Foto</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>14.2007300,68.1479900,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
@@ -8739,6 +8892,669 @@ Coördinaatbron: Mapbox-adresgeocodering (indicatief)</description>
         </ExtendedData>
         <Point>
           <coordinates>25.6661216,66.4863190,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-217">
+        <name>Zorg: Helgelandssykehuset Mo i Rana</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Sjøforsgata 36, Mo i Rana, Noorwegen
+Ziekenhuislocatie bij Selfors. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.helgelandssykehuset.no/steder/helgelandssykehuset-mo-i-rana/
+Coördinaatbron: https://mapcarta.com/W401423370</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>02 E6 naar Bodø</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.helgelandssykehuset.no/steder/helgelandssykehuset-mo-i-rana/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Ziekenhuislocatie bij Selfors. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Sjøforsgata 36, Mo i Rana, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W401423370</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>14.1857700,66.3259800,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-218">
+        <name>Zorg: Nordlandssykehuset Bodø</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Parkveien 95, Bodø, Noorwegen
+Ziekenhuis in het centrum. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.nordlandssykehuset.no/om-oss/kart-og-parkering/
+Coördinaatbron: https://mapcarta.com/W396742652</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>02 E6 naar Bodø</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.nordlandssykehuset.no/om-oss/kart-og-parkering/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Ziekenhuis in het centrum. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Parkveien 95, Bodø, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W396742652</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>14.3968800,67.2830400,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-219">
+        <name>Zorg: Nordlandssykehuset Lofoten</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Sykehusbakken 23, Gravdal, Noorwegen
+Ziekenhuis nabij Leknes / Offersøya. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.nordlandssykehuset.no/en/our-hospitals/lofoten/
+Coördinaatbron: https://mapcarta.com/N1380945804</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>03 Lofoten</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.nordlandssykehuset.no/en/our-hospitals/lofoten/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Ziekenhuis nabij Leknes / Offersøya. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Sykehusbakken 23, Gravdal, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/N1380945804</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>13.5369500,68.1197100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-220">
+        <name>Zorg: UNN Tromsø</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Hansine Hansens veg 67, Tromsø, Noorwegen
+Universitair ziekenhuis in Breivika. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.unn.no/steder/unn-tromso/
+Coördinaatbron: https://mapcarta.com/W25444602</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>04 Senja en Tromsø</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.unn.no/steder/unn-tromso/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Universitair ziekenhuis in Breivika. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Hansine Hansens veg 67, Tromsø, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W25444602</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>18.9826500,69.6839300,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-221">
+        <name>Zorg: Alta legevakt</name>
+        <description>Huisartsenpost | Reserve | Prioriteit B
+Adres: Markveien 31, Alta, Noorwegen
+Gemeentelijke huisartsenpost bij Klinikk Alta, hoofdingang. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.alta.kommune.no/tjenester/helse-og-omsorg/legetjenester/legevakt/slik-kontakter-du-oss
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>05 Lyngen en Finnmark</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.alta.kommune.no/tjenester/helse-og-omsorg/legetjenester/legevakt/slik-kontakter-du-oss</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Gemeentelijke huisartsenpost bij Klinikk Alta, hoofdingang. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Huisartsenpost</value>
+          </Data>
+          <Data name="adres">
+            <value>Markveien 31, Alta, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>23.2771718,69.9690056,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-222">
+        <name>Zorg: Nordkapp legevakt Honningsvåg</name>
+        <description>Huisartsenpost | Reserve | Prioriteit B
+Adres: Sykehusveien 16A, Honningsvåg, Noorwegen
+Huisartsenpost in het plaatselijke gezondheidscentrum. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.nordkapp.kommune.no/tjenester/helse-rehabilitering-og-omsorg/legetjenester/legevakt/
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>05 Lyngen en Finnmark</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.nordkapp.kommune.no/tjenester/helse-rehabilitering-og-omsorg/legetjenester/legevakt/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Huisartsenpost in het plaatselijke gezondheidscentrum. Bij levensbedreigende medische nood: 113; bij dringende, niet-levensbedreigende klachten bel 116 117 vóór bezoek. Bron: https://www.helsenorge.no/en/help-services-in-the-municipalities/out-of-hours-medical-service/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Huisartsenpost</value>
+          </Data>
+          <Data name="adres">
+            <value>Sykehusveien 16A, Honningsvåg, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.9854859,70.9768066,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-223">
+        <name>Zorg: Ivalo Health Center</name>
+        <description>Gezondheidscentrum | Reserve | Prioriteit B
+Adres: Sairaalantie 15, Ivalo, Finland
+Gezondheidscentrum met spoedzorg volgens Suomi.fi. Bij levensbedreigende nood: 112; bel voor dringende niet-levensbedreigende klachten 116 117 vóór bezoek. Bron: https://116117.fi/en/Index
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.suomi.fi/palvelut/palvelupiste/ivalon-terveyskeskus-lapin-hyvinvointialue/c1a418a3-f37c-46e3-8fd9-3ff10bfb0661
+Coördinaatbron: https://www.wikidata.org/wiki/Q97625461 (MapSite); adresgeocodering</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.suomi.fi/palvelut/palvelupiste/ivalon-terveyskeskus-lapin-hyvinvointialue/c1a418a3-f37c-46e3-8fd9-3ff10bfb0661</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Gezondheidscentrum met spoedzorg volgens Suomi.fi. Bij levensbedreigende nood: 112; bel voor dringende niet-levensbedreigende klachten 116 117 vóór bezoek. Bron: https://116117.fi/en/Index</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Gezondheidscentrum</value>
+          </Data>
+          <Data name="adres">
+            <value>Sairaalantie 15, Ivalo, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://www.wikidata.org/wiki/Q97625461 (MapSite); adresgeocodering</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.5243000,68.6567389,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-224">
+        <name>Zorg: Lapland Central Hospital Rovaniemi</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Ounasrinteentie 22, Rovaniemi, Finland
+Regionaal ziekenhuis. Bij levensbedreigende nood: 112; bel voor dringende niet-levensbedreigende klachten 116 117 vóór bezoek. Bron: https://116117.fi/en/Index
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://lapha.fi/fi/visiting-lapland
+Coördinaatbron: https://mapcarta.com/39292686</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://lapha.fi/fi/visiting-lapland</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Regionaal ziekenhuis. Bij levensbedreigende nood: 112; bel voor dringende niet-levensbedreigende klachten 116 117 vóór bezoek. Bron: https://116117.fi/en/Index</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Ounasrinteentie 22, Rovaniemi, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/39292686</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.7739200,66.4920600,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-225">
+        <name>Zorg: Sunderby sjukhus Luleå</name>
+        <description>Ziekenhuis | Reserve | Prioriteit B
+Adres: Sjukhusvägen 10, Södra Sunderbyn, Zweden
+Ziekenhuis ten noordwesten van Luleå met spoedafdeling. Bij levensbedreigende nood: 112; voor medisch advies 1177 (met buitenlands nummer +46 771 11 77 00). Bron: https://www.1177.se/en/Stockholm/om-1177/det-har-ar-1177/
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.1177.se/Jamtland-Harjedalen/hitta-vard/kontaktkort/Akutmottagningen-Sunderby-sjukhus-Sunderbyn-Lulea/
+Coördinaatbron: https://mapcarta.com/W230709556</description>
+        <styleUrl>#apotheek</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.1177.se/Jamtland-Harjedalen/hitta-vard/kontaktkort/Akutmottagningen-Sunderby-sjukhus-Sunderbyn-Lulea/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Ziekenhuis ten noordwesten van Luleå met spoedafdeling. Bij levensbedreigende nood: 112; voor medisch advies 1177 (met buitenlands nummer +46 771 11 77 00). Bron: https://www.1177.se/en/Stockholm/om-1177/det-har-ar-1177/</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Ziekenhuis</value>
+          </Data>
+          <Data name="adres">
+            <value>Sjukhusvägen 10, Södra Sunderbyn, Zweden</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W230709556</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Zorg</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>21.9301000,65.6721100,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-226">
+        <name>Garage: Esso Leknes / Vestvågøy Servicesenter</name>
+        <description>Garage / tankstation | Reserve | Prioriteit B
+Adres: Idrettsgata 57, Leknes, Noorwegen
+Bandenservice, benzine 95/98, eten en toiletten. Werkplaats vooraf bellen; winkeluren kunnen afwijken van werkplaatsuren. Werkplaats: +47 76 08 24 44.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.esso.no/nb-no/find-station/esso-leknes-essoleknes-100115390 ; https://dekkteam.no/dekkforhandler/esso-leknes-vestvagoy-servicesenter-as/
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden. https://www.mylpg.eu/nl/tankstations/noorwegen/tankstation/Esso-Leknes-35EF49EC-7725-A67D-DCA9-A5E68D6D40CE</description>
+        <styleUrl>#garage</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>03 Lofoten</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.esso.no/nb-no/find-station/esso-leknes-essoleknes-100115390 ; https://dekkteam.no/dekkforhandler/esso-leknes-vestvagoy-servicesenter-as/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Bandenservice, benzine 95/98, eten en toiletten. Werkplaats vooraf bellen; winkeluren kunnen afwijken van werkplaatsuren. Werkplaats: +47 76 08 24 44.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Garage / tankstation</value>
+          </Data>
+          <Data name="adres">
+            <value>Idrettsgata 57, Leknes, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden. https://www.mylpg.eu/nl/tankstations/noorwegen/tankstation/Esso-Leknes-35EF49EC-7725-A67D-DCA9-A5E68D6D40CE</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Garage</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>13.6188700,68.1454300,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-227">
+        <name>Garage: Nordkapp Bilservice Honningsvåg</name>
+        <description>Garage / banden | Reserve | Prioriteit B
+Adres: Nordkappveien 80, Honningsvåg, Noorwegen
+Werkplaats, banden, olie en accu. Volgens exploitant op werkdagen open; vooraf bellen +47 78 47 60 60.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.nordkappbilservice.no/ ; https://www.superdekk.no/forhandlere/nordkapp-bilservice-as
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</description>
+        <styleUrl>#garage</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>05 Lyngen en Finnmark</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.nordkappbilservice.no/ ; https://www.superdekk.no/forhandlere/nordkapp-bilservice-as</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Werkplaats, banden, olie en accu. Volgens exploitant op werkdagen open; vooraf bellen +47 78 47 60 60.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Garage / banden</value>
+          </Data>
+          <Data name="adres">
+            <value>Nordkappveien 80, Honningsvåg, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Garage</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>25.9675891,70.9992213,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-228">
+        <name>Garage: Ivalon Auto</name>
+        <description>Garage / banden | Reserve | Prioriteit B
+Adres: Ivalontie 20, Ivalo, Finland
+Werkplaats met onderdelen, banden en olie. Bel vooraf en controleer weekenduren.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://ivalonautooy.fi/
+Coördinaatbron: Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</description>
+        <styleUrl>#garage</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://ivalonautooy.fi/</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Werkplaats met onderdelen, banden en olie. Bel vooraf en controleer weekenduren.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Garage / banden</value>
+          </Data>
+          <Data name="adres">
+            <value>Ivalontie 20, Ivalo, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>Adresgeocodering (Mapbox); locatie indicatief, volg lokale borden.</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Garage</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.5412385,68.6537759,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-229">
+        <name>Supermarkt: K-Market Kuukkeli Saariselkä</name>
+        <description>Supermarkt | Reserve | Prioriteit B
+Adres: Saariseläntie 1, Saariselkä, Finland
+Boodschappen en eenvoudige maaltijdvoorzieningen in winkelcentrum Kuukkeli. Controleer actuele openingstijden.
+Bronnen geraadpleegd: 28-12-2026. Beschikbaarheid/openstelling en toegang niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
+Bron: https://www.k-ruoka.fi/kauppa/k-market-saariselka
+Coördinaatbron: https://mapcarta.com/W1340236125</description>
+        <styleUrl>#supermarkt</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Reservevoorziening</value>
+          </Data>
+          <Data name="regio">
+            <value>06 Terugreis via Finland en Zweden</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Reserve</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Voorziening</value>
+          </Data>
+          <Data name="bron">
+            <value>https://www.k-ruoka.fi/kauppa/k-market-saariselka</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Boodschappen en eenvoudige maaltijdvoorzieningen in winkelcentrum Kuukkeli. Controleer actuele openingstijden.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Supermarkt</value>
+          </Data>
+          <Data name="adres">
+            <value>Saariseläntie 1, Saariselkä, Finland</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2026-12-28</value>
+          </Data>
+          <Data name="bron2">
+            <value>https://mapcarta.com/W1340236125</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Supermarkt</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>27.4101200,68.4199100,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
