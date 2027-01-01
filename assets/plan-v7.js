@@ -53,14 +53,15 @@ window.NORD_PLAN = [
   {
     "date": "2027-01-24",
     "fromCountry": "no",
-    "place": "Reine",
+    "place": "Leknes",
     "country": "no",
-    "lat": 67.9324675,
-    "lon": 13.0887684,
+    "lat": 68.1474646,
+    "lon": 13.6115311,
     "steps": [
       "Mo i Rana",
       "Bodø",
-      "Reine"
+      "Reine",
+      "Leknes"
     ],
     "roadEstimateKm": null,
     "from": "Mo i Rana",
@@ -76,13 +77,12 @@ window.NORD_PLAN = [
     "lat": 68.1474646,
     "lon": 13.6115311,
     "steps": [
-      "Reine",
       "Leknes"
     ],
     "roadEstimateKm": null,
-    "from": "Reine",
-    "fromLat": 67.9324675,
-    "fromLon": 13.0887684
+    "from": "Leknes",
+    "fromLat": 68.1474646,
+    "fromLon": 13.6115311
   },
   {
     "date": "2027-01-26",
@@ -248,4 +248,4 @@ window.NORD_PLAN = [
   }
 ];
 window.NORD_RETURN = "";
-window.NORD_SYNC = {"source": "api", "syncedAt": "2026-12-31T13:12:55.022838+00:00", "modifiedAt": "2026-12-28T17:48:04.794486+00:00"};
+window.NORD_SYNC = {"source": "api", "syncedAt": "2027-01-01T13:44:28.985751+00:00", "modifiedAt": "2027-01-01T10:23:16.485627+00:00"};
