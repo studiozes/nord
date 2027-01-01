@@ -2038,9 +2038,10 @@ Bron: https://stadnamn.kartverket.no/fakta/744377</description>
       <Placemark id="poi-023">
         <name>Foto: Reinehalsen</name>
         <description>Fotostops | Prioriteit A | Optioneel
-Klassiek uitzicht over Reine en Reinefjorden vanaf de Scenic Route. Geen winterbergtoptocht nodig.
+Klassiek uitzicht over Reine en Reinefjorden vanaf de Scenic Route; geschikt voor fotografie vanaf het officiële uitzichtpunt. Reinebringen in de winter niet beklimmen.
 Puntsoort: Officieel uitzichtpunt
-Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/reinehalsen/</description>
+Broncontrole: 01-01-2027.
+Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/reinehalsen/ ; https://visitlofoten.com/en/guide/reinebringen-hike/</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2059,16 +2060,19 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/reinehalsen/</descri
             <value>Officieel uitzichtpunt</value>
           </Data>
           <Data name="bron">
-            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/reinehalsen/</value>
+            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/reinehalsen/ ; https://visitlofoten.com/en/guide/reinebringen-hike/</value>
           </Data>
           <Data name="toelichting">
-            <value>Klassiek uitzicht over Reine en Reinefjorden vanaf de Scenic Route. Geen winterbergtoptocht nodig.</value>
+            <value>Klassiek uitzicht over Reine en Reinefjorden vanaf de Scenic Route; geschikt voor fotografie vanaf het officiële uitzichtpunt. Reinebringen in de winter niet beklimmen.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2397,9 +2401,10 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/rambergstranda/</des
       <Placemark id="poi-032">
         <name>Foto: Skagsanden / Brunstranda</name>
         <description>Fotostops | Prioriteit A | Optioneel
-Strandfotografie en mogelijk noorderlicht bij geschikte omstandigheden.
+Strandfotografie: nat zand weerspiegelt de bergen en soms het noorderlicht; zwart-witte zandpatronen bij eb. Officiële rustplaats Brunstranda; blijf bij storm ruim uit de buurt van golven.
 Puntsoort: Officiële rustplaats
-Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/</description>
+Broncontrole: 01-01-2027.
+Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/ ; https://www.photohound.co/spot/skagsanden-beach-1001920</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2418,16 +2423,19 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/</descri
             <value>Officiële rustplaats</value>
           </Data>
           <Data name="bron">
-            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/</value>
+            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/ ; https://www.photohound.co/spot/skagsanden-beach-1001920</value>
           </Data>
           <Data name="toelichting">
-            <value>Strandfotografie en mogelijk noorderlicht bij geschikte omstandigheden.</value>
+            <value>Strandfotografie: nat zand weerspiegelt de bergen en soms het noorderlicht; zwart-witte zandpatronen bij eb. Officiële rustplaats Brunstranda; blijf bij storm ruim uit de buurt van golven.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2436,10 +2444,11 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/brunstranda/</descri
       </Placemark>
       <Placemark id="poi-033">
         <name>Foto: Nusfjord</name>
-        <description>Fotostops | Prioriteit B | Optioneel
-Historisch vissersdorp met omweg vanaf E10; toegang en winteropening controleren.
+        <description>Fotostops | Prioriteit A | Optioneel
+Historisch vissersdorp met bewaard gebleven rorbuer, haven en werkgebouwen; fotostop circa 6 km vanaf E10. Controleer toegang en winteropening ter plaatse.
 Puntsoort: Dorpslocatie
-Bron: https://en.wikipedia.org/wiki/Nusfjord</description>
+Broncontrole: 01-01-2027.
+Bron: https://visitlofoten.com/en/destination/nusfjord-lofotens-hidden-gem/</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2449,7 +2458,7 @@ Bron: https://en.wikipedia.org/wiki/Nusfjord</description>
             <value>03 Lofoten</value>
           </Data>
           <Data name="prioriteit">
-            <value>B</value>
+            <value>A</value>
           </Data>
           <Data name="status">
             <value>Optioneel</value>
@@ -2458,16 +2467,19 @@ Bron: https://en.wikipedia.org/wiki/Nusfjord</description>
             <value>Dorpslocatie</value>
           </Data>
           <Data name="bron">
-            <value>https://en.wikipedia.org/wiki/Nusfjord</value>
+            <value>https://visitlofoten.com/en/destination/nusfjord-lofotens-hidden-gem/</value>
           </Data>
           <Data name="toelichting">
-            <value>Historisch vissersdorp met omweg vanaf E10; toegang en winteropening controleren.</value>
+            <value>Historisch vissersdorp met bewaard gebleven rorbuer, haven en werkgebouwen; fotostop circa 6 km vanaf E10. Controleer toegang en winteropening ter plaatse.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2557,9 +2569,10 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/skreda/</description
       <Placemark id="poi-037">
         <name>Foto: Hauklandstranda</name>
         <description>Fotostops | Prioriteit A | Optioneel
-Zandstrand en bergen; toegankelijkheid en parkeren controleren.
+Wit zand, turquoise water en bergtoppen. Circa 10 minuten rijden vanuit Leknes. Officieel uitzichtpunt met parkeerterrein, toiletten het hele jaar geopend; caféopening controleren. Ook noorderlicht bij geschikte omstandigheden.
 Puntsoort: Officiële rustplaats
-Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/</description>
+Broncontrole: 01-01-2027.
+Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/ ; https://visitlofoten.com/en/topic/beaches-in-lofoten/haukland-beach/</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2578,16 +2591,19 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/</de
             <value>Officiële rustplaats</value>
           </Data>
           <Data name="bron">
-            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/</value>
+            <value>https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/ ; https://visitlofoten.com/en/topic/beaches-in-lofoten/haukland-beach/</value>
           </Data>
           <Data name="toelichting">
-            <value>Zandstrand en bergen; toegankelijkheid en parkeren controleren.</value>
+            <value>Wit zand, turquoise water en bergtoppen. Circa 10 minuten rijden vanuit Leknes. Officieel uitzichtpunt met parkeerterrein, toiletten het hele jaar geopend; caféopening controleren. Ook noorderlicht bij geschikte omstandigheden.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2596,10 +2612,11 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/hauklandstranda/</de
       </Placemark>
       <Placemark id="poi-038">
         <name>Foto: Uttakleiv</name>
-        <description>Fotostops | Prioriteit B | Optioneel
-Gevarieerde rots- en strandfoto's, optionele omweg. Wintertoegang controleren.
+        <description>Fotostops | Prioriteit A | Optioneel
+Rotsen, afgeronde stenen en strand; bekend om de fotogenieke Dragon’s Eye-rotskom. Open horizon voor noorderlicht. Tunneltoegang en kustpad alleen bij veilige wintercondities, blijf weg van brekende golven en betaal parkeren volgens de borden.
 Puntsoort: Parkeer-/campinglocatie
-Bron: https://motoroaming.com/wp-content/uploads/2023/12/Lofoten-Guide-1.pdf#page=43</description>
+Broncontrole: 01-01-2027.
+Bron: https://visitlofoten.com/en/topic/beaches-in-lofoten/ ; https://booking.visitlofoten.com/experiences/vagan/lofoten-insight/lofotens-strandhoydepunkter-og-kystvandring?lang=en</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2609,7 +2626,7 @@ Bron: https://motoroaming.com/wp-content/uploads/2023/12/Lofoten-Guide-1.pdf#pag
             <value>03 Lofoten</value>
           </Data>
           <Data name="prioriteit">
-            <value>B</value>
+            <value>A</value>
           </Data>
           <Data name="status">
             <value>Optioneel</value>
@@ -2618,16 +2635,19 @@ Bron: https://motoroaming.com/wp-content/uploads/2023/12/Lofoten-Guide-1.pdf#pag
             <value>Parkeer-/campinglocatie</value>
           </Data>
           <Data name="bron">
-            <value>https://motoroaming.com/wp-content/uploads/2023/12/Lofoten-Guide-1.pdf#page=43</value>
+            <value>https://visitlofoten.com/en/topic/beaches-in-lofoten/ ; https://booking.visitlofoten.com/experiences/vagan/lofoten-insight/lofotens-strandhoydepunkter-og-kystvandring?lang=en</value>
           </Data>
           <Data name="toelichting">
-            <value>Gevarieerde rots- en strandfoto's, optionele omweg. Wintertoegang controleren.</value>
+            <value>Rotsen, afgeronde stenen en strand; bekend om de fotogenieke Dragon’s Eye-rotskom. Open horizon voor noorderlicht. Tunneltoegang en kustpad alleen bij veilige wintercondities, blijf weg van brekende golven en betaal parkeren volgens de borden.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2636,10 +2656,11 @@ Bron: https://motoroaming.com/wp-content/uploads/2023/12/Lofoten-Guide-1.pdf#pag
       </Placemark>
       <Placemark id="poi-039">
         <name>Foto: Unstad Beach</name>
-        <description>Fotostops | Prioriteit B | Optioneel
-Surfstrand met ruige oceaan, blijf weg van brekende golven. Geomarkeerde strandlocatie, geen gegarandeerde parking.
+        <description>Fotostops | Prioriteit A | Optioneel
+Arctisch surfstrand met indrukwekkende wintergolven en bergen; fotografeer surfers vanaf veilige afstand. Geomarkeerde strandlocatie, geen gegarandeerde parking; kom niet nabij brekende golven.
 Puntsoort: Strandlocatie
-Bron: https://norway.worldplaces.me/review/163780795-unstad-beach.html</description>
+Broncontrole: 01-01-2027.
+Bron: https://visitlofoten.com/en/topic/beaches-in-lofoten/ ; https://www.unstadarcticsurf.com/</description>
         <styleUrl>#foto</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2649,7 +2670,7 @@ Bron: https://norway.worldplaces.me/review/163780795-unstad-beach.html</descript
             <value>03 Lofoten</value>
           </Data>
           <Data name="prioriteit">
-            <value>B</value>
+            <value>A</value>
           </Data>
           <Data name="status">
             <value>Optioneel</value>
@@ -2658,16 +2679,19 @@ Bron: https://norway.worldplaces.me/review/163780795-unstad-beach.html</descript
             <value>Strandlocatie</value>
           </Data>
           <Data name="bron">
-            <value>https://norway.worldplaces.me/review/163780795-unstad-beach.html</value>
+            <value>https://visitlofoten.com/en/topic/beaches-in-lofoten/ ; https://www.unstadarcticsurf.com/</value>
           </Data>
           <Data name="toelichting">
-            <value>Surfstrand met ruige oceaan, blijf weg van brekende golven. Geomarkeerde strandlocatie, geen gegarandeerde parking.</value>
+            <value>Arctisch surfstrand met indrukwekkende wintergolven en bergen; fotografeer surfers vanaf veilige afstand. Geomarkeerde strandlocatie, geen gegarandeerde parking; kom niet nabij brekende golven.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Fotostops</value>
           </Data>
           <Data name="kaartlabel">
             <value>Foto</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -2677,9 +2701,10 @@ Bron: https://norway.worldplaces.me/review/163780795-unstad-beach.html</descript
       <Placemark id="poi-040">
         <name>Eten: Unstad Arctic Surf</name>
         <description>Eten en drinken | Prioriteit B | Optioneel
-Kaneelbroodjes en lokale surfplek; caféopening in januari controleren.
+Koffie en bekende kaneelbroodjes bij de arctische surfplek. Café is seizoensgebonden voor dagbezoekers; winteropening vooraf bevestigen.
 Puntsoort: Bedrijf
-Bron: https://arcticcampers.no/guide/map/unstad-arctic-surf-lofoten/</description>
+Broncontrole: 01-01-2027.
+Bron: https://www.unstadarcticsurf.com/culinary</description>
         <styleUrl>#eten</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -2698,16 +2723,19 @@ Bron: https://arcticcampers.no/guide/map/unstad-arctic-surf-lofoten/</descriptio
             <value>Bedrijf</value>
           </Data>
           <Data name="bron">
-            <value>https://arcticcampers.no/guide/map/unstad-arctic-surf-lofoten/</value>
+            <value>https://www.unstadarcticsurf.com/culinary</value>
           </Data>
           <Data name="toelichting">
-            <value>Kaneelbroodjes en lokale surfplek; caféopening in januari controleren.</value>
+            <value>Koffie en bekende kaneelbroodjes bij de arctische surfplek. Café is seizoensgebonden voor dagbezoekers; winteropening vooraf bevestigen.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Eten en drinken</value>
           </Data>
           <Data name="kaartlabel">
             <value>Eten</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
           </Data>
         </ExtendedData>
         <Point>
@@ -3078,9 +3106,9 @@ Bron: https://www.nasjonaleturistveger.no/en/routes/lofoten/austnesfjorden/</des
         <name>Cultuur: Lofotr Vikingmuseum Borg</name>
         <description>Culturele stop | Optioneel | Prioriteit B
 Adres: Borg, Vestvågøy
-Indoor alternatief op de Lofoten; controleer actuele winteropening.
-Bronnen geraadpleegd: 20-12-2026. Beschikbaarheid/openstelling winter niet gegarandeerd. Punt op of nabij POI, niet noodzakelijk parkeerplaats of ingang.
-Bron: https://visitnordic.com/en/attraction/lofotr-viking-museum</description>
+Overdekt alternatief bij slecht weer: gereconstrueerd Vikinglanghuis en archeologie. Van 2 januari t/m 30 april 2027 dinsdag t/m zaterdag 11.00–17.00 uur; zondag en maandag gesloten. Controleer de actuele opening en toegangsprijs.
+Broncontrole: 01-01-2027.
+Bron: https://www.museumnord.no/en/our-venues/lofotr-viking-museum/visit-lofotr-viking-museum/</description>
         <styleUrl>#cultuur</styleUrl>
         <ExtendedData>
           <Data name="categorie">
@@ -3099,10 +3127,10 @@ Bron: https://visitnordic.com/en/attraction/lofotr-viking-museum</description>
             <value>Bezienswaardigheid</value>
           </Data>
           <Data name="bron">
-            <value>https://visitnordic.com/en/attraction/lofotr-viking-museum</value>
+            <value>https://www.museumnord.no/en/our-venues/lofotr-viking-museum/visit-lofotr-viking-museum/</value>
           </Data>
           <Data name="toelichting">
-            <value>Indoor alternatief op de Lofoten; controleer actuele winteropening.</value>
+            <value>Overdekt alternatief bij slecht weer: gereconstrueerd Vikinglanghuis en archeologie. Van 2 januari t/m 30 april 2027 dinsdag t/m zaterdag 11.00–17.00 uur; zondag en maandag gesloten. Controleer de actuele opening en toegangsprijs.</value>
           </Data>
           <Data name="detailcategorie">
             <value>Culturele stop</value>
@@ -3111,7 +3139,7 @@ Bron: https://visitnordic.com/en/attraction/lofotr-viking-museum</description>
             <value>Borg, Vestvågøy</value>
           </Data>
           <Data name="broncontrole">
-            <value>2026-12-20</value>
+            <value>2027-01-01</value>
           </Data>
           <Data name="kaartlabel">
             <value>Cultuur</value>
@@ -4735,6 +4763,56 @@ Coördinaatbron: https://mapcarta.com/W26407811</description>
         </ExtendedData>
         <Point>
           <coordinates>14.2007300,68.1479900,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark id="poi-233">
+        <name>Cultuur: Buksnes kirke – Gravdal</name>
+        <description>Culturele stop | Prioriteit B | Optioneel
+Rode houten kerk uit 1905 met drakenkoppen en gelaagde daken in Noorse drakenstijl. Bijzondere korte architectuurfotostop in Gravdal; bezoek buitenzijde, respecteer diensten en begraafplaats. Binnenopening niet bevestigd.
+Bron: https://arkitekturguide.uit.no/items/show/1174
+Coördinaatbron: https://stadnamn.kartverket.no/fakta/806879
+Broncontrole: 01-01-2027.</description>
+        <styleUrl>#cultuur</styleUrl>
+        <ExtendedData>
+          <Data name="categorie">
+            <value>Stop</value>
+          </Data>
+          <Data name="regio">
+            <value>03 Lofoten</value>
+          </Data>
+          <Data name="prioriteit">
+            <value>B</value>
+          </Data>
+          <Data name="status">
+            <value>Optioneel</value>
+          </Data>
+          <Data name="puntsoort">
+            <value>Culturele bezienswaardigheid</value>
+          </Data>
+          <Data name="bron">
+            <value>https://arkitekturguide.uit.no/items/show/1174</value>
+          </Data>
+          <Data name="toelichting">
+            <value>Rode houten kerk uit 1905 met drakenkoppen en gelaagde daken in Noorse drakenstijl. Bijzondere korte architectuurfotostop in Gravdal; bezoek buitenzijde, respecteer diensten en begraafplaats. Binnenopening niet bevestigd.</value>
+          </Data>
+          <Data name="detailcategorie">
+            <value>Culturele stop</value>
+          </Data>
+          <Data name="adres">
+            <value>8372 Gravdal, Noorwegen</value>
+          </Data>
+          <Data name="broncontrole">
+            <value>2027-01-01</value>
+          </Data>
+          <Data name="coordinaatbron">
+            <value>https://stadnamn.kartverket.no/fakta/806879</value>
+          </Data>
+          <Data name="kaartlabel">
+            <value>Cultuur</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>13.5603,68.11716,0</coordinates>
         </Point>
       </Placemark>
     </Folder>
